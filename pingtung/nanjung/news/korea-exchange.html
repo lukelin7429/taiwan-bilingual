@@ -12,6 +12,53 @@
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="../css/style.css">
 <link rel="stylesheet" href="../css/motion.css">
+<style>
+/* learning corner: Words to Learn + Matching Game (page-only) */
+.lc{border-top:1px solid var(--line);font-family:'Inter','PingFang TC','Apple LiGothic Medium','Microsoft JhengHei',sans-serif}
+.lc .sec-head{margin-bottom:34px}
+.lc .sec-head h2{word-break:keep-all;font-family:'Fraunces','PingFang TC',Georgia,serif;font-size:40px;line-height:1.15;color:var(--plum-deep)}
+.lc .lead{font-size:20px;color:var(--ink-soft);margin-top:4px}
+.lc .lang-ko{word-break:keep-all}
+.speak{flex-shrink:0;width:42px;height:42px;border-radius:50%;border:0;background:var(--plum);color:#fff;font-size:18px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;transition:transform .15s,box-shadow .2s;box-shadow:0 4px 10px -3px rgba(95,31,68,.5)}
+.speak:hover{transform:scale(1.08)}.speak:active{transform:scale(.92)}
+.speak--sm{width:36px;height:36px;font-size:15px;background:var(--gold);box-shadow:0 4px 10px -3px rgba(120,86,30,.5)}
+.speak.is-speaking{box-shadow:0 0 0 7px #f3dde9}
+.vlist{display:grid;grid-template-columns:1fr;gap:18px;max-width:980px;margin:0 auto}
+@media(min-width:720px){.vlist{grid-template-columns:1fr 1fr}}
+.vcard{position:relative;background:var(--soft);border:1px solid var(--line);border-radius:16px;padding:22px 20px 20px 76px;box-shadow:0 6px 16px -8px rgba(95,31,68,.18)}
+.vcard>.speak{position:absolute;left:18px;top:22px}
+.vmain{display:flex;align-items:baseline;flex-wrap:wrap;gap:6px 14px}
+.vword{font-family:'Fraunces',Georgia,serif;font-size:34px;font-weight:600;color:var(--plum-deep);line-height:1.1}
+.vipa{font-size:17px;color:var(--gold);font-weight:600}
+.vmean{font-size:22px;font-weight:700;color:var(--ink)}
+.vmean .lang-en{font-family:'PingFang TC','Apple LiGothic Medium','Microsoft JhengHei',sans-serif}
+.vsent{display:flex;gap:12px;align-items:flex-start;margin-top:12px}
+.vsent p{flex:1;font-size:19px;line-height:1.6;color:var(--ink);margin:0}
+.vsent p b{color:var(--plum)}
+.vtr{display:block;font-size:17px;color:var(--ink-soft);margin-top:4px}
+.vtr .lang-en{font-family:'PingFang TC','Apple LiGothic Medium','Microsoft JhengHei',sans-serif}
+@media(min-width:720px){.vsent p{font-size:21px}.vtr{font-size:19px}}
+.game{max-width:760px;margin:0 auto}
+.game-score{text-align:center;font-size:19px;color:var(--ink-soft);margin-bottom:18px}
+.game-score b{color:var(--plum);font-size:24px}
+.game-board{display:grid;grid-template-columns:1fr 1fr;gap:10px 14px}
+.gcol{display:flex;flex-direction:column;gap:10px}
+.gtile{font-family:'Inter',sans-serif;font-size:20px;font-weight:600;color:var(--ink);background:#fff;border:2px solid var(--line);border-radius:12px;padding:13px 8px;cursor:pointer;text-align:center;line-height:1.35;transition:transform .12s,background .15s,border-color .15s,color .15s}
+.gtile.mean .lang-en{font-family:'PingFang TC','Apple LiGothic Medium','Microsoft JhengHei',sans-serif}
+.gtile:hover{border-color:var(--sakura)}
+.gtile.sel{border-color:var(--plum);background:#f6e7ef;color:var(--plum-deep)}
+.gtile.done{background:#e9f7ec;border-color:#5cb274;color:#2f8049;cursor:default}
+.gtile.pop{animation:gpop .5s}@keyframes gpop{0%{transform:scale(1)}40%{transform:scale(1.13)}100%{transform:scale(1)}}
+.gtile.shake{animation:gshake .36s;background:#fdecec;border-color:#e29a9a}@keyframes gshake{0%,100%{transform:translateX(0)}20%,60%{transform:translateX(-6px)}40%,80%{transform:translateX(6px)}}
+.game-reset{display:block;margin:22px auto 0;font-family:inherit;font-size:18px;font-weight:700;color:var(--plum-deep);background:#fff;border:2px solid var(--line);border-radius:10px;padding:11px 22px;cursor:pointer}
+.game-reset:hover{background:#faf1e4;border-color:var(--gold)}
+.game-done{display:none;text-align:center;margin-top:22px;font-size:24px;font-weight:700;color:var(--plum-deep)}
+.game-done.show{display:block;animation:gpop .55s}
+.confetti{position:fixed;top:-16px;width:11px;height:15px;border-radius:2px;z-index:9999;pointer-events:none;animation:cfall linear forwards}
+@keyframes cfall{0%{transform:translateY(0) rotate(0);opacity:1}100%{transform:translateY(112vh) rotate(560deg);opacity:.85}}
+@media(max-width:720px){.lc .sec-head h2{font-size:31px}.vcard{padding:20px 16px 18px 68px}.vcard>.speak{left:14px}.vword{font-size:30px}.gtile{font-size:18px;padding:12px 6px}}
+@media(prefers-reduced-motion:reduce){.gtile.pop,.gtile.shake,.game-done.show{animation:none}.confetti{display:none}}
+</style>
 </head>
 <body class="lang-en">
 <header class="nav"><div class="wrap nav-in">
@@ -45,6 +92,52 @@
   <a class="more" href="../news.html" style="margin-top:40px"><span class="lang-en">← All news</span><span class="lang-ja">← お知らせ一覧へ</span><span class="lang-ko">← 전체 소식 보기</span></a>
 </div></div></section>
 <section class="soft" style="border-top:1px solid var(--line)"><div class="wrap"><div class="gallery rvl"><div class="g"><img src="../img/news/korea-exchange/g2.jpg" alt="Nan Jung's art drum corps welcomes the visitors from Busan" loading="lazy"></div><div class="g"><img src="../img/news/korea-exchange/g3.jpg" alt="The two principals sign the memorandum of exchange" loading="lazy"></div><div class="g"><img src="../img/news/korea-exchange/g4.jpg" alt="The two principals exchange gifts" loading="lazy"></div><div class="g"><img src="../img/news/korea-exchange/g5.jpg" alt="Teachers and students of both schools together on the auditorium stage" loading="lazy"></div><div class="g"><img src="../img/news/korea-exchange/g6.jpg" alt="Busan Lincoln students perform a dance on the sports field" loading="lazy"></div><div class="g"><img src="../img/news/korea-exchange/g7.jpg" alt="Making traditional maltose candy in a cultural workshop" loading="lazy"></div><div class="g"><img src="../img/news/korea-exchange/g8.jpg" alt="Showing off paper-cutting work in a cultural workshop" loading="lazy"></div><div class="g"><img src="../img/news/korea-exchange/g9.jpg" alt="A class with its Korean guests, the flags of Taiwan and Korea on the screen" loading="lazy"></div><div class="g"><img src="../img/news/korea-exchange/g10.jpg" alt="The Nan Jung choir sings in the central corridor" loading="lazy"></div></div></div></section>
+<section class="lc"><div class="wrap">
+  <div class="sec-head center rvl">
+    <p class="eyebrow"><span class="lang-en">Learning Corner · 英語學習角</span><span class="lang-ja">Learning Corner · 英語学習コーナー</span><span class="lang-ko">Learning Corner · 영어 학습 코너</span></p>
+    <h2><span class="lang-en">Words to Learn · 單字學習</span><span class="lang-ja">Words to Learn · 単語を学ぼう</span><span class="lang-ko">Words to Learn · 단어 학습</span></h2>
+    <p class="lead"><span class="lang-en">點左邊的 🔊 聽單字，點句子旁的 🔊 聽例句。</span><span class="lang-ja">左の 🔊 で単語を、例文の横の 🔊 で例文を聞けます。</span><span class="lang-ko">왼쪽 🔊을 누르면 단어를, 예문 옆 🔊을 누르면 예문을 들을 수 있어요.</span></p>
+  </div>
+  <div class="vlist">
+    <div class="vcard rvl"><button class="speak" type="button" data-speak="exchange" data-audio="../audio/korea-exchange/w-exchange.mp3" aria-label="Listen to exchange">🔊</button>
+      <div class="vmain"><span class="vword">exchange</span><span class="vipa">/ɪksˈtʃeɪndʒ/</span><span class="vmean"><span class="lang-en">交流</span><span class="lang-ja">交流</span><span class="lang-ko">교류</span></span></div>
+      <div class="vsent"><p>Our school had an <b>exchange</b> with a school in Korea.<span class="vtr"><span class="lang-en">我們學校和韓國的一所學校進行交流。</span><span class="lang-ja">私たちの学校は韓国の学校と交流しました。</span><span class="lang-ko">우리 학교는 한국의 한 학교와 교류했습니다.</span></span></p><button class="speak speak--sm" type="button" data-speak="Our school had an exchange with a school in Korea." data-audio="../audio/korea-exchange/s-exchange.mp3" aria-label="Listen to the sentence">🔊</button></div></div>
+    <div class="vcard rvl"><button class="speak" type="button" data-speak="welcome" data-audio="../audio/korea-exchange/w-welcome.mp3" aria-label="Listen to welcome">🔊</button>
+      <div class="vmain"><span class="vword">welcome</span><span class="vipa">/ˈwelkəm/</span><span class="vmean"><span class="lang-en">歡迎</span><span class="lang-ja">歓迎する</span><span class="lang-ko">환영하다</span></span></div>
+      <div class="vsent"><p>The drum team played music to <b>welcome</b> our guests.<span class="vtr"><span class="lang-en">鼓隊演奏音樂歡迎我們的客人。</span><span class="lang-ja">鼓隊が演奏してお客さんを歓迎しました。</span><span class="lang-ko">고적대가 음악을 연주하며 손님들을 환영했습니다.</span></span></p><button class="speak speak--sm" type="button" data-speak="The drum team played music to welcome our guests." data-audio="../audio/korea-exchange/s-welcome.mp3" aria-label="Listen to the sentence">🔊</button></div></div>
+    <div class="vcard rvl"><button class="speak" type="button" data-speak="perform" data-audio="../audio/korea-exchange/w-perform.mp3" aria-label="Listen to perform">🔊</button>
+      <div class="vmain"><span class="vword">perform</span><span class="vipa">/pɚˈfɔːrm/</span><span class="vmean"><span class="lang-en">表演</span><span class="lang-ja">披露する・演じる</span><span class="lang-ko">공연하다</span></span></div>
+      <div class="vsent"><p>The Korean students <b>performed</b> a dance on the field.<span class="vtr"><span class="lang-en">韓國學生在操場上表演了一支舞。</span><span class="lang-ja">韓国の生徒たちはグラウンドでダンスを披露しました。</span><span class="lang-ko">한국 학생들이 운동장에서 춤을 공연했습니다.</span></span></p><button class="speak speak--sm" type="button" data-speak="The Korean students performed a dance on the field." data-audio="../audio/korea-exchange/s-perform.mp3" aria-label="Listen to the sentence">🔊</button></div></div>
+    <div class="vcard rvl"><button class="speak" type="button" data-speak="gift" data-audio="../audio/korea-exchange/w-gift.mp3" aria-label="Listen to gift">🔊</button>
+      <div class="vmain"><span class="vword">gift</span><span class="vipa">/ɡɪft/</span><span class="vmean"><span class="lang-en">禮物</span><span class="lang-ja">贈り物</span><span class="lang-ko">선물</span></span></div>
+      <div class="vsent"><p>The two principals gave each other <b>gifts</b>.<span class="vtr"><span class="lang-en">兩位校長互贈禮物。</span><span class="lang-ja">両校の校長が贈り物を交換しました。</span><span class="lang-ko">두 교장선생님이 서로 선물을 주고받았습니다.</span></span></p><button class="speak speak--sm" type="button" data-speak="The two principals gave each other gifts." data-audio="../audio/korea-exchange/s-gift.mp3" aria-label="Listen to the sentence">🔊</button></div></div>
+    <div class="vcard rvl"><button class="speak" type="button" data-speak="culture" data-audio="../audio/korea-exchange/w-culture.mp3" aria-label="Listen to culture">🔊</button>
+      <div class="vmain"><span class="vword">culture</span><span class="vipa">/ˈkʌltʃɚ/</span><span class="vmean"><span class="lang-en">文化</span><span class="lang-ja">文化</span><span class="lang-ko">문화</span></span></div>
+      <div class="vsent"><p>Paper-cutting is a part of Taiwanese <b>culture</b>.<span class="vtr"><span class="lang-en">剪紙是臺灣文化的一部分。</span><span class="lang-ja">切り絵は台湾文化の一部です。</span><span class="lang-ko">전지 공예는 대만 문화의 일부입니다.</span></span></p><button class="speak speak--sm" type="button" data-speak="Paper-cutting is a part of Taiwanese culture." data-audio="../audio/korea-exchange/s-culture.mp3" aria-label="Listen to the sentence">🔊</button></div></div>
+    <div class="vcard rvl"><button class="speak" type="button" data-speak="flag" data-audio="../audio/korea-exchange/w-flag.mp3" aria-label="Listen to flag">🔊</button>
+      <div class="vmain"><span class="vword">flag</span><span class="vipa">/flæɡ/</span><span class="vmean"><span class="lang-en">國旗；旗子</span><span class="lang-ja">国旗・旗</span><span class="lang-ko">국기・깃발</span></span></div>
+      <div class="vsent"><p>We drew the <b>flags</b> of Taiwan and Korea on the blackboard.<span class="vtr"><span class="lang-en">我們在黑板上畫了臺灣和韓國的國旗。</span><span class="lang-ja">私たちは黒板に台湾と韓国の国旗を描きました。</span><span class="lang-ko">우리는 칠판에 대만과 한국의 국기를 그렸습니다.</span></span></p><button class="speak speak--sm" type="button" data-speak="We drew the flags of Taiwan and Korea on the blackboard." data-audio="../audio/korea-exchange/s-flag.mp3" aria-label="Listen to the sentence">🔊</button></div></div>
+    <div class="vcard rvl"><button class="speak" type="button" data-speak="friendship" data-audio="../audio/korea-exchange/w-friendship.mp3" aria-label="Listen to friendship">🔊</button>
+      <div class="vmain"><span class="vword">friendship</span><span class="vipa">/ˈfrendʃɪp/</span><span class="vmean"><span class="lang-en">友誼</span><span class="lang-ja">友情</span><span class="lang-ko">우정</span></span></div>
+      <div class="vsent"><p><b>Friendship</b> is not limited by language.<span class="vtr"><span class="lang-en">友誼不受語言限制。</span><span class="lang-ja">友情は言葉に縛られません。</span><span class="lang-ko">우정은 언어에 얽매이지 않습니다.</span></span></p><button class="speak speak--sm" type="button" data-speak="Friendship is not limited by language." data-audio="../audio/korea-exchange/s-friendship.mp3" aria-label="Listen to the sentence">🔊</button></div></div>
+    <div class="vcard rvl"><button class="speak" type="button" data-speak="confident" data-audio="../audio/korea-exchange/w-confident.mp3" aria-label="Listen to confident">🔊</button>
+      <div class="vmain"><span class="vword">confident</span><span class="vipa">/ˈkɑːnfədənt/</span><span class="vmean"><span class="lang-en">有自信的</span><span class="lang-ja">自信のある</span><span class="lang-ko">자신감 있는</span></span></div>
+      <div class="vsent"><p>The dancers looked so <b>confident</b> on stage.<span class="vtr"><span class="lang-en">舞者們在舞臺上看起來好有自信。</span><span class="lang-ja">ダンサーたちは舞台の上でとても堂々としていました。</span><span class="lang-ko">무용수들은 무대 위에서 정말 자신감 있어 보였습니다.</span></span></p><button class="speak speak--sm" type="button" data-speak="The dancers looked so confident on stage." data-audio="../audio/korea-exchange/s-confident.mp3" aria-label="Listen to the sentence">🔊</button></div></div>
+  </div>
+</div></section>
+<section class="lc soft"><div class="wrap">
+  <div class="sec-head center rvl">
+    <p class="eyebrow"><span class="lang-en">Learning Corner · 英語學習角</span><span class="lang-ja">Learning Corner · 英語学習コーナー</span><span class="lang-ko">Learning Corner · 영어 학습 코너</span></p>
+    <h2><span class="lang-en">Matching Game · 配對遊戲</span><span class="lang-ja">Matching Game · マッチングゲーム</span><span class="lang-ko">Matching Game · 짝 맞추기 게임</span></h2>
+    <p class="lead"><span class="lang-en">先點英文單字，再點意思相同的中文。</span><span class="lang-ja">英単語を選んでから、同じ意味の日本語を選びましょう。</span><span class="lang-ko">영어 단어를 먼저 고른 뒤, 같은 뜻의 한국어를 고르세요.</span></p>
+  </div>
+  <div class="game rvl">
+    <p class="game-score"><span class="lang-en">Matched 配對成功</span><span class="lang-ja">Matched 正解</span><span class="lang-ko">Matched 맞춘 개수</span>: <b id="gScore">0</b> / 8</p>
+    <div class="game-board"><div class="gcol" id="gEn"></div><div class="gcol" id="gMean"></div></div>
+    <div class="game-done" id="gDone"><span class="lang-en">🎉 Great job! 全部配對成功，太棒了！</span><span class="lang-ja">🎉 Great job! 全部正解、すばらしい！</span><span class="lang-ko">🎉 Great job! 모두 맞혔어요, 최고예요!</span></div>
+    <button class="game-reset" id="gReset" type="button"><span class="lang-en">↻ Play again · 再玩一次</span><span class="lang-ja">↻ Play again · もう一度</span><span class="lang-ko">↻ Play again · 다시 하기</span></button>
+  </div>
+</div></section>
 <footer><div class="wrap">
   <div class="fgrid">
     <div><h4>Nan Jung Junior High School</h4>
@@ -68,5 +161,48 @@
 </div></footer>
 <script src="../js/main.js"></script>
 <script src="../js/motion.js"></script>
+<script>
+(function(){
+  /* 🔊 natural-voice clips (edge-tts Ava, -8%), device voice as fallback */
+  var cache={},cur=null,curBtn=null;
+  function mark(b){document.querySelectorAll('.speak.is-speaking').forEach(function(x){x.classList.remove('is-speaking');});curBtn=b||null;if(b)b.classList.add('is-speaking');}
+  function tts(text){if(!('speechSynthesis' in window)||!text)return mark(null);try{speechSynthesis.cancel();var u=new SpeechSynthesisUtterance(text);u.lang='en-US';u.rate=.85;u.onend=u.onerror=function(){mark(null);};speechSynthesis.speak(u);}catch(e){mark(null);}}
+  function play(text,src,btn){
+    if(cur){cur.pause();cur.currentTime=0;}
+    if('speechSynthesis' in window)speechSynthesis.cancel();
+    mark(btn);
+    if(!src)return tts(text);
+    var a=cache[src]||(cache[src]=new Audio(src));cur=a;
+    a.onended=function(){if(cur===a)mark(null);};
+    a.onerror=function(){if(cur===a)tts(text);};
+    var p=a.play();if(p&&p.catch)p.catch(function(){if(cur===a)tts(text);});
+  }
+  document.querySelectorAll('.lc button[data-speak]').forEach(function(b){b.addEventListener('click',function(){play(b.getAttribute('data-speak'),b.getAttribute('data-audio'),b);});});
+  function sayWord(w){var b=document.querySelector('.vcard > .speak[data-speak="'+w+'"]');play(w,b&&b.getAttribute('data-audio'),null);}
+
+  /* matching game: English <-> meaning in the reader's language (EN mode = 中文) */
+  var WORDS=[{"en": "exchange", "m": ["交流", "交流", "교류"]}, {"en": "welcome", "m": ["歡迎", "歓迎する", "환영하다"]}, {"en": "perform", "m": ["表演", "披露する", "공연하다"]}, {"en": "gift", "m": ["禮物", "贈り物", "선물"]}, {"en": "culture", "m": ["文化", "文化", "문화"]}, {"en": "flag", "m": ["國旗", "国旗", "국기"]}, {"en": "friendship", "m": ["友誼", "友情", "우정"]}, {"en": "confident", "m": ["有自信的", "自信のある", "자신감 있는"]}];
+  var enCol=document.getElementById('gEn'),mCol=document.getElementById('gMean');
+  var sc=document.getElementById('gScore'),done=document.getElementById('gDone'),reset=document.getElementById('gReset');
+  if(!enCol||!mCol)return;
+  var reduce=window.matchMedia&&matchMedia('(prefers-reduced-motion: reduce)').matches;
+  function confetti(big){if(reduce)return;var n=big?90:18,colors=['#8a2d5f','#b0863f','#e08aa8','#5f1f44','#f3dcc0','#2f8049'];for(var i=0;i<n;i++){var d=document.createElement('div');d.className='confetti';d.style.left=(Math.random()*100)+'vw';d.style.background=colors[Math.floor(Math.random()*colors.length)];d.style.animationDuration=(1.1+Math.random()*1.3)+'s';d.style.animationDelay=(Math.random()*(big?.5:.15))+'s';d.style.width=(7+Math.random()*7)+'px';d.style.height=(10+Math.random()*8)+'px';document.body.appendChild(d);(function(el){setTimeout(function(){el.remove();},big?3400:2700);})(d);}}
+  var selEn=null,matched=0;
+  function shuffle(a){a=a.slice();for(var i=a.length-1;i>0;i--){var j=Math.floor(Math.random()*(i+1)),t=a[i];a[i]=a[j];a[j]=t;}return a;}
+  function fx(el,cls){el.classList.add(cls);setTimeout(function(){el.classList.remove(cls);},520);}
+  function esc(t){var d=document.createElement('div');d.textContent=t;return d.innerHTML;}
+  function tile(w,isMean){var b=document.createElement('button');b.type='button';b.className='gtile'+(isMean?' mean':'');b.dataset.k=w.en;
+    if(isMean)b.innerHTML='<span class="lang-en">'+esc(w.m[0])+'</span><span class="lang-ja">'+esc(w.m[1])+'</span><span class="lang-ko">'+esc(w.m[2])+'</span>';else b.textContent=w.en;return b;}
+  function build(){enCol.innerHTML='';mCol.innerHTML='';selEn=null;matched=0;sc.textContent='0';done.classList.remove('show');
+    shuffle(WORDS).forEach(function(w){var b=tile(w,false);b.addEventListener('click',function(){pickEn(b);});enCol.appendChild(b);});
+    shuffle(WORDS).forEach(function(w){var b=tile(w,true);b.addEventListener('click',function(){pickMean(b);});mCol.appendChild(b);});}
+  function pickEn(b){if(b.classList.contains('done'))return;if(selEn)selEn.classList.remove('sel');selEn=b;b.classList.add('sel');sayWord(b.dataset.k);}
+  function pickMean(b){if(b.classList.contains('done')||!selEn)return;
+    if(b.dataset.k===selEn.dataset.k){var e=selEn;e.classList.remove('sel');e.classList.add('done');b.classList.add('done');fx(e,'pop');fx(b,'pop');confetti(false);selEn=null;matched++;sc.textContent=matched;if(matched===WORDS.length){done.classList.add('show');confetti(true);}}
+    else{fx(b,'shake');fx(selEn,'shake');}}
+  if(reset)reset.addEventListener('click',build);
+  build();
+})();
+</script>
 </body>
 </html>
