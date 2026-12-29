@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#eaeff5);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#274b73);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#eaeff5);border-radius:16px;padding:24px 26px;}
@@ -122,51 +134,79 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Taipei</h2></div>
     <div class="lmk cc-north">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taipei/taipei-101.webp" alt="Taipei 101 rising above the city on a bright day" width="1120" height="630" loading="lazy"></span>
         <h3>Taipei 101<span class="zh">台北101</span><button class="say sm" data-say="Taipei One Oh One" aria-label="Hear">🔊</button></h3>
         <p>This 508-metre tower was the <strong>world's tallest building</strong> from its completion in 2004 until Dubai's Burj Khalifa surpassed it in 2010. To withstand typhoons and earthquakes it houses a massive 660-tonne golden tuned mass damper, and its New Year's Eve fireworks are world-famous.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taipei/palace-museum.webp" alt="The white memorial gate of the National Palace Museum with the museum behind it" width="1120" height="630" loading="lazy"></span>
         <h3>National Palace Museum<span class="zh">國立故宮博物院</span><button class="say sm" data-say="The National Palace Museum" aria-label="Hear">🔊</button></h3>
         <p>Holding nearly 700,000 artifacts, this is widely regarded as the world's <strong>greatest collection of Chinese imperial art</strong>, inherited from the Song, Yuan, Ming and Qing courts. Its two most beloved treasures are the Jadeite Cabbage and the Meat-Shaped Stone.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taipei/cks-memorial-hall.webp" alt="The white walls and blue roof of Chiang Kai-shek Memorial Hall" width="1120" height="630" loading="lazy"></span>
         <h3>Chiang Kai-shek Memorial Hall<span class="zh">中正紀念堂</span><button class="say sm" data-say="Chiang Kai-shek Memorial Hall" aria-label="Hear">🔊</button></h3>
         <p>Completed in 1980, this white-and-blue monument stands at the eastern end of vast <strong>Liberty Square (自由廣場)</strong>, flanked by the National Theater and National Concert Hall — a favorite gathering place in the heart of the city.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taipei/longshan-temple.webp" alt="The front hall of Longshan Temple with its curved, decorated roof" width="1120" height="630" loading="lazy"></span>
         <h3>Longshan Temple<span class="zh">艋舺龍山寺</span><button class="say sm" data-say="Longshan Temple" aria-label="Hear">🔊</button></h3>
         <p>Founded in 1738 by Fujianese settlers in historic Wanhua, this is one of Taipei's <strong>oldest and most revered temples</strong>. Its principal deity is Guanyin, the Bodhisattva of Compassion, though it also enshrines Mazu and many folk gods.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taipei/dihua-street.webp" alt="Old carved shop-house fronts on Dihua Street" width="1120" height="630" loading="lazy"></span>
         <h3>Dadaocheng &amp; Dihua Street<span class="zh">大稻埕與迪化街</span><button class="say sm" data-say="Dadaocheng and Dihua Street" aria-label="Hear">🔊</button></h3>
         <p>Dihua Street is Taipei's <strong>oldest commercial street</strong>, the heart of the historic Dadaocheng tea district. Its handsome old shop-houses still sell tea, herbs, dried goods and fabric, and it hosts Taiwan's busiest Lunar New Year market.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taipei/ximending.webp" alt="The red-brick, eight-sided Red House in Ximending" width="1120" height="630" loading="lazy"></span>
         <h3>Ximending<span class="zh">西門町</span><button class="say sm" data-say="Ximending" aria-label="Hear">🔊</button></h3>
         <p>Developed in the Japanese era as Taipei's first modern entertainment district (町 is Japanese for "district"), Ximending is now a buzzing youth shopping and pop-culture hub — often called <strong>"Taipei's Harajuku"</strong> — anchored by the 1908 octagonal Red House.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taipei/beitou-thermal-valley.webp" alt="Steam rising from the turquoise water of Thermal Valley in Beitou" width="1120" height="630" loading="lazy"></span>
         <h3>Beitou Hot Springs<span class="zh">北投溫泉</span><button class="say sm" data-say="Beitou Hot Springs" aria-label="Hear">🔊</button></h3>
         <p>A district of Taipei City and Taiwan's <strong>most famous hot-spring resort</strong>, developed by the Japanese from the early 1900s. Highlights include the steamy turquoise Thermal Valley and the Hot Spring Museum, housed in a 1913 public bathhouse.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taipei/yangmingshan.webp" alt="Volcanic steam rising from a hillside in Yangmingshan National Park" width="1120" height="630" loading="lazy"></span>
         <h3>Yangmingshan National Park<span class="zh">陽明山國家公園</span><button class="say sm" data-say="Yangmingshan National Park" aria-label="Hear">🔊</button></h3>
         <p>A volcanic park famous for the <strong>Datun Volcano Group</strong>, with fumaroles, sulfur vents and hot springs, plus spring cherry blossoms and azaleas. Its core lies in Taipei's Beitou and Shilin districts, extending into New Taipei City.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taipei/maokong-gondola.webp" alt="Two Maokong Gondola cabins above green treetops" width="1120" height="630" loading="lazy"></span>
         <h3>Maokong Gondola<span class="zh">貓空纜車</span><button class="say sm" data-say="The Maokong Gondola" aria-label="Hear">🔊</button></h3>
         <p>Opened in 2007, this 4.3-km cable car in Wenshan District glides from Taipei Zoo up to the hillside tea village of <strong>Maokong</strong>, famous for Tieguanyin oolong and teahouses with sweeping city views.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taipei/shilin-night-market.webp" alt="Crowds and bright signs at Shilin Night Market" width="1120" height="630" loading="lazy"></span>
         <h3>Shilin Night Market<span class="zh">士林夜市</span><button class="say sm" data-say="Shilin Night Market" aria-label="Hear">🔊</button></h3>
         <p>Widely regarded as Taipei's <strong>largest and most famous night market</strong>, with roots going back to 1909. It's a paradise of street food — oyster omelets, giant fried chicken cutlets and the "large pancake wrapping small pancake."</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taipei/elephant-mountain.webp" alt="Taipei 101 at sunset, framed by trees on Elephant Mountain" width="1120" height="630" loading="lazy"></span>
         <h3>Elephant Mountain (Xiangshan)<span class="zh">象山</span><button class="say sm" data-say="Elephant Mountain" aria-label="Hear">🔊</button></h3>
         <p>A short but steep trail in Xinyi District leading to Taipei's most iconic <strong>viewpoint for photographing Taipei 101</strong> and the city skyline, especially at sunset. The famous "Six Giant Rocks" lookout is minutes from the trailhead.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Taipei,_Taiwan_CBD_Skyline.jpg">Taipei 101</a> · Heeheemalu · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:National_Palace_Museum_Front_View.jpg">National Palace Museum</a> · Latinboy · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_memorial_amk.jpg">Chiang Kai-shek Memorial Hall</a> · AngMoKio · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Bangka_Lungshan_Temple_07.23.jpg">Longshan Temple</a> · Supanut Arunoprayote · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Buildings_along_Dihua_Street_07.23_(2).jpg">Dadaocheng &amp; Dihua Street</a> · Supanut Arunoprayote · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Red-House-Theater-01.jpg">Ximending</a> · CEphoto, Uwe Aranas · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Beitou_Hell_Valley_3.JPG">Beitou Hot Springs</a> · Abasaa · public domain</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:XiaoyoukengJamesHuang002.jpg">Yangmingshan National Park</a> · James CPHuang · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Maokong_Gondola_20210817.jpg">Maokong Gondola</a> · 臺北旅遊網 · free use with attribution</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2009-04-01_Shilin_Night_Market.jpg">Shilin Night Market</a> · Pedro Angelini · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Taipei_Taiwan_Skyline_sunset_2017.jpg">Elephant Mountain (Xiangshan)</a> · george17168 · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 
