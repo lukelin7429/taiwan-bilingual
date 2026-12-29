@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#eaeff5);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#274b73);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#eaeff5);border-radius:16px;padding:24px 26px;}
@@ -122,47 +134,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Keelung</h2></div>
     <div class="lmk cc-north">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/keelung/miaokou.webp" alt="Food stalls and rows of yellow lanterns on a rainy evening at Miaokou Night Market" width="1120" height="630" loading="lazy"></span>
         <h3>Miaokou Night Market<span class="zh">基隆廟口夜市</span><button class="say sm" data-say="Keelung Miaokou Night Market" aria-label="Hear">🔊</button></h3>
         <p>Keelung's most famous attraction, this night market grew up in the 1940s around <strong>Dianji Temple (奠濟宮)</strong> — "miaokou" means "temple mouth." Hundreds of numbered stalls pack the lanes, many running all day, making it one of northern Taiwan's most beloved food destinations.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/keelung/heping-island.webp" alt="Sea-carved sandstone rocks beside the blue sea at Heping Island Geopark" width="1120" height="630" loading="lazy"></span>
         <h3>Heping Island Geopark<span class="zh">和平島地質公園</span><button class="say sm" data-say="Heping Island Geopark" aria-label="Hear">🔊</button></h3>
         <p>A coastal park at the harbor mouth, famous for wind- and sea-eroded sandstone formations, tidal seawater pools and views of Keelung Islet. This is the historic site of the <strong>Spanish Fort San Salvador (1626)</strong>.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/keelung/zhengbin-harbor.webp" alt="Brightly painted houses reflected in the water at Zhengbin Harbor" width="1120" height="630" loading="lazy"></span>
         <h3>Zhengbin Harbor Colorful Houses<span class="zh">正濱漁港彩色屋</span><button class="say sm" data-say="Zhengbin Fishing Harbor" aria-label="Hear">🔊</button></h3>
         <p>A row of waterfront houses painted in vivid <strong>rainbow colors</strong>, reflected in the calm harbor — now one of Keelung's most photographed spots. The port was a major fishing harbor in the Japanese era.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/keelung/wangyou-valley.webp" alt="Green slopes leading down to the sea at Wangyou Valley" width="1120" height="630" loading="lazy"></span>
         <h3>Chaojing Park &amp; Wangyou Valley<span class="zh">潮境公園與忘幽谷</span><button class="say sm" data-say="Chaojing Park and Wangyou Valley" aria-label="Hear">🔊</button></h3>
         <p>A coastal park built on a former landfill, now a green headland with sculptures, sea views and walking trails. The nearby <strong>Wangyou Valley</strong> ("Valley of Forgotten Sorrows") is a quiet grassy coastal hollow popular with hikers.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/keelung/ershawan-fort.webp" alt="The stone gate of Ershawan Fort" width="1120" height="630" loading="lazy"></span>
         <h3>Ershawan Fort<span class="zh">二沙灣砲臺(海門天險)</span><button class="say sm" data-say="Ershawan Fort, the Tenable Gate of the Sea" aria-label="Hear">🔊</button></h3>
         <p>A national historic monument above the harbor, rebuilt by Liu Mingchuan after the Sino-French War. Its surviving stone gate is inscribed <strong>"Haimen Tianxian" (海門天險, "Tenable Gate of the Sea")</strong>, and its ramparts and gun platforms remain.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/keelung/baimiweng-fort.webp" alt="Round gun emplacements on a green hilltop above the sea at Baimiweng Fort" width="1120" height="630" loading="lazy"></span>
         <h3>Baimiweng Fort<span class="zh">白米甕砲臺</span><button class="say sm" data-say="Baimiweng Fort" aria-label="Hear">🔊</button></h3>
         <p>A hilltop fort guarding the western side of the harbor, with a row of open gun emplacements and sweeping <strong>sunset</strong> views over the sea. It forms part of Keelung's ring of historic coastal defenses.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/keelung/zhongzheng-park.webp" alt="The white Guanyin statue between two golden lions in Zhongzheng Park" width="1120" height="630" loading="lazy"></span>
         <h3>Zhongzheng Park &amp; Guanyin Statue<span class="zh">中正公園與觀音大佛</span><button class="say sm" data-say="Zhongzheng Park and the Guanyin statue" aria-label="Hear">🔊</button></h3>
         <p>A hillside park overlooking the harbor, crowned by a large white <strong>Guanyin (Goddess of Mercy) statue</strong>. The park also holds the <strong>Zhupu Altar (主普壇)</strong>, the ceremonial heart of the Keelung Ghost Festival.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/keelung/buddhas-hand-cave.webp" alt="Golden light on the rock walls inside Buddha&#x27;s Hand Cave" width="1120" height="630" loading="lazy"></span>
         <h3>Xiandong &amp; Buddha's Hand Caves<span class="zh">仙洞巖與佛手洞</span><button class="say sm" data-say="Xiandong Cave and Buddha's Hand Cave" aria-label="Hear">🔊</button></h3>
         <p>A temple built into a coastal sea cave, with narrow incense-filled passages and Japanese-era stone carvings. A short walk away, <strong>Buddha's Hand Cave</strong> has a hand-shaped rock formation in its ceiling, carved by natural erosion.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/keelung/maritime-plaza.webp" alt="The harbor at night with the lit KEELUNG sign on the hill" width="1120" height="630" loading="lazy"></span>
         <h3>Maritime Plaza &amp; "KEELUNG" Sign<span class="zh">海洋廣場與山丘字標</span><button class="say sm" data-say="Maritime Plaza and the KEELUNG hillside sign" aria-label="Hear">🔊</button></h3>
         <p>A wooden boardwalk plaza right on the harbor in the city center, with open views of cruise ships, fishing boats and the giant hillside <strong>"KEELUNG"</strong> letters — the city's signature skyline shot.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/keelung/keelung-lighthouse.webp" alt="The white Keelung Lighthouse with Keelung Islet in the distance" width="1120" height="630" loading="lazy"></span>
         <h3>Keelung Lighthouse<span class="zh">基隆燈塔</span><button class="say sm" data-say="Keelung Lighthouse" aria-label="Hear">🔊</button></h3>
         <p>A white lighthouse on the hills near Baimiweng Fort, dating to the Japanese era, overlooking the harbor entrance and shipping lanes — a quiet spot with classic port-and-sea views.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Miaokou_Night_Market_2012-3-8_(cropped).jpg">Miaokou Night Market</a> · Flickr user LWY. · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%92%8C%E5%B9%B3%E5%B3%B6%E5%85%AC%E5%9C%92%E6%B5%B7%E5%85%94%E5%B2%A9_20190804.jpg">Heping Island Geopark</a> · 寺人孟子 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Panoramic_View_of_Zhengbin_Fishing_Port_07.23_(2).jpg">Zhengbin Harbor Colorful Houses</a> · Supanut Arunoprayote · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%9F%BA%E9%9A%86%E6%9C%9B%E5%B9%BD%E8%B0%B7_(32722144270).jpg">Chaojing Park &amp; Wangyou Valley</a> · Yen(yenlife007) · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Ershawan_Battery_0001.jpg">Ershawan Fort</a> · Bigmorr · <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E7%99%BD%E7%B1%B3%E7%94%95%E7%A0%B2%E5%8F%B0%E9%81%A0%E6%99%AF.jpg">Baimiweng Fort</a> · 寺人孟子 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Statue_of_Guanyin_at_Jhongjheng_Park_in_Keelung_02_20250615.jpg">Zhongzheng Park &amp; Guanyin Statue</a> · 阿道 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2022_Buddha%27s_Hand_Cave_TAIWAN.jpg">Xiandong &amp; Buddha's Hand Caves</a> · Taiwankengo · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Keelung_-_Keelung5403.jpg">Maritime Plaza &amp; "KEELUNG" Sign</a> · lumoplank · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%9F%BA%E9%9A%86%E7%87%88%E5%A1%94_Keelung_Lighthouse.jpg">Keelung Lighthouse</a> · Chien-Ping KAO · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 
