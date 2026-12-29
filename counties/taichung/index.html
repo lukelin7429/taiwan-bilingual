@@ -38,6 +38,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#e6f3ec);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#155a41);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#e6f3ec);border-radius:16px;padding:24px 26px;}
@@ -120,47 +132,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Taichung</h2></div>
     <div class="lmk cc-central">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taichung/theater.webp" alt="The curved white walls of the National Taichung Theater" width="1120" height="630" loading="lazy"></span>
         <h3>National Taichung Theater<span class="zh">國家歌劇院</span><button class="say sm" data-say="National Taichung Theater" aria-label="Hear">🔊</button></h3>
         <p>Designed by Japanese architect Toyo Ito and opened in 2016, this opera house is famous for its column-free <strong>"Sound Cave"</strong> structure — flowing, curved walls with no straight lines or beams. Inside are a 2,000-seat grand theater, an 800-seat playhouse and a black-box stage.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taichung/gaomei.webp" alt="The wooden boardwalk and wind turbines at Gaomei Wetlands after sunset" width="1120" height="630" loading="lazy"></span>
         <h3>Gaomei Wetlands<span class="zh">高美濕地</span><button class="say sm" data-say="Gaomei Wetlands" aria-label="Hear">🔊</button></h3>
         <p>A 300-hectare coastal wetland in Qingshui with an 800-metre wooden boardwalk, rows of white wind turbines and mudflats alive with tens of thousands of crabs. It is one of Taiwan's most famous <strong>sunset</strong> spots; the boardwalk closes at high tide.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taichung/rainbow-village.webp" alt="Brightly painted walls and ground in Rainbow Village" width="1120" height="630" loading="lazy"></span>
         <h3>Rainbow Village<span class="zh">彩虹眷村</span><button class="say sm" data-say="Rainbow Village" aria-label="Hear">🔊</button></h3>
         <p>A tiny former military-dependents' village hand-painted in bright colours and figures by veteran <strong>Huang Yung-fu, the "Rainbow Grandpa."</strong> He began painting around 2008 to save his home from demolition, and students rallied to preserve it; he passed away in 2024 at the age of 100.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taichung/miyahara.webp" alt="The red-brick Miyahara building" width="1120" height="630" loading="lazy"></span>
         <h3>Miyahara<span class="zh">宮原眼科</span><button class="say sm" data-say="Miyahara" aria-label="Hear">🔊</button></h3>
         <p>A 1927 red-brick building that was once Taichung's largest eye clinic under a Japanese ophthalmologist. Restored by a pastry brand, it is now a lavish, library-themed shop famous for <strong>ice cream</strong> piled with toppings, pineapple cakes and ornate gift boxes.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taichung/fengjia.webp" alt="Crowds under the lit sign at Fengjia Night Market" width="1120" height="630" loading="lazy"></span>
         <h3>Fengjia Night Market<span class="zh">逢甲夜市</span><button class="say sm" data-say="Fengjia Night Market" aria-label="Hear">🔊</button></h3>
         <p><strong>Taiwan's largest night market</strong>, beside Feng Chia University. With over 1,600 vendors stretching about 1.5 km, it draws 100,000-plus visitors on weekends and is a famous testing ground where new street-food snacks make their debut.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taichung/science-museum.webp" alt="The National Museum of Natural Science" width="1120" height="630" loading="lazy"></span>
         <h3>Museum of Natural Science<span class="zh">國立自然科學博物館</span><button class="say sm" data-say="National Museum of Natural Science" aria-label="Hear">🔊</button></h3>
         <p>Opened in 1986, this was <strong>Taiwan's first science museum</strong> — a six-venue complex with an IMAX theater, life-science and human-culture halls and a tropical botanical garden. It is one of the most-visited museums in the country.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taichung/fine-arts-museum.webp" alt="The National Taiwan Museum of Fine Arts and its red cube sculpture" width="1120" height="630" loading="lazy"></span>
         <h3>National Taiwan Museum of Fine Arts<span class="zh">國立臺灣美術館</span><button class="say sm" data-say="National Taiwan Museum of Fine Arts" aria-label="Hear">🔊</button></h3>
         <p>Founded in 1988, it is one of Asia's largest fine-art museums by exhibition space, with sculpture parks and free admission. Its collection focuses on modern and contemporary Taiwanese art, anchoring the leafy Calligraphy Greenway.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taichung/taichung-park.webp" alt="The Mid-Lake Pavilion in Taichung Park" width="1120" height="630" loading="lazy"></span>
         <h3>Taichung Park &amp; Mid-Lake Pavilion<span class="zh">臺中公園・湖心亭</span><button class="say sm" data-say="Taichung Park and the Mid-Lake Pavilion" aria-label="Hear">🔊</button></h3>
         <p>The city's oldest park, opened in 1903. Its twin-roofed lakeside pavilion was built in 1908 to celebrate the completion of Taiwan's trunk railway, and remains the historic <strong>symbol of Taichung</strong>.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taichung/jenn-lann-temple.webp" alt="The carved golden front of Dajia Jenn Lann Temple" width="1120" height="630" loading="lazy"></span>
         <h3>Dajia Jenn Lann Temple<span class="zh">大甲鎮瀾宮</span><button class="say sm" data-say="Dajia Jenn Lann Temple" aria-label="Hear">🔊</button></h3>
         <p>The Mazu (sea-goddess) temple in Dajia District and the starting point of the famous <strong>Dajia Mazu Pilgrimage</strong>. It is one of Taiwan's most important centres of folk religion.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taichung/xinshe.webp" alt="A castle made of flowers at the Xinshe Flower Sea" width="1120" height="630" loading="lazy"></span>
         <h3>Xinshe Flower Sea<span class="zh">新社花海</span><button class="say sm" data-say="Xinshe Flower Sea" aria-label="Hear">🔊</button></h3>
         <p>A large autumn flower festival in the hilly Xinshe District, often called <strong>"Taiwan's Provence."</strong> Held roughly November to early December, it plants hundreds of thousands of flowers across terraced fields.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:National_Taichung_Theater_aerial_view_2019.jpg">National Taichung Theater</a> · Wpcpey · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Taichung_County_Gaomei_Wetlands_Wildlife_Refuge,_Buslion_Liu.jpg">Gaomei Wetlands</a> · 劉柏辰 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Taichung_Rainbow_Village_29.jpg">Rainbow Village</a> · Zairon · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Miyahara_Eye_Hospital_in_March_2026.jpg">Miyahara</a> · 姒姓賢寧 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:1_fengjia_night_market_2019.jpg">Fengjia Night Market</a> · Chensiyuan · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:National_Museum_of_Natural_Science_in_Taichung_20230823.jpg">Museum of Natural Science</a> · Yu tptw · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%9C%8B%E7%AB%8B%E8%87%BA%E7%81%A3%E7%BE%8E%E8%A1%93%E9%A4%A8%E6%99%AF2.jpg">National Taiwan Museum of Fine Arts</a> · National Taiwan Museum of Fine Arts · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Taichung_Park_Lake_Pavilion_2017-10-29.jpg">Taichung Park &amp; Mid-Lake Pavilion</a> · xiquinhosilva · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Dajia_Jenn_Lann_Temple-03.2024-08-27.jpg">Dajia Jenn Lann Temple</a> · 阿道 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2023%E5%8F%B0%E4%B8%AD%E5%9C%8B%E9%9A%9B%E8%8A%B1%E6%AF%AF%E7%AF%80%E5%8F%8A%E8%BE%B2%E7%89%B9%E7%94%A2%E5%93%81%E8%A1%8C%E9%8A%B7%E5%8D%80%E9%96%8B%E7%AE%B1-4.jpg">Xinshe Flower Sea</a> · 臺中市政府新聞局 · free use with attribution</li>
+      </ul>
+    </details>
   </div>
 </section>
 
