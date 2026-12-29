@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#e3f1f5);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#084e63);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#e3f1f5);border-radius:16px;padding:24px 26px;}
@@ -122,47 +134,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Taitung</h2></div>
     <div class="lmk cc-east">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taitung/luye-highland.webp" alt="Hot-air balloons rising over Luye Highland" width="1120" height="630" loading="lazy"></span>
         <h3>Luye Highland &amp; the Balloon Festival<span class="zh">鹿野高台・熱氣球嘉年華</span><button class="say sm" data-say="Luye Highland and the Taiwan International Balloon Festival" aria-label="Hear">🔊</button></h3>
         <p>A grassy plateau in Luye, home since 2011 to <strong>Asia's signature hot-air balloon fiesta</strong>, held every summer. Dozens of balloons rise at dawn and dusk, and evening "night glow" concerts light up the field.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taitung/mr-brown-avenue.webp" alt="The famous lone tree beside golden rice fields near Mr. Brown Avenue" width="1120" height="630" loading="lazy"></span>
         <h3>Mr. Brown Avenue &amp; Kaneshiro Tree<span class="zh">伯朗大道・金城武樹</span><button class="say sm" data-say="Mr Brown Avenue and the Takeshi Kaneshiro tree" aria-label="Hear">🔊</button></h3>
         <p>A roughly 2.2-km tree-lined farm road through the Chishang rice paddies, with <strong>no power poles</strong> to break the view. The lone autumn-maple tree became famous after actor Takeshi Kaneshiro filmed an airline commercial beside it in 2013.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taitung/chishang-rice-fields.webp" alt="A winding road through the green rice fields of Chishang" width="1120" height="630" loading="lazy"></span>
         <h3>Chishang Rice Paddies<span class="zh">池上稻田</span><button class="say sm" data-say="Chishang rice paddies" aria-label="Hear">🔊</button></h3>
         <p>Chishang produces <strong>Taiwan's most famous rice</strong>, grown in the clean water and wide light of the East Rift Valley. The region is also the home of the classic Chishang lunchbox (池上便當), a railway-bento tradition built on its fragrant rice.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taitung/sanxiantai.webp" alt="The wave-shaped arches of the Sanxiantai footbridge" width="1120" height="630" loading="lazy"></span>
         <h3>Sanxiantai<span class="zh">三仙台</span><button class="say sm" data-say="Sanxiantai" aria-label="Hear">🔊</button></h3>
         <p>An offshore islet in Chenggong, reached by an iconic <strong>eight-arched footbridge</strong> that undulates over the sea like a dragon. Its name, "Three Immortals' Platform," comes from a legend that three of the Eight Immortals once landed on its great rocks.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taitung/xiaoyeliu.webp" alt="Long rows of sandstone running into the sea at Xiaoyeliu" width="1120" height="630" loading="lazy"></span>
         <h3>Xiaoyeliu<span class="zh">小野柳</span><button class="say sm" data-say="Xiaoyeliu" aria-label="Hear">🔊</button></h3>
         <p>A stretch of dramatically <strong>eroded coastal rock</strong> just north of Fugang Harbor near Taitung City, where sandstone and shale have weathered into honeycomb, tofu-block and mushroom shapes — a natural sculpture park by the Pacific.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taitung/green-island.webp" alt="The white lighthouse on Green Island" width="1120" height="630" loading="lazy"></span>
         <h3>Green Island (Lyudao)<span class="zh">綠島</span><button class="say sm" data-say="Green Island" aria-label="Hear">🔊</button></h3>
         <p>A small volcanic island famed for snorkeling and diving. Its Zhaori Hot Spring is one of only <strong>three seawater hot springs</strong> in the world. The island also holds the White Terror Green Island Memorial Park, a sobering human-rights memorial on the site of a former political prison.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taitung/orchid-island.webp" alt="Orchid Island seen from the air, surrounded by deep blue sea" width="1120" height="630" loading="lazy"></span>
         <h3>Orchid Island (Lanyu)<span class="zh">蘭嶼</span><button class="say sm" data-say="Orchid Island" aria-label="Hear">🔊</button></h3>
         <p>A volcanic island southeast of Taitung and the home of the <strong>Tao (Yami) people</strong>, Taiwan's only ocean-based Indigenous culture. It is famous for hand-built <em>tatala</em> plank canoes (made without a single nail), traditional half-underground houses, and its flying-fish culture.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taitung/museum-of-prehistory.webp" alt="Palm trees in front of the National Museum of Prehistory" width="1120" height="630" loading="lazy"></span>
         <h3>Museum of Prehistory &amp; Beinan Park<span class="zh">史前館・卑南遺址公園</span><button class="say sm" data-say="The National Museum of Prehistory and Beinan Site Park" aria-label="Hear">🔊</button></h3>
         <p>Taiwan's national museum of <strong>prehistory and Indigenous cultures</strong>, born from the 1980 discovery of the Beinan Site. The nearby archaeological park preserves the site's monolithic stone pillars and exhibits the slate coffins and jade of the 3,000-year-old Beinan Culture.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taitung/tiehua-music-village.webp" alt="A singer playing guitar outdoors at Tiehua Music Village" width="1120" height="630" loading="lazy"></span>
         <h3>Tiehua Village<span class="zh">鐵花村</span><button class="say sm" data-say="Tiehua Village" aria-label="Hear">🔊</button></h3>
         <p>A <strong>live-music and creative-market village</strong> in central Taitung City, converted from old railway warehouses. It is a hub of Taiwan's rich Indigenous music scene, with regular evening performances and a weekend "slow market."</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taitung/dulan.webp" alt="The old sugar factory in Dulan, now an arts space" width="1120" height="630" loading="lazy"></span>
         <h3>Dulan &amp; the Surf Coast<span class="zh">都蘭・衝浪海岸</span><button class="say sm" data-say="Dulan and the surf coast" aria-label="Hear">🔊</button></h3>
         <p>Dulan is an Amis village turned artist-and-surf town, a center of "slow living" arts. Nearby <strong>Jinzun and Donghe</strong> are among Taiwan's best surf breaks, drawing surfers to the warm Pacific year-round.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Hot_air_balloons_in_Luyeh.jpg">Luye Highland &amp; the Balloon Festival</a> · S099001 · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E9%87%91%E5%9F%8E%E6%AD%A6%E6%A8%B9_(14545001530).jpg">Mr. Brown Avenue &amp; Kaneshiro Tree</a> · JianEn Yu · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Chishang_Heaven_Road_pass_trough_green_rice_field.jpg">Chishang Rice Paddies</a> · 大雄 汪 · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Taitung-County_Taiwan_Sansiantai-Bridge-02.jpg">Sanxiantai</a> · CEphoto, Uwe Aranas · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Xiao_Yehliu.jpg">Xiaoyeliu</a> · Chongkian · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Lu-tao_Lighthouse_west.JPG">Green Island (Lyudao)</a> · Ying-lung LU · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:06.21_%E5%89%AF%E7%B8%BD%E7%B5%B1%E5%8F%83%E8%A8%AA%E3%80%8C%E9%87%8E%E9%8A%80%E9%83%A8%E8%90%BD%E5%9C%B0%E4%B8%8B%E5%B1%8B%E3%80%8D_(50029231857).jpg">Orchid Island (Lanyu)</a> · 總統府 · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:National_Museum_of_Prehistory,_Taitung_02.jpg">Museum of Prehistory &amp; Beinan Park</a> · Kdm852 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:06.30_%E7%B8%BD%E7%B5%B1%E5%8F%83%E8%A8%AA%E9%90%B5%E8%8A%B1%E6%9D%91_(48160081556).jpg">Tiehua Village</a> · 總統府 · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Dulan_Taiwan_Sugar-Factory-01.jpg">Dulan &amp; the Surf Coast</a> · CEphoto, Uwe Aranas · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 

@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#f3e9f6);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#592a66);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#f3e9f6);border-radius:16px;padding:24px 26px;}
@@ -122,47 +134,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Kinmen</h2></div>
     <div class="lmk cc-island">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kinmen/kinmen-national-park.webp" alt="Swallowtail roofs between two old houses in Kinmen National Park" width="1120" height="630" loading="lazy"></span>
         <h3>Kinmen National Park<span class="zh">金門國家公園</span><button class="say sm" data-say="Kinmen National Park" aria-label="Hear">🔊</button></h3>
         <p>Established in 1995, this is <strong>Taiwan's only national park centered on battlefield and cultural heritage</strong> rather than pure wilderness, protecting historic Fujian villages, overseas-Chinese mansions, war sites, tunnels and wildlife.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kinmen/zhaishan-tunnel.webp" alt="Green water around a huge granite pillar inside Zhaishan Tunnel" width="1120" height="630" loading="lazy"></span>
         <h3>Zhaishan Tunnel<span class="zh">翟山坑道</span><button class="say sm" data-say="Zhaishan Tunnel" aria-label="Hear">🔊</button></h3>
         <p>An A-shaped tunnel carved by hand into solid granite (1961–1966) to shelter military supply boats, its waterway about 357 m long. With the boats long gone, its remarkable <strong>acoustics</strong> now host the annual Kinmen Tunnel Music Festival.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kinmen/shuitou-village.webp" alt="The ornate 1930s Jinshui Elementary School in Shuitou Village" width="1120" height="630" loading="lazy"></span>
         <h3>Shuitou Village &amp; Deyue Mansion<span class="zh">水頭聚落・得月樓</span><button class="say sm" data-say="Shuitou Village and Deyue Mansion" aria-label="Hear">🔊</button></h3>
         <p>One of Kinmen's best-preserved <strong>qiaoxiang villages</strong>, full of Western-Fujian "yanglou" mansions built with overseas remittances in the 1920s–30s. Its icon is the Deyue Tower, a tall defensive gun tower built to guard against bandits and pirates.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kinmen/qionglin-village.webp" alt="A brightly painted ancestral hall in Qionglin Village" width="1120" height="630" loading="lazy"></span>
         <h3>Qionglin Village &amp; Combat Tunnels<span class="zh">瓊林聚落・戰鬥坑道</span><button class="say sm" data-say="Qionglin Village and Combat Tunnels" aria-label="Hear">🔊</button></h3>
         <p>A historic Minnan clan village whose civil-defense tunnel network — about 1,355 m with a dozen entrances, an underground command post and bunkers — is the largest in Kinmen, earning Qionglin its nickname <strong>"Combat Village."</strong></p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kinmen/guningtou-museum.webp" alt="The soldier statue in front of the Guningtou Battle Museum" width="1120" height="630" loading="lazy"></span>
         <h3>Guningtou Battle Museum<span class="zh">古寧頭戰史館</span><button class="say sm" data-say="The Guningtou Battle Museum" aria-label="Hear">🔊</button></h3>
         <p>Opened in 1984 on the site of the 1949 battle, this museum recounts the Battle of Guningtou through dioramas, weapons and oil paintings, marking the defensive engagement that shaped Kinmen's fate.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kinmen/823-artillery-museum.webp" alt="The red pillars at the entrance of the August 23 Artillery Battle Museum" width="1120" height="630" loading="lazy"></span>
         <h3>August 23 Artillery Battle Museum<span class="zh">八二三戰史館</span><button class="say sm" data-say="The August 23 Artillery Battle Museum" aria-label="Hear">🔊</button></h3>
         <p>Commemorates the 1958 bombardment (the Second Taiwan Strait Crisis), displaying artillery, photographs and records of the hundreds of thousands of shells that fell on the islands.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kinmen/mashan-observation-post.webp" alt="The painted wall and entrance path at the Mashan Observation Post" width="1120" height="630" loading="lazy"></span>
         <h3>Mashan Observation Post<span class="zh">馬山觀測站</span><button class="say sm" data-say="Mashan Observation Post" aria-label="Hear">🔊</button></h3>
         <p>Kinmen's <strong>closest point to mainland China</strong>, on the northeast tip. Through observation binoculars you can see Xiamen across water only about 1,800 m wide at low tide; it once broadcast appeals to PLA soldiers.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kinmen/juguang-tower.webp" alt="Juguang Tower under a wide blue sky" width="1120" height="630" loading="lazy"></span>
         <h3>Juguang Tower<span class="zh">莒光樓</span><button class="say sm" data-say="Juguang Tower" aria-label="Hear">🔊</button></h3>
         <p>A palace-style landmark tower built 1952–53 to honor the soldiers who fell at Guningtou. With its emerald-tiled roof, it is one of Kinmen's most photographed buildings and long featured on ROC stamps.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kinmen/wentai-pagoda.webp" alt="The slim stone Wentai Pagoda standing on large boulders" width="1120" height="630" loading="lazy"></span>
         <h3>Wentai Pagoda<span class="zh">文臺寶塔</span><button class="say sm" data-say="Wentai Pagoda" aria-label="Hear">🔊</button></h3>
         <p>A Ming-era granite pagoda built in 1387, one of Kinmen's <strong>oldest structures</strong>, originally serving as a navigational landmark for ships and as part of coastal defense against pirates.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kinmen/wind-lion-god.webp" alt="A blue Wind Lion God statue guarding Xiguoshan Village" width="1120" height="630" loading="lazy"></span>
         <h3>Wind Lion Gods<span class="zh">風獅爺</span><button class="say sm" data-say="The Wind Lion Gods" aria-label="Hear">🔊</button></h3>
         <p>Roughly 100 carved <strong>stone lion-deities</strong> stand guard across Kinmen's villages, facing the fierce winds to ward off bad luck and evil. Some are weathered and fierce, others freshly painted in bright colors — the island's most beloved icon.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Kinmen_KoChunYang_006.jpg">Kinmen National Park</a> · Ko-Chun Yang · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E7%BF%9F%E5%B1%B1%E5%9D%91%E9%81%93.jpg">Zhaishan Tunnel</a> · 賴聖文 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Jinshui_Elementary_School,_Kinmen_2017-10-30.jpg">Shuitou Village &amp; Deyue Mansion</a> · chsyang · public domain</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E7%93%8A%E6%9E%97%E8%94%A1%E6%B0%8F%E7%A5%A0%E5%A0%82..DSC_0230.jpg">Qionglin Village &amp; Combat Tunnels</a> · 顏錫沂2 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%8F%A4%E5%AE%81%E5%A4%B4%E6%88%98%E5%8F%B2%E9%A6%86_-_Guningtou_War_Museum_-_2014.05_-_panoramio.jpg">Guningtou Battle Museum</a> · rheins · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Aug.23_Artillery_Battle_Museum_20160620.jpg">August 23 Artillery Battle Museum</a> · 翁維德 (Wei-Te Wong) · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Huanwoheshan_in_Mashan.JPG">Mashan Observation Post</a> · The original uploader was Koika at Chinese Wikipedia. · <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E8%8E%92%E5%85%89%E6%A8%93002.jpg">Juguang Tower</a> · Yang yang end · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E6%96%87%E8%87%BA%E5%AF%B6%E5%A1%94(3).jpg">Wentai Pagoda</a> · 寺人孟子 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E6%98%94%E6%9E%9C%E5%B1%B1%E9%A3%8E%E7%8B%AE%E7%88%B7_-_Wind_Lion_in_Xiguoshan_Village_-_2015.01_-_panoramio.jpg">Wind Lion Gods</a> · rheins · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 

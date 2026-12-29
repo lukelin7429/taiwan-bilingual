@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#f3e9f6);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#592a66);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#f3e9f6);border-radius:16px;padding:24px 26px;}
@@ -122,47 +134,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Penghu</h2></div>
     <div class="lmk cc-island">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/penghu/penghu-tianhou-temple.webp" alt="Red lanterns at the front of the Penghu Tianhou Temple" width="1120" height="630" loading="lazy"></span>
         <h3>Penghu Tianhou Temple<span class="zh">澎湖天后宮</span><button class="say sm" data-say="Penghu Tianhou Temple" aria-label="Hear">🔊</button></h3>
         <p><strong>Taiwan's oldest Mazu temple</strong>, dated to 1604, in the heart of Magong. A 1604 granite stele inside — commemorating Ming commander Shen You-rong's demand that the Dutch leave Penghu — is the oldest temple stele in Taiwan.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/penghu/twin-hearts-stone-weir.webp" alt="The heart-shaped Twin Hearts Stone Weir in bright blue water" width="1120" height="630" loading="lazy"></span>
         <h3>Twin-Hearts Stone Weir<span class="zh">七美雙心石滬</span><button class="say sm" data-say="The Twin-Hearts Stone Weir" aria-label="Hear">🔊</button></h3>
         <p>On Qimei Island, the most famous and best-preserved of Penghu's tidal stone weirs, built of basalt and coral into a <strong>double-heart shape</strong> that traps fish at low tide. Now an icon of romance and Penghu's most photographed sight.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/penghu/daguoye-basalt.webp" alt="Tall basalt columns reflected in the water at Daguoye" width="1120" height="630" loading="lazy"></span>
         <h3>Daguoye Columnar Basalt<span class="zh">大菓葉柱狀玄武岩</span><button class="say sm" data-say="Daguoye Columnar Basalt" aria-label="Hear">🔊</button></h3>
         <p>In Xiyu, a dramatic cliff of <strong>hexagonal basalt columns</strong>, accidentally uncovered during Japanese-era wharf works. After heavy rain, a pool at its base mirrors the pillars for a famous reflection.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/penghu/penghu-great-bridge.webp" alt="The white arch at the entrance of the Penghu Great Bridge" width="1120" height="630" loading="lazy"></span>
         <h3>Penghu Great Bridge<span class="zh">澎湖跨海大橋</span><button class="say sm" data-say="The Penghu Great Bridge" aria-label="Hear">🔊</button></h3>
         <p>A 2,494-metre bridge across the Houmen Channel linking Baisha and Xiyu islands. First opened in 1970, it was once billed as the <strong>first sea-crossing bridge in the Far East</strong> and remains a signature Penghu landmark.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/penghu/whale-cave.webp" alt="Whale Cave, a natural arch in the black basalt cliff" width="1120" height="630" loading="lazy"></span>
         <h3>Whale Cave (Xiyu)<span class="zh">西嶼鯨魚洞</span><button class="say sm" data-say="The Whale Cave" aria-label="Hear">🔊</button></h3>
         <p>In Xiaomen Village, a <strong>sea arch</strong> carved by wind and waves from a basalt cliff. Locals thought the eroded rock resembled a whale, giving the cave its name.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/penghu/xiyu-western-fort.webp" alt="The stone gateway and tunnel of the Xiyu Western Fort" width="1120" height="630" loading="lazy"></span>
         <h3>Xiyu Western Fort<span class="zh">西嶼西臺</span><button class="say sm" data-say="Xiyu Western Fort" aria-label="Hear">🔊</button></h3>
         <p>Penghu's largest and best-preserved historic fortress (about 8 hectares), built under Qing official Liu Ming-chuan in the late 1880s after the French attack. Stone-arched gates and a <strong>maze of underground tunnels</strong> remain.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/penghu/tongliang-banyan.webp" alt="Hanging roots and lanterns under the Tongliang Great Banyan" width="1120" height="630" loading="lazy"></span>
         <h3>Tongliang Great Banyan<span class="zh">通梁古榕</span><button class="say sm" data-say="The Tongliang Great Banyan" aria-label="Hear">🔊</button></h3>
         <p>A 300-plus-year-old banyan in front of Bao'an Temple in Tongliang — the oldest banyan on Penghu's main island. Dozens of aerial roots have spread it into a <strong>"mini forest"</strong> over 660 square metres; it is the county tree.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/penghu/magong-old-street.webp" alt="An old red-framed shopfront on Zhongyang Street in Magong" width="1120" height="630" loading="lazy"></span>
         <h3>Magong Old Street &amp; Four-Eyed Well<span class="zh">馬公中央老街・四眼井</span><button class="say sm" data-say="Magong Old Street and the Four-Eyed Well" aria-label="Hear">🔊</button></h3>
         <p>Penghu's oldest street, the first Ming-era settlement in the islands. At its north end is the <strong>Four-Eyed Well</strong>, Penghu's oldest well — a single source capped with a stone slab pierced by four round holes so several people could draw water at once.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/penghu/jibei-island.webp" alt="The harbour of Jibei Island seen from the air" width="1120" height="630" loading="lazy"></span>
         <h3>Jibei Island &amp; Sand Tail<span class="zh">吉貝嶼・沙尾</span><button class="say sm" data-say="Jibei Island and the Sand Tail" aria-label="Hear">🔊</button></h3>
         <p>The largest island in Penghu's North Sea, famous for its <strong>Sand Tail</strong> — a long white spit of coral and shell fragments reaching into turquoise shallows, shifting with the seasonal currents — a top spot for swimming and water sports.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/penghu/tongpan-island.webp" alt="The basalt-column cliffs of Tongpan Island rising from the sea" width="1120" height="630" loading="lazy"></span>
         <h3>Tongpan Island Geopark<span class="zh">桶盤嶼地質公園</span><button class="say sm" data-say="Tongpan Island Geopark" aria-label="Hear">🔊</button></h3>
         <p>A small island south of Magong, ringed by towering <strong>columnar basalt pillars</strong> (some up to ~30 m). Often called the "Yellowstone of Penghu," it shows the islands' most spectacular basalt jointing.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E6%BE%8E%E6%B9%96%E5%A4%A9%E5%90%8E%E5%AE%AE_%E5%A4%96%E8%A7%80.jpg">Penghu Tianhou Temple</a> · TroyJiang · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Penghu_National_Scenic_Area,_Tourism_Administration_1.jpg">Twin-Hearts Stone Weir</a> · Tourism Administration, MOTC · free use with attribution</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E6%BE%8E%E6%B9%96%E5%A4%A7%E6%9E%9C%E8%91%89%E7%8E%84%E6%AD%A6%E5%B2%A9.jpg">Daguoye Columnar Basalt</a> · Wargash107 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Penghu_Great_Bridge.jpg">Penghu Great Bridge</a> · Mark Yang · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Whale_Cave_on_Siaomen_Island.jpg">Whale Cave (Xiyu)</a> · okman450 · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E5%B6%BC%E8%A5%BF%E8%87%BA_%E6%BE%8E%E6%B9%96%E7%B8%A3_%E5%9C%8B%E5%AE%9A%E5%8F%A4%E8%B9%9F%E9%97%9C%E5%A1%9E_Venation_1.JPG">Xiyu Western Fort</a> · Venation · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Tongliang_Great_Banyan_20260923.jpg">Tongliang Great Banyan</a> · S8321414 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Snapshot,_Zhongyang_Street,_Penghu,_Taiwan,_%E9%9A%A8%E6%8B%8D,_%E4%B8%AD%E5%A4%AE%E8%A1%97,_%E4%B8%AD%E5%A4%AE%E8%80%81%E8%A1%97,_%E5%A4%A7%E4%BA%95%E8%A1%97,_%E6%BE%8E%E6%B9%96,_%E5%8F%B0%E7%81%A3_(cropped).jpg">Magong Old Street &amp; Four-Eyed Well</a> · bryan... · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E7%99%BD%E6%B2%99%E9%84%89%E5%90%89%E8%B2%9D%E6%BC%81%E6%B8%AF.jpg">Jibei Island &amp; Sand Tail</a> · 許玉河（隘門國小） · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Columnar_Igneous_Rocks_on_Tongpan_island_in_Taiwan.jpg">Tongpan Island Geopark</a> · Carrie Kellenberger (globetrotter on Flickr) https://www.flickr.com/photos/globe · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 

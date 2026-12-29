@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#f7f0e2);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#7d5827);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#f7f0e2);border-radius:16px;padding:24px 26px;}
@@ -122,47 +134,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Chiayi City</h2></div>
     <div class="lmk cc-south">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi-city/chiayi-park-sun-shooting-tower.webp" alt="The Sun-Shooting Tower rising behind the trees of Chiayi Park" width="1120" height="630" loading="lazy"></span>
         <h3>Chiayi Park &amp; Sun-Shooting Tower<span class="zh">嘉義公園・射日塔</span><button class="say sm" data-say="Chiayi Park and the Sun-Shooting Tower" aria-label="Hear">🔊</button></h3>
         <p>The city's grand old park sits on the former grounds of the Japanese-era Chiayi Shrine. On the shrine's site rises the 62-metre <strong>Sun-Shooting Tower</strong>, its split form evoking a giant Alishan cypress log and its theme drawn from the Indigenous myth of heroes shooting down an extra sun.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi-city/hinoki-village.webp" alt="A restored Japanese-era wooden house with red lanterns in Hinoki Village" width="1120" height="630" loading="lazy"></span>
         <h3>Hinoki Village<span class="zh">檜意森活村</span><button class="say sm" data-say="Hinoki Village" aria-label="Hear">🔊</button></h3>
         <p>A restored cluster of Japanese-era forestry dormitories — about 29 wooden buildings across some 3.4 hectares — now <strong>Taiwan's largest Japanese-style architectural complex</strong> and its first forestry-themed cultural-creative park, a lovely place to feel the city's cypress-era past.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi-city/beimen-station.webp" alt="The green wooden Beimen Station of the Alishan Forest Railway" width="1120" height="630" loading="lazy"></span>
         <h3>Alishan Railway Garage Park &amp; Beimen Station<span class="zh">阿里山森林鐵路車庫園區・北門驛</span><button class="say sm" data-say="The Alishan Forest Railway Garage Park and Beimen Station" aria-label="Hear">🔊</button></h3>
         <p>Beimen Station is the historic in-city <strong>starting point of the Alishan Forest Railway</strong>, a charming wooden depot full of nostalgia. The nearby Garage Park displays vintage locomotives, including the steam engines that once hauled cypress down the mountain.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi-city/chiayi-city-god-temple.webp" alt="The golden, richly decorated front of the Chiayi City God Temple" width="1120" height="630" loading="lazy"></span>
         <h3>Chiayi City God Temple<span class="zh">嘉義城隍廟</span><button class="say sm" data-say="Chiayi City God Temple" aria-label="Hear">🔊</button></h3>
         <p>Founded in 1715 by the county magistrate Zhou Zhongxuan, this is one of old Tsulo's great historic temples and a national monument, renowned for exquisite craftsmanship including koji (Cochin) pottery by master artisans.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi-city/chiayi-old-prison.webp" alt="The white arched gateway of the Chiayi Old Prison" width="1120" height="630" loading="lazy"></span>
         <h3>Chiayi Old Prison<span class="zh">嘉義舊監獄</span><button class="say sm" data-say="The Chiayi Old Prison" aria-label="Hear">🔊</button></h3>
         <p>Built 1919–1922, this is <strong>Taiwan's only fully preserved Japanese-era prison</strong> and a national monument, now the country's only Prison Museum. Its rare Pennsylvania-style radial layout is one of only two such surviving examples in the world. Free admission, with guided tours.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi-city/chiayi-art-museum.webp" alt="The curved corner of the 1930s building that is now the Chiayi Art Museum" width="1120" height="630" loading="lazy"></span>
         <h3>Chiayi Art Museum<span class="zh">嘉義市立美術館</span><button class="say sm" data-say="Chiayi Art Museum" aria-label="Hear">🔊</button></h3>
         <p>The city's art museum occupies the elegant former Monopoly Bureau building, a 1936 modernist design — a fitting home for the legacy of <strong>Chen Cheng-po</strong>, the pioneering Chiayi-born painter, and a hub of the city's strong art identity.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi-city/baseball-stadium.webp" alt="The front of the Chiayi City baseball stadium" width="1120" height="630" loading="lazy"></span>
         <h3>KANO Baseball Stadium &amp; Statue<span class="zh">嘉義市立棒球場・KANO雕像</span><button class="say sm" data-say="The KANO baseball stadium and statue" aria-label="Hear">🔊</button></h3>
         <p>Chiayi is a baseball town, and its ballpark celebrates it. A <strong>golden statue</strong> at a central traffic circle — modeled on KANO ace pitcher Wu Mingjie — became a city symbol after the 2014 film, and the KANO Park features a giant aluminum "baseball" sculpture.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi-city/chiayi-municipal-museum.webp" alt="The Chiayi Municipal Museum, which shows the city&#x27;s koji pottery" width="1120" height="630" loading="lazy"></span>
         <h3>Koji Pottery Museum<span class="zh">交趾陶館</span><button class="say sm" data-say="The Koji Pottery Museum" aria-label="Hear">🔊</button></h3>
         <p>Greater Chiayi is the heartland of <strong>koji (Cochin) pottery (交趾陶)</strong>, a vivid low-fired ceramic art used to decorate temple roofs and walls. The city's museum showcases this distinctive local craft.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi-city/wenhua-road-night-market.webp" alt="Neon signs along Wenhua Road at night" width="1120" height="630" loading="lazy"></span>
         <h3>Wenhua Road Night Market<span class="zh">文化路夜市</span><button class="say sm" data-say="Wenhua Road Night Market" aria-label="Hear">🔊</button></h3>
         <p>The city's most famous night market, where Wenhua Road becomes a pedestrian zone each evening — the place to graze on Chiayi turkey rice, cold noodles and countless local snacks.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi-city/tropic-of-cancer.webp" alt="The white Tropic of Cancer monument and Solar Exploration Center in Chiayi" width="1120" height="630" loading="lazy"></span>
         <h3>Tropic of Cancer<span class="zh">北回歸線</span><button class="say sm" data-say="The Tropic of Cancer" aria-label="Hear">🔊</button></h3>
         <p>Chiayi sits right on the Tropic of Cancer, the line that divides the tropics from the subtropics. The famous marker monument and Solar Astronomical Park lie just south of the city in the county — but the line is woven deep into the city's identity.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:View_through_trees_to_Sun_Shooting_Tower.jpg">Chiayi Park &amp; Sun-Shooting Tower</a> · Blowing Puffer Fish · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:KANO_Story_House,_Hinoki_Village_20151029.jpg">Hinoki Village</a> · Asacyan · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%8C%97%E9%96%80%E9%A9%9B.JPG">Alishan Railway Garage Park &amp; Beimen Station</a> · 勤岸 · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2022%E5%B9%B4%E7%9A%84%E5%98%89%E7%BE%A9%E5%9F%8E%E9%9A%8D%E5%BB%9F.jpg">Chiayi City God Temple</a> · Mrmarkertw · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2022%E5%B9%B4%E7%9A%84%E5%98%89%E7%BE%A9%E8%88%8A%E7%9B%A3%E7%8D%84%E5%85%A5%E5%8F%A3%E3%80%82.jpg">Chiayi Old Prison</a> · Mrmarkertw · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2022%E5%B9%B4%E7%9A%84%E8%8F%B8%E9%85%92%E5%85%AC%E8%B3%A3%E5%B1%80%E5%98%89%E7%BE%A9%E5%88%86%E5%B1%80.jpg">Chiayi Art Museum</a> · Mrmarkertw · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Chiayi_City_Municipal_Baseball_Stadium_20240328.jpg">KANO Baseball Stadium &amp; Statue</a> · 阿道 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E6%88%B6%E5%A4%96%E7%85%A7-02.jpg">Koji Pottery Museum</a> · 嘉義市立博物館 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Wenhua_Road,_near_Lanjing_Street,_Chiayi_City_(Taiwan).jpg">Wenhua Road Night Market</a> · Mk2010 · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Tropic_of_Cancer_Monument_in_Chiayi_Taiwan_02.jpg">Tropic of Cancer</a> · chia ying Yang · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 

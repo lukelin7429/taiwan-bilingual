@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#f7f0e2);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#7d5827);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#f7f0e2);border-radius:16px;padding:24px 26px;}
@@ -122,51 +134,79 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Kaohsiung</h2></div>
     <div class="lmk cc-south">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kaohsiung/love-river.webp" alt="Flowers and tall buildings along the bank of the Love River" width="1120" height="630" loading="lazy"></span>
         <h3>Love River<span class="zh">愛河</span><button class="say sm" data-say="Love River" aria-label="Hear">🔊</button></h3>
         <p>A river running through the heart of downtown Kaohsiung, once badly polluted by industry and now a beloved leisure spot with riverside walkways, cafés and <strong>evening boat cruises</strong> lit up after dark.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kaohsiung/pier-2-art-center.webp" alt="A light-rail tram passing the murals and robot sculpture at Pier-2 Art Center" width="1120" height="630" loading="lazy"></span>
         <h3>Pier-2 Art Center<span class="zh">駁二藝術特區</span><button class="say sm" data-say="Pier-2 Art Center" aria-label="Hear">🔊</button></h3>
         <p>A cluster of 1970s-era port <strong>warehouses</strong>, rediscovered in 2000 and turned into a vibrant arts district by 2002. Today it is full of galleries, studios, street art, shops, cafés and music venues along the old harbourfront.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kaohsiung/dragon-and-tiger-pagodas.webp" alt="The Dragon and Tiger Pagodas on Lotus Pond" width="1120" height="630" loading="lazy"></span>
         <h3>Dragon &amp; Tiger Pagodas<span class="zh">蓮池潭龍虎塔</span><button class="say sm" data-say="The Dragon and Tiger Pagodas" aria-label="Hear">🔊</button></h3>
         <p>A pair of colourful pagodas on Lotus Pond where visitors <strong>enter through the dragon's mouth and exit through the tiger's</strong>, said to turn bad luck into good. Nearby stand the Spring and Autumn Pavilions, ringing the temple-lined lake.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kaohsiung/buddha-museum.webp" alt="Tall pagodas lining the path to the Big Buddha at the Fo Guang Shan Buddha Museum" width="1120" height="630" loading="lazy"></span>
         <h3>Fo Guang Shan Buddha Museum<span class="zh">佛光山佛陀紀念館</span><button class="say sm" data-say="Fo Guang Shan Buddha Museum" aria-label="Hear">🔊</button></h3>
         <p>The cultural centre of the Fo Guang Shan Buddhist order, crowned by the <strong>Fo Guang Big Buddha</strong> — a seated bronze statue 50 m tall (108 m with its base), said to be the world's tallest seated bronze Buddha.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kaohsiung/cijin-island.webp" alt="Evening lights over the rooftops of Cijin Island and Kaohsiung Harbour" width="1120" height="630" loading="lazy"></span>
         <h3>Cijin Island<span class="zh">旗津</span><button class="say sm" data-say="Cijin Island" aria-label="Hear">🔊</button></h3>
         <p>A long, narrow barrier island reached by a short <strong>ferry</strong> from Gushan, famous for its beach, the old Cihou Lighthouse and fort, bicycle paths and streets of fresh seafood.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kaohsiung/british-consulate.webp" alt="The red-brick arches of the former British consular residence at Takao" width="1120" height="630" loading="lazy"></span>
         <h3>Former British Consulate at Takao<span class="zh">打狗英國領事館</span><button class="say sm" data-say="The Former British Consulate at Takao" aria-label="Hear">🔊</button></h3>
         <p>A red-brick complex from Taiwan's treaty-port era: the hilltop consular <strong>residence, completed in 1879</strong>, overlooks Sizihwan Bay and the harbour entrance, with the consulate office below. It is now a museum.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kaohsiung/dome-of-light.webp" alt="The colourful glass ceiling of the Dome of Light at Formosa Boulevard Station" width="1120" height="630" loading="lazy"></span>
         <h3>Dome of Light<span class="zh">美麗島站光之穹頂</span><button class="say sm" data-say="The Dome of Light" aria-label="Hear">🔊</button></h3>
         <p>Inside the metro's Formosa Boulevard Station glows the <strong>world's largest single glass artwork</strong> — 30 m across and made of 4,500 glass panels, by artist Narcissus Quagliata. The station's name honours the Kaohsiung (Formosa) Incident.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kaohsiung/weiwuying.webp" alt="The white, wave-shaped roof of the Weiwuying arts centre from above" width="1120" height="630" loading="lazy"></span>
         <h3>Weiwuying Arts Center<span class="zh">衛武營國家藝術文化中心</span><button class="say sm" data-say="The Weiwuying National Kaohsiung Center for the Arts" aria-label="Hear">🔊</button></h3>
         <p>Opened in 2018, this banyan-inspired building is the <strong>world's largest performing arts centre under a single roof</strong>, with four halls including a 2,236-seat opera house — a symbol of Kaohsiung's cultural reinvention.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kaohsiung/shoushan.webp" alt="Shoushan rising green above the coast at Sizihwan Bay" width="1120" height="630" loading="lazy"></span>
         <h3>Shoushan (Monkey Mountain)<span class="zh">壽山</span><button class="say sm" data-say="Shoushan, or Monkey Mountain" aria-label="Hear">🔊</button></h3>
         <p>A forested hill overlooking the harbour, home to a famous population of wild <strong>Formosan macaques</strong> and hiking trails with sweeping views over the city and bay.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kaohsiung/meinong.webp" alt="Bright flowers beside the farm fields of Meinong" width="1120" height="630" loading="lazy"></span>
         <h3>Meinong Hakka Town<span class="zh">美濃客家小鎮</span><button class="say sm" data-say="Meinong Hakka Town" aria-label="Hear">🔊</button></h3>
         <p>One of Taiwan's most distinctive <strong>Hakka</strong> towns in the eastern hills, famous for handmade oil-paper umbrellas, traditional blue Hakka shirts and old tobacco-curing barns.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/kaohsiung/liuhe-night-market.webp" alt="Food stalls and signs at Liuhe Night Market in the evening" width="1120" height="630" loading="lazy"></span>
         <h3>Liuhe Night Market<span class="zh">六合夜市</span><button class="say sm" data-say="Liuhe Night Market" aria-label="Hear">🔊</button></h3>
         <p>A classic downtown night market near Formosa Boulevard metro, known for seafood, snacks and especially its famous <strong>papaya milk</strong> stalls.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2018-01-01_Love_River_01.jpg">Love River</a> · xiquinhosilva · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Kaohsiung_Harbour_-_KaohsiungHarbour4488.jpg">Pier-2 Art Center</a> · lumoplank · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Dragon_and_Tiger_Pagodas_04_20251001.jpg">Dragon &amp; Tiger Pagodas</a> · 阿道 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Full_view_of_the_Buddha_Memorial_Center.jpg">Fo Guang Shan Buddha Museum</a> · Yuan mdx · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Cijin_District_view_from_Mt_QiHou.jpg">Cijin Island</a> · Peellden · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E6%89%93%E7%8B%97%E8%8B%B1%E5%9C%8B%E9%A0%98%E4%BA%8B%E9%A4%A8%E5%8F%8A%E5%AE%98%E9%82%B8.jpg">Former British Consulate at Takao</a> · YuanFolk · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Formosa_Boulevard.jpg">Dome of Light</a> · Rogere · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Wei-Wu-Ying_Center_for_the_Arts_01.jpg">Weiwuying Arts Center</a> · 高雄市政府觀光局網站(高雄旅遊網) · free use with attribution</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2017_NSYSU_bay1.jpg">Shoushan (Monkey Mountain)</a> · 黃明寶 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Flower_Fields_%E8%8A%B1%E7%94%B0_-_panoramio.jpg">Meinong Hakka Town</a> · lienyuan lee · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2018-01-01_Liouho_Night_Market.jpg">Liuhe Night Market</a> · xiquinhosilva · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 

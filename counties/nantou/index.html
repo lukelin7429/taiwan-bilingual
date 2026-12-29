@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#e6f3ec);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#155a41);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#e6f3ec);border-radius:16px;padding:24px 26px;}
@@ -122,47 +134,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Nantou</h2></div>
     <div class="lmk cc-central">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/nantou/sun-moon-lake.webp" alt="Misty hills around Sun Moon Lake, seen over a temple roof" width="1120" height="630" loading="lazy"></span>
         <h3>Sun Moon Lake<span class="zh">日月潭</span><button class="say sm" data-say="Sun Moon Lake" aria-label="Hear">🔊</button></h3>
         <p>Taiwan's largest lake, in Yuchi, ringed by mountains and home to the <strong>Thao people</strong>. Sacred Lalu Island sits at its center; the shore holds the 46-metre Ci'en Pagoda (built by Chiang Kai-shek for his mother) and the colorful Wenwu Temple, with a cable car and lakeside cycling path.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/nantou/hehuanshan.webp" alt="Green ridges and red wildflowers at Hehuanshan" width="1120" height="630" loading="lazy"></span>
         <h3>Hehuanshan<span class="zh">合歡山</span><button class="say sm" data-say="Hehuanshan" aria-label="Hear">🔊</button></h3>
         <p>A high-alpine area above 3,000 m on the Nantou–Hualien border, where several peaks are reachable near the road. One of the few places in Taiwan with regular <strong>winter snow</strong>, it is prized for stargazing (a designated dark-sky area) and sunrises.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/nantou/qingjing-farm.webp" alt="Mountain views across green slopes near Qingjing Farm" width="1120" height="630" loading="lazy"></span>
         <h3>Qingjing Farm<span class="zh">清境農場</span><button class="say sm" data-say="Qingjing Farm" aria-label="Hear">🔊</button></h3>
         <p>A high mountain pasture around 1,700–2,000 m, nicknamed <strong>"Taiwan's Little Switzerland."</strong> Famous for roaming sheep, daily sheep-shearing and sheepdog shows, a European-styled "Small Swiss Garden," and a high-altitude skywalk with sweeping views.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/nantou/xitou.webp" alt="A wooden lodge at the end of a path through the bamboo forest in Xitou" width="1120" height="630" loading="lazy"></span>
         <h3>Xitou &amp; the Monster Village<span class="zh">溪頭・妖怪村</span><button class="say sm" data-say="Xitou and the Monster Village" aria-label="Hear">🔊</button></h3>
         <p>In Lugu, Xitou is a serene cedar-forest recreation area with walking trails, ponds and a skywalk. Beside it sits the playful, Japanese-themed <strong>Monster Village (妖怪村)</strong>, with its mascots Kuma and Badu.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/nantou/jiji-station.webp" alt="The traditional wooden Jiji Station under a blue sky" width="1120" height="630" loading="lazy"></span>
         <h3>Jiji &amp; the Jiji Line Railway<span class="zh">集集・集集支線</span><button class="say sm" data-say="Jiji and the Jiji Line railway" aria-label="Hear">🔊</button></h3>
         <p>A beloved branch railway running from Ershui to Jiji, Shuili and Checheng. Jiji town — near the 921 epicenter — is famous for its restored wooden station and the <strong>Green Tunnel (集集綠色隧道)</strong>, an avenue of arching camphor trees.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/nantou/checheng-station.webp" alt="A brightly painted train at Checheng Station, below green mountains" width="1120" height="630" loading="lazy"></span>
         <h3>Checheng<span class="zh">車埕</span><button class="say sm" data-say="Checheng" aria-label="Hear">🔊</button></h3>
         <p>The terminus of the Jiji Line, a former Japanese-era <strong>logging village</strong> now revitalized as a charming wood-themed old town, with its timber-industry heritage on display.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/nantou/chung-tai-chan-monastery.webp" alt="The golden-topped tower of Chung Tai Chan Monastery" width="1120" height="630" loading="lazy"></span>
         <h3>Chung Tai Chan Monastery<span class="zh">中台禪寺</span><button class="say sm" data-say="Chung Tai Chan Monastery" aria-label="Hear">🔊</button></h3>
         <p>In the geographic-center town of Puli stands one of the world's largest Buddhist monasteries: a <strong>136-metre modern stone tower</strong> (built 1990–2001) whose form evokes a seated, meditating monk.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/nantou/paper-dome.webp" alt="The white-roofed Paper Dome set among trees in Puli" width="1120" height="630" loading="lazy"></span>
         <h3>Paper Dome<span class="zh">紙教堂</span><button class="say sm" data-say="The Paper Dome" aria-label="Hear">🔊</button></h3>
         <p>In Taomi Village, Puli, this paper-tube church was first built in Kobe, Japan after the 1995 earthquake, then donated and rebuilt in Nantou after the 921 quake — a moving symbol of <strong>disaster solidarity and reconstruction</strong>.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/nantou/aowanda.webp" alt="Trees turning orange in autumn at Aowanda" width="1120" height="630" loading="lazy"></span>
         <h3>Aowanda Forest<span class="zh">奧萬大</span><button class="say sm" data-say="Aowanda" aria-label="Hear">🔊</button></h3>
         <p>A national forest recreation area in Ren'ai, celebrated as <strong>"the home of Taiwan's maples."</strong> Each December the valley turns crimson and gold, drawing visitors for one of the island's best autumn-foliage seasons.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/nantou/sun-link-sea.webp" alt="Red flowers along a garden path in the glasshouse at Sun Link Sea" width="1120" height="630" loading="lazy"></span>
         <h3>Sun Link Sea<span class="zh">杉林溪</span><button class="say sm" data-say="Sun Link Sea" aria-label="Hear">🔊</button></h3>
         <p>About 40 minutes beyond Xitou, this higher forest recreation area in Lugu is known for waterfalls, flowers in season, and its own <strong>high-mountain oolong tea</strong>.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Landscape_of_Sun_Moon_Lake.jpg">Sun Moon Lake</a> · Dquai · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Taiwan_Central_Cross_Island_Highway_56.jpg">Hehuanshan</a> · Zairon · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:546,_Taiwan,_%E5%8D%97%E6%8A%95%E7%B8%A3%E4%BB%81%E6%84%9B%E9%84%89%E5%A4%A7%E5%90%8C%E6%9D%91_-_panoramio_(29).jpg">Qingjing Farm</a> · 徐月春 · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Bamboo_Cottage-01.2023-10-18.jpg">Xitou &amp; the Monster Village</a> · 阿道 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E9%9B%86%E9%9B%86%E7%81%AB%E8%BB%8A%E7%AB%99.JPG">Jiji &amp; the Jiji Line Railway</a> · 王彥翔 · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:06.25_%E7%B8%BD%E7%B5%B1%E5%87%BA%E5%B8%AD%E3%80%8C%E9%9B%86%E9%9B%86%E7%B7%9A%E5%85%A8%E7%B7%9A%E9%80%9A%E8%BB%8A%E5%85%B8%E7%A6%AE%E3%80%8D_-_55356076979.jpg">Checheng</a> · Taiwan Presidential Office · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E4%B8%AD%E5%8F%B0%E7%A6%AA%E5%AF%BA_Zhongtai_Chan_Monastery_-_panoramio.jpg">Chung Tai Chan Monastery</a> · lienyuan lee · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E7%B4%99%E6%95%99%E5%A0%82_Paper_Dome_-_panoramio.jpg">Paper Dome</a> · lienyuan lee · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Scenic_in_Aowanda.jpg">Aowanda Forest</a> · Ares Hsu · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Garden_Under_Glass_%E7%8E%BB%E7%92%83%E8%8A%B1%E5%9D%8A_-_panoramio.jpg">Sun Link Sea</a> · lienyuan lee · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 

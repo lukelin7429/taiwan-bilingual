@@ -38,6 +38,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#f7f0e2);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#7d5827);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#f7f0e2);border-radius:16px;padding:24px 26px;}
@@ -120,47 +132,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Pingtung</h2></div>
     <div class="lmk cc-south">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/pingtung/kenting-national-park.webp" alt="Green cliffs and blue sea along the Kenting coast" width="1120" height="630" loading="lazy"></span>
         <h3>Kenting National Park<span class="zh">墾丁國家公園</span><button class="say sm" data-say="Kenting National Park" aria-label="Hear">🔊</button></h3>
         <p>Established in 1984, Kenting is <strong>Taiwan's very first national park</strong>. Spanning the Hengchun Peninsula, it protects tropical forest, white-sand beaches and coral reefs, with landmarks like Sail Rock and Maobitou; Kenting Street's night market and beach nightlife make it Taiwan's premier tropical resort.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/pingtung/eluanbi-lighthouse.webp" alt="The white Eluanbi Lighthouse under a clear sky" width="1120" height="630" loading="lazy"></span>
         <h3>Cape Eluanbi &amp; Lighthouse<span class="zh">鵝鑾鼻・鵝鑾鼻燈塔</span><button class="say sm" data-say="Cape Eluanbi and Lighthouse" aria-label="Hear">🔊</button></h3>
         <p>The <strong>southernmost point of Taiwan's main island</strong>. Its white lighthouse, first built in 1883, was uniquely fortified — ringed by a gun battery and trench — earning it the nickname "the only armed lighthouse in East Asia."</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/pingtung/hengchun-old-town.webp" alt="The red-brick walkway on top of the Hengchun city wall" width="1120" height="630" loading="lazy"></span>
         <h3>Hengchun Old Town<span class="zh">恆春古城</span><button class="say sm" data-say="Hengchun Old Town" aria-label="Hear">🔊</button></h3>
         <p>Begun in 1875 after the Mudan Incident, Hengchun is the <strong>only old walled town in Taiwan where all four original gates still stand</strong>. Its sleepy streets became famous worldwide as the setting of the 2008 blockbuster film <em>Cape No. 7</em>.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/pingtung/dapeng-bay.webp" alt="Yellow windsurfing sails in front of the Dapeng Bay Bridge" width="1120" height="630" loading="lazy"></span>
         <h3>Donggang &amp; Dapeng Bay<span class="zh">東港・大鵬灣</span><button class="say sm" data-say="Donggang and Dapeng Bay" aria-label="Hear">🔊</button></h3>
         <p>Donggang is Taiwan's most famous <strong>tuna port</strong> and home of the triennial King Boat Festival. Adjacent Dapeng Bay, a large lagoon and national scenic area, hosted the 2019 Taiwan Lantern Festival, whose main lantern was a giant bluefin tuna.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/pingtung/xiaoliuqiu.webp" alt="Vase Rock standing on the shore of Xiaoliuqiu" width="1120" height="630" loading="lazy"></span>
         <h3>Xiaoliuqiu (Lambai Island)<span class="zh">小琉球</span><button class="say sm" data-say="Xiaoliuqiu, Lambai Island" aria-label="Hear">🔊</button></h3>
         <p>A short ferry from Donggang, Xiaoliuqiu is <strong>Taiwan's only offshore coral island</strong>. Tiny but ringed by reefs, it has one of the world's highest concentrations of green sea turtles, making it a world-class snorkeling spot.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/pingtung/wutai.webp" alt="The Rukai village of Wutai on a green mountainside" width="1120" height="630" loading="lazy"></span>
         <h3>Sandimen &amp; Wutai<span class="zh">三地門・霧台</span><button class="say sm" data-say="Sandimen and Wutai" aria-label="Hear">🔊</button></h3>
         <p>In the northern mountains, Sandimen is a <strong>Paiwan</strong> stronghold while remote, high Wutai is predominantly <strong>Rukai</strong>. These villages are Taiwan's heartland for slate-slab architecture, glass-bead craft and woodcarving, with totems of the hundred-pacer snake and lily everywhere.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/pingtung/marine-biology-museum.webp" alt="The wave-shaped visitor centre of the National Museum of Marine Biology" width="1120" height="630" loading="lazy"></span>
         <h3>Museum of Marine Biology &amp; Aquarium<span class="zh">國立海洋生物博物館</span><button class="say sm" data-say="The National Museum of Marine Biology and Aquarium" aria-label="Hear">🔊</button></h3>
         <p>Opened in 2000 in Checheng, this is <strong>one of Asia's largest aquariums</strong>, with three halls — Waters of Taiwan, the Coral Kingdom and Waters of the World — and stars like beluga whales and penguins.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/pingtung/wanjin-basilica.webp" alt="The white front of the Wanjin Basilica" width="1120" height="630" loading="lazy"></span>
         <h3>Wanjin Basilica<span class="zh">萬金聖母聖殿</span><button class="say sm" data-say="Wanjin Basilica" aria-label="Hear">🔊</button></h3>
         <p>Completed in 1870 in Wanluan, this Spanish-style white church is the <strong>oldest surviving church building in Taiwan</strong>, founded by Dominican missionaries. In 1984 Pope John Paul II named it a minor basilica — the first in Taiwan.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/pingtung/sichongxi-hot-springs.webp" alt="Lanterns at the entrance of a Japanese-style hot spring inn in Sichongxi" width="1120" height="630" loading="lazy"></span>
         <h3>Sichongxi Hot Spring<span class="zh">四重溪溫泉</span><button class="say sm" data-say="Sichongxi Hot Spring" aria-label="Hear">🔊</button></h3>
         <p>Near Checheng, Sichongxi was one of Taiwan's <strong>"Four Great Hot Springs"</strong> of the Japanese era. Its clear, odorless sodium-bicarbonate water is gentle on the skin; a Japanese prince once honeymooned here.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/pingtung/liudui-hakka-park.webp" alt="A pond and lawn at the Liudui Hakka Cultural Park" width="1120" height="630" loading="lazy"></span>
         <h3>Liudui Hakka Cultural Park<span class="zh">六堆客家文化園區</span><button class="say sm" data-say="The Liudui Hakka Cultural Park" aria-label="Hear">🔊</button></h3>
         <p>In Neipu Township, this free-admission park celebrates the heritage of the <strong>southern Hakka Liudui communities</strong>, with traditional umbrella-shaped pavilions, paddy landscapes and exhibits on Hakka farming and customs.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Kenting_National_Park%2BLiTungFeng%2B(WPDA9286_)(5).jpg">Kenting National Park</a> · LiTungFeng · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Hengchun-Township_Taiwan_Eluanbi-Lighthouse-01.jpg">Cape Eluanbi &amp; Lighthouse</a> · CEphoto, Uwe Aranas · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E6%81%86%E6%98%A5%E7%B8%A3%E5%9F%8E%E6%9D%B1%E9%96%80%E6%AE%B5%E5%9F%8E%E7%89%86.jpg">Hengchun Old Town</a> · Tilau0112 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Dapeng_Bay_National_Scenic_Area,_Tourism_Administration_1.jpg">Donggang &amp; Dapeng Bay</a> · Tourism Administration, MOTC · free use with attribution</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Vase_Rock_(cropped).jpg">Xiaoliuqiu (Lambai Island)</a> · Koala0090 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Vudai,_Wutai_Township,_Pingtung_County,_Taiwan.jpg">Sandimen &amp; Wutai</a> · StevenK234 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:ROC-NMMBA_Visitor_Center_20091002.jpg">Museum of Marine Biology &amp; Aquarium</a> · Ethan Chan H C · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Catholic_Church_of_Wanchin_2017.06.29_Exterior_01.jpg">Wanjin Basilica</a> · Sean Young (assanges) · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Sichongxi_hot_spring_IMG_0849.jpg">Sichongxi Hot Spring</a> · Tze Chiang Hao · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Bench_by_pond_in_Liudui_Hakka_Cultural_Park.jpg">Liudui Hakka Cultural Park</a> · ddio · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 

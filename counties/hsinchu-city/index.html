@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#eaeff5);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#274b73);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#eaeff5);border-radius:16px;padding:24px 26px;}
@@ -122,47 +134,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Hsinchu City</h2></div>
     <div class="lmk cc-north">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-city/yingxi-gate.webp" alt="The two-tiered Yingxi Gate, the old East Gate of Hsinchu" width="1120" height="630" loading="lazy"></span>
         <h3>Yingxi Gate (East Gate)<span class="zh">迎曦門(東門城)</span><button class="say sm" data-say="Yingxi Gate, the East Gate" aria-label="Hear">🔊</button></h3>
         <p>The last surviving gate of the 1827–1829 walled city, sitting at the very center of downtown, ringed by a moat and a sunken waterside plaza. Its granite base is original; the upper tower has been rebuilt. It is the <strong>symbol of old Zhuqian</strong>.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-city/city-god-temple.webp" alt="Carved wooden beams and a decorated roof at the Hsinchu City God Temple" width="1120" height="630" loading="lazy"></span>
         <h3>Hsinchu City God Temple<span class="zh">新竹都城隍廟</span><button class="say sm" data-say="Hsinchu City God Temple" aria-label="Hear">🔊</button></h3>
         <p>Founded in 1748, this is the <strong>highest-ranking City God temple in Taiwan</strong> — the only one elevated to "Duchenghuang" and titled "Weiling Gong" by the Guangxu Emperor in 1891. Its forecourt is one of Taiwan's most famous food courts.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-city/beimen-street.webp" alt="The old brick Zheng family shrine on Beimen Street" width="1120" height="630" loading="lazy"></span>
         <h3>Beimen Street &amp; Jinshi Residence<span class="zh">北門街・進士第</span><button class="say sm" data-say="Beimen Street and the Jinshi Residence" aria-label="Hear">🔊</button></h3>
         <p>North Gate Street is the old commercial spine of Hsinchu. On it stands the <strong>Jinshi Di</strong>, built in 1838 by Zheng Yongxi — the first Hsinchu native to pass the imperial palace exam. The Kinmen-style mansion is a national monument.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-city/glass-museum.webp" alt="The entrance of the Glass Museum in Hsinchu Park" width="1120" height="630" loading="lazy"></span>
         <h3>Hsinchu Park &amp; Glass Museum<span class="zh">新竹公園・玻璃工藝博物館</span><button class="say sm" data-say="Hsinchu Park and the Glass Museum" aria-label="Hear">🔊</button></h3>
         <p>The city's green heart, laid out in 1916. Within it, the <strong>Glass Museum</strong> occupies the elegant 1936 former prefecture hall and tells the story of the city's glass industry, with the Confucius Temple nearby.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-city/hsinchu-zoo.webp" alt="The Hsinchu Zoo among the trees, seen from above" width="1120" height="630" loading="lazy"></span>
         <h3>Hsinchu Zoo<span class="zh">新竹市立動物園</span><button class="say sm" data-say="Hsinchu Zoo" aria-label="Hear">🔊</button></h3>
         <p>Opened in 1936, this is the <strong>oldest zoo still on its original site</strong> in Taiwan. After a "no-cage, habitat-style" renewal it reopened in 2019, keeping its original 1936 gate and fountain.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-city/eighteen-peaks-mountain.webp" alt="A shaded wooden walkway on Eighteen Peaks Mountain" width="1120" height="630" loading="lazy"></span>
         <h3>Eighteen Peaks Mountain<span class="zh">十八尖山</span><button class="say sm" data-say="Eighteen Peaks Mountain" aria-label="Hear">🔊</button></h3>
         <p>A forested ridge on the city's southern edge — Hsinchu's beloved <strong>urban hiking spot</strong>, with gentle shaded trails popular for morning walks and viewpoints over the city.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-city/nanliao-harbor.webp" alt="Fishing boats at Nanliao Harbor at sunset" width="1120" height="630" loading="lazy"></span>
         <h3>Nanliao Harbor &amp; the 17 km Coast<span class="zh">南寮漁港・十七公里海岸線</span><button class="say sm" data-say="Nanliao Harbor and the seventeen kilometer coastline" aria-label="Hear">🔊</button></h3>
         <p>Nanliao is the seaside gateway and the start of the scenic <strong>17-kilometre coastal bike path</strong>, running past the "Fish Scale Sky Ladder," wetlands and a riverside birdwatching area — Hsinchu's classic windswept coastal ride.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-city/hsinchu-station.webp" alt="The Baroque-style Hsinchu Railway Station with its clock tower" width="1120" height="630" loading="lazy"></span>
         <h3>Hsinchu Railway Station<span class="zh">新竹車站</span><button class="say sm" data-say="Hsinchu Railway Station" aria-label="Hear">🔊</button></h3>
         <p>Completed in 1913 and designed by Japanese architect Matsugasaki Tsumunaga, this Baroque-style station is the <strong>oldest railway station still in service</strong> in Taiwan, with a steep mansard roof and central clock tower.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-city/image-museum.webp" alt="The old cinema building that is now the City Image Museum" width="1120" height="630" loading="lazy"></span>
         <h3>City Image Museum (Yule-kan)<span class="zh">影像博物館(有樂館)</span><button class="say sm" data-say="The Hsinchu City Image Museum" aria-label="Hear">🔊</button></h3>
         <p>Housed in the 1933 "Yule-kan," the <strong>first air-conditioned public cinema</strong> in Taiwan during the Japanese era, now restored as a museum and small theater celebrating Hsinchu's film heritage.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-city/science-park.webp" alt="The administration building of the Hsinchu Science Park" width="1120" height="630" loading="lazy"></span>
         <h3>Hsinchu Science Park &amp; ITRI<span class="zh">新竹科學園區・工研院</span><button class="say sm" data-say="Hsinchu Science Park and ITRI" aria-label="Hear">🔊</button></h3>
         <p>The tech icon of the city. Founded in 1980, the park and the neighboring ITRI are the <strong>cradle of Taiwan's semiconductor industry</strong> and home to global chip giants — the modern face of the Windy City.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Yin_Hsi_East_Gate,_Hsinchu_City,_Nov_2024.jpg">Yingxi Gate (East Gate)</a> · Ralff Nestor Nacor · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:COVID-19%E6%9C%9F%E9%96%93%E7%9A%84%E6%96%B0%E7%AB%B9%E9%83%BD%E5%9F%8E%E9%9A%8D%E5%BB%9F.jpg">Hsinchu City God Temple</a> · Outlookxp · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E6%96%B0%E7%AB%B9%E9%84%AD%E6%B0%8F%E5%AE%B6%E5%BB%9F%E6%96%9C%E7%85%A7.jpg">Beimen Street &amp; Jinshi Residence</a> · Outlookxp · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%8E%9F%E6%96%B0%E7%AB%B9%E5%B7%9E%E8%87%AA%E6%B2%BB%E6%9C%83%E9%A4%A8(202001221355).jpg">Hsinchu Park &amp; Glass Museum</a> · WU, TIEN-HSI · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Hsinchu_Zoo_aerial_photograph.jpg">Hsinchu Zoo</a> · zh:新竹市政府 · free use with attribution</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%8D%81%E5%85%AB%E5%B0%96%E5%B1%B1%E6%AD%A5%E9%81%93_-_panoramio.jpg">Eighteen Peaks Mountain</a> · Foxy Who \(^∀^)/ · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2022_Hsinchu_Fishing_Port_i.jpg">Nanliao Harbor &amp; the 17 km Coast</a> · Taiwankengo · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2021-02-15_TRA_Hsinchu_Station.jpg">Hsinchu Railway Station</a> · Cheng-en Cheng · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E6%9C%89%E6%A8%82%E9%A4%A8%E5%85%A8%E6%99%AF%EF%BC%882%EF%BC%89.jpg">City Image Museum (Yule-kan)</a> · 寺人孟子 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Hsinchu_Science_and_Industrial_Park_Administration_20101017.jpg">Hsinchu Science Park &amp; ITRI</a> · Peellden · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 

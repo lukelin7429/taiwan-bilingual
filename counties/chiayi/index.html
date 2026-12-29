@@ -38,6 +38,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#f7f0e2);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#7d5827);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#f7f0e2);border-radius:16px;padding:24px 26px;}
@@ -120,47 +132,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Chiayi County</h2></div>
     <div class="lmk cc-south">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi/alishan-forest-railway.webp" alt="A red Alishan Forest Railway train winding through the cedar forest" width="1120" height="630" loading="lazy"></span>
         <h3>Alishan Sunrise &amp; Forest Railway<span class="zh">阿里山日出與森林鐵路</span><button class="say sm" data-say="Alishan sunrise and forest railway" aria-label="Hear">🔊</button></h3>
         <p>A narrow-gauge railway begun in 1906 to carry cypress logs is now one of the world's most famous mountain lines, with Z-shaped switchbacks, over 50 tunnels and dozens of wooden bridges. At dawn, visitors ride up to watch the sun rise over a glowing <strong>sea of clouds</strong> — Alishan's signature image.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi/alishan-sacred-tree.webp" alt="The fallen trunk of the original Alishan Sacred Tree" width="1120" height="630" loading="lazy"></span>
         <h3>Alishan Sacred Trees<span class="zh">阿里山神木群</span><button class="say sm" data-say="The Alishan sacred trees" aria-label="Hear">🔊</button></h3>
         <p>The original "Sacred Tree" was a red cypress more than <strong>3,000 years old</strong>, revered by the Tsou. Weakened by age and rain, it finally toppled in 1997; its great trunk now lies by the trail as a memorial, surrounded by a boardwalk among other ancient cypresses.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi/fenqihu-old-street.webp" alt="Small shops along the narrow lane of Fenqihu Old Street" width="1120" height="630" loading="lazy"></span>
         <h3>Fenqihu Old Street<span class="zh">奮起湖老街</span><button class="say sm" data-say="Fenqihu Old Street" aria-label="Hear">🔊</button></h3>
         <p>A mountain railway town at about 1,400 m, the midpoint of the Alishan line. Because trains historically stopped here around midday, a <strong>railway bento</strong> (lunchbox) culture grew up; today the old street is famous for these wooden-tub bentos, well-preserved wooden houses and aiyu jelly.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi/palace-museum-southern-branch.webp" alt="The Southern Branch of the Palace Museum and its lake at sunrise" width="1120" height="630" loading="lazy"></span>
         <h3>Southern Branch, Palace Museum<span class="zh">故宮南院</span><button class="say sm" data-say="The Southern Branch of the National Palace Museum" aria-label="Hear">🔊</button></h3>
         <p>Opened in Taibao in 2015 on a 20-hectare site, this museum focuses on Asian art and culture — Buddhist art, ceramics, textiles and tea. Its sweeping curved architecture, gardens and lake make it a destination in its own right, just minutes from the HSR station.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi/high-heel-wedding-church.webp" alt="The blue-glass High-Heel Wedding Church reflected in water" width="1120" height="630" loading="lazy"></span>
         <h3>High-Heel Wedding Church<span class="zh">高跟鞋教堂</span><button class="say sm" data-say="The High-Heel Wedding Church" aria-label="Hear">🔊</button></h3>
         <p>In the coastal port of Budai stands a blue-glass landmark shaped like a giant high-heeled shoe, built in 2016 from 320 glass panels. It is <strong>not a real church</strong>: it commemorates local victims of "blackfoot disease," an arsenic-poisoning illness that once afflicted this coast.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi/aogu-wetlands.webp" alt="Two egrets standing in the shallow water of Aogu Wetlands" width="1120" height="630" loading="lazy"></span>
         <h3>Aogu Wetlands &amp; Forest Park<span class="zh">鰲鼓濕地森林園區</span><button class="say sm" data-say="Aogu Wetlands" aria-label="Hear">🔊</button></h3>
         <p>A 1,500-hectare wetland in Dongshi, formed when sugar-company farmland subsided and seawater moved in. It now hosts over 200 bird species, including wintering <strong>black-faced spoonbills</strong>, with boardwalks and birdwatching hides.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi/taiping-sky-bridge.webp" alt="The long, curving Taiping Sky Bridge high above the valley" width="1120" height="630" loading="lazy"></span>
         <h3>Taiping Sky Bridge<span class="zh">太平雲梯</span><button class="say sm" data-say="The Taiping Sky Bridge" aria-label="Hear">🔊</button></h3>
         <p>Opened in Meishan in 2017, this 281-metre pedestrian suspension bridge sits about 1,000 m above sea level — the highest scenic suspension bridge in Taiwan — with views over tea hills and, on clear days, the plain below. Nearby winds the famous Taiping "36 Bends" road.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi/tianchang-dijiu-bridge.webp" alt="The red Tianchang suspension bridge seen from its gateway" width="1120" height="630" loading="lazy"></span>
         <h3>Eternity Suspension Bridges<span class="zh">天長地久橋</span><button class="say sm" data-say="The Eternity suspension bridges" aria-label="Hear">🔊</button></h3>
         <p>A pair of historic bridges in Fanlu, built in 1937 to mark the birthdays of the Japanese emperor and empress; their names combine into <strong>"tianchang-dijiu"</strong> (天長地久, "everlasting"). Because of the romantic phrase, couples now visit hoping for lasting love.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi/alishan-tea-villages.webp" alt="Tea fields and a sea of clouds under a purple sky at Shizhuo" width="1120" height="630" loading="lazy"></span>
         <h3>Alishan Tea Villages<span class="zh">阿里山茶區(石棹・瑞里)</span><button class="say sm" data-say="The Alishan tea villages" aria-label="Hear">🔊</button></h3>
         <p>Strung along the scenic road up Meishan and Zhuqi, villages such as Shizhuo, Ruili and Ruifeng produce some of Taiwan's most prized <strong>high-mountain oolong</strong> at 1,000–1,600 m. They are popular for tea homestays, firefly nights and misty tea-trail walks.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/chiayi/dongshi-fishermans-wharf.webp" alt="White arched buildings and stone paving at Dongshi Fisherman&#x27;s Wharf" width="1120" height="630" loading="lazy"></span>
         <h3>Dongshi Fisherman's Wharf<span class="zh">東石漁人碼頭</span><button class="say sm" data-say="Dongshi Fisherman's Wharf" aria-label="Hear">🔊</button></h3>
         <p>Dongshi is Taiwan's top <strong>oyster</strong>-producing township, sheltered by the shifting Waisanding Sandbar offshore. The Fisherman's Wharf is a favourite spot for sunset, fresh seafood and family fun, and a gateway to boat trips out toward the sandbar.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:20240918_-_Alishan_Forest_Railway_-_15_(54379442709).jpg">Alishan Sunrise &amp; Forest Railway</a> · eugene_o · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Old_Sacred_Tree_at_Alishan.jpg">Alishan Sacred Trees</a> · ⓥⓘⓣⓐ · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2016-05-04_street_at_Fenqihu,_Chiayi_County,_Taiwan_01.jpg">Fenqihu Old Street</a> · Peter C in Toronto Canada · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:VR%E5%BD%B1%E7%89%87%E6%94%9D%E8%A3%BD%E6%A1%88%E7%85%A7%E7%89%87%E3%80%8A%E5%8D%B0%E8%B1%A1%E3%80%8B%E5%98%89%E7%BE%A9_%E6%95%85%E5%AE%AE%E5%8D%97%E9%99%A2_(cropped).jpg">Southern Branch, Palace Museum</a> · 觀光局資訊室 · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E9%AB%98%E8%B7%9F%E6%AD%A1%E5%96%9C.jpg">High-Heel Wedding Church</a> · Chujuste · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:DSC02962%E5%98%89%E7%BE%A9%E9%B0%B2%E9%BC%93%E6%BA%BC%E5%9C%B0%E5%80%99%E9%B3%A5%E5%A4%A9%E5%A0%82_555593995.jpg">Aogu Wetlands &amp; Forest Park</a> · WEN CHIANG CHIOU · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%A4%AA%E5%B9%B3%E9%9B%B2%E6%A2%AF_-_26529573198.jpg">Taiping Sky Bridge</a> · Bevis Chen · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Tianchang_Suspension_Bridge_entrance_on_1st_January_2017.jpg">Eternity Suspension Bridges</a> · Chi-Hung Lin · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Purple_clouds_over_Shizhuo.jpg">Alishan Tea Villages</a> · pixel.fabian · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E6%9D%B1%E7%9F%B3%E6%BC%81%E4%BA%BA%E7%A2%BC%E9%A0%AD%E8%9A%B5%E6%AE%BC%E9%A4%A8_Dongshi_Fisherman%60s_Wharf_Oyster_Shell_Hall_-_panoramio.jpg">Dongshi Fisherman's Wharf</a> · lienyuan lee · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 

@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#e3f1f5);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#084e63);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#e3f1f5);border-radius:16px;padding:24px 26px;}
@@ -122,47 +134,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Yilan</h2></div>
     <div class="lmk cc-east">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yilan/traditional-arts-center.webp" alt="Red lanterns along the brick street of the National Center for Traditional Arts" width="1120" height="630" loading="lazy"></span>
         <h3>National Center for Traditional Arts<span class="zh">國立傳統藝術中心</span><button class="say sm" data-say="The National Center for Traditional Arts" aria-label="Hear">🔊</button></h3>
         <p>A 24-hectare <strong>"living folk-arts village"</strong> beside the Dongshan River in Wujie, opened in 2004. Cobbled old-street blocks hold craft workshops — wooden clogs, puppets, glass, ceramics — alongside open-air stages for gezaixi opera and folk performances.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yilan/turtle-island.webp" alt="A boat passing the green cliffs of Turtle Island" width="1120" height="630" loading="lazy"></span>
         <h3>Guishan Island (Turtle Island)<span class="zh">龜山島</span><button class="say sm" data-say="Guishan Island, Turtle Island" aria-label="Hear">🔊</button></h3>
         <p>A <strong>turtle-shaped volcanic islet</strong> off Toucheng, about 20 minutes by boat from Wushi Harbor. An active volcano with an offshore turquoise "milky sea" colored by undersea hot springs, it is famous for whale- and dolphin-watching; with a permit you can land and walk its tunnels.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yilan/lanyang-museum.webp" alt="The slanted Lanyang Museum reflected in the water" width="1120" height="630" loading="lazy"></span>
         <h3>Lanyang Museum<span class="zh">蘭陽博物館</span><button class="say sm" data-say="Lanyang Museum" aria-label="Hear">🔊</button></h3>
         <p>A dramatic museum in Toucheng by architect Kris Yao, opened in 2010. Its slanted, wedge-shaped form is modeled on the <strong>cuesta (單面山)</strong> tilted-rock landform of the nearby coast, and its exhibits tell the story of Yilan's land, sea and people.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yilan/jiaoxi-hot-springs.webp" alt="The Jiaoxi Hot Springs stone lit up at night" width="1120" height="630" loading="lazy"></span>
         <h3>Jiaoxi Hot Springs<span class="zh">礁溪溫泉</span><button class="say sm" data-say="Jiaoxi Hot Springs" aria-label="Hear">🔊</button></h3>
         <p>One of Taiwan's rare <strong>lowland hot springs</strong>, right in the town of Jiaoxi — a clear, colorless, odorless sodium-bicarbonate spring nicknamed the "beauty spring." Free foot-soaking pools dot the town center, making it the easiest soak to reach from Taipei.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yilan/taipingshan.webp" alt="The yellow Bong Bong train crossing a red bridge in misty Taipingshan" width="1120" height="630" loading="lazy"></span>
         <h3>Taipingshan<span class="zh">太平山</span><button class="say sm" data-say="Taipingshan" aria-label="Hear">🔊</button></h3>
         <p>A vast forest recreation area in the northern Central Range, a former logging center. Highlights include the <strong>"Bong-Bong" forest train</strong>, alpine Cuifeng Lake, the misty Jianqing Historic Trail and the Jiuzhize hot spring.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yilan/dongshan-river.webp" alt="A footbridge over the calm water at Dongshan River Water Park" width="1120" height="630" loading="lazy"></span>
         <h3>Dongshan River Water Park<span class="zh">冬山河親水公園</span><button class="say sm" data-say="Dongshan River Water Park" aria-label="Hear">🔊</button></h3>
         <p>A riverside park in Wujie built around the Dongshan River, and the home venue of the Yilan <strong>International Childrens' Folklore &amp; Folkgame Festival</strong>. In summer it fills with water-play areas, art installations and stages.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yilan/wushi-harbor.webp" alt="Fishing boats in Wushi Harbor below green hills" width="1120" height="630" loading="lazy"></span>
         <h3>Wushi Harbor &amp; Wai'ao Beach<span class="zh">烏石港・外澳</span><button class="say sm" data-say="Wushi Harbor and Wai'ao Beach" aria-label="Hear">🔊</button></h3>
         <p>The harbor in Toucheng is the gateway for whale-watching and Turtle Island boat tours, beside the Lanyang Museum. The adjacent <strong>Wai'ao Beach</strong> is one of north Taiwan's most popular surfing spots, with the turtle island on the horizon.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yilan/suao-cold-spring.webp" alt="The brick entrance and name stone of the Su&#x27;ao Cold Spring" width="1120" height="630" loading="lazy"></span>
         <h3>Su'ao Cold Spring<span class="zh">蘇澳冷泉</span><button class="say sm" data-say="Su'ao Cold Spring" aria-label="Hear">🔊</button></h3>
         <p>A rare cold carbonated spring in Su'ao — water around 22°C, fizzing with carbon-dioxide bubbles, so a soak feels like <strong>sitting in a tub of soda water</strong>. Known since the Japanese era, its water was traditionally used to make the local yokan sweet jelly.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yilan/nanfangao.webp" alt="The fishing harbour of Nanfang&#x27;ao seen from the air" width="1120" height="630" loading="lazy"></span>
         <h3>Nanfang'ao Fishing Harbor<span class="zh">南方澳漁港</span><button class="say sm" data-say="Nanfang'ao Fishing Harbor" aria-label="Hear">🔊</button></h3>
         <p>A century-old fishing port in Su'ao, one of Taiwan's three major fishing harbors and often called the <strong>"home of the mackerel"</strong> — it lands the great majority of Taiwan's mackerel catch. A great place for fresh seafood and the rhythm of a working harbor.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yilan/toucheng-old-street.webp" alt="A small red-brick temple at the end of Toucheng Old Street" width="1120" height="630" loading="lazy"></span>
         <h3>Toucheng Old Street<span class="zh">頭城老街</span><button class="say sm" data-say="Toucheng Old Street" aria-label="Hear">🔊</button></h3>
         <p>The historic main street of Toucheng, the plain's first Han town. Once a thriving port street, it keeps old shophouses and temples, and the town hosts the dramatic <strong>Qianggu (搶孤)</strong> ghost-month pole-climbing ritual.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:268,_Taiwan,_%E5%AE%9C%E8%98%AD%E7%B8%A3%E4%BA%94%E7%B5%90%E9%84%89%E5%AD%A3%E6%96%B0%E6%9D%91_-_panoramio_(12).jpg">National Center for Traditional Arts</a> · 徐月春 · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Turtle_Island_%E9%BE%9C%E5%B1%B1%E5%B3%B6_-_panoramio_(1).jpg">Guishan Island (Turtle Island)</a> · lienyuan lee · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%AE%9C%E8%98%AD_%E8%98%AD%E9%99%BD%E5%8D%9A%E7%89%A9%E9%A4%A8_I-lan_LanYang_Museum_Taiwan.jpg">Lanyang Museum</a> · Jerry Lai · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Jiaoxi_Hot_Spring_stele_at_Jiaoxi_Hot_Spring_Square_20130217_night.jpg">Jiaoxi Hot Springs</a> · Jason · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Taipingshan_-_Taipingshan4671.jpg">Taipingshan</a> · lumoplank · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Dongshan_River_Water_Park_circa_1997.jpg">Dongshan River Water Park</a> · Hao-wei Hsu · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Wushi_Fishing_Harbour_%E7%83%8F%E7%9F%B3%E6%BC%81%E6%B8%AF_-_panoramio.jpg">Wushi Harbor &amp; Wai'ao Beach</a> · lienyuan lee · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E8%98%87%E6%BE%B3%E5%86%B7%E6%B3%89.jpg">Su'ao Cold Spring</a> · 創作者：莊文生;廖大慶。貢獻者：宜蘭縣政府文化局 · <a href="https://creativecommons.org/licenses/by/3.0/tw/deed.en">CC BY 3.0 tw</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:1_su_ao_nanfang_aerial_2022.jpg">Nanfang'ao Fishing Harbor</a> · Chensiyuan · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E9%A0%AD%E5%9F%8E%E5%8C%97%E9%96%80%E7%A6%8F%E5%BE%B7%E7%A5%A0%E5%BB%BA%E7%AF%89%E6%B2%BF%E9%9D%A9%E8%88%87%E5%A4%96%E8%A7%80_(cropped).jpg">Toucheng Old Street</a> · 創作者：蔡明志/ 林立晨。貢獻者：宜蘭縣政府文化局 · <a href="https://creativecommons.org/licenses/by/3.0/tw/deed.en">CC BY 3.0 tw</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 

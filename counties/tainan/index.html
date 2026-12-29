@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#f7f0e2);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#7d5827);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#f7f0e2);border-radius:16px;padding:24px 26px;}
@@ -122,59 +134,91 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Tainan</h2></div>
     <div class="lmk cc-south">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/tainan/anping-old-fort.webp" alt="The old red-brick wall of Fort Zeelandia, with the Anping watchtower behind" width="1120" height="630" loading="lazy"></span>
         <h3>Anping Old Fort<span class="zh">安平古堡(熱蘭遮城)</span><button class="say sm" data-say="Anping Old Fort" aria-label="Hear">🔊</button></h3>
         <p>Taiwan's first European fortress, begun by the Dutch in 1624 as <strong>Fort Zeelandia</strong>. It was the centre of Dutch rule and the place where Koxinga forced their surrender in 1662; today its old brick walls and a Japanese-era lookout tower remain.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/tainan/chihkan-tower.webp" alt="A red-tiled pavilion with an upturned roof at Chihkan Tower" width="1120" height="630" loading="lazy"></span>
         <h3>Chihkan Tower<span class="zh">赤崁樓(普羅民遮城)</span><button class="say sm" data-say="Chihkan Tower" aria-label="Hear">🔊</button></h3>
         <p>Built by the Dutch in 1653 as the administrative <strong>Fort Provintia</strong>. The graceful Chinese pavilions seen today — the Sea God Temple and Wenchang Pavilion — are Qing-era buildings raised on the original Dutch foundations.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/tainan/anping-tree-house.webp" alt="Banyan roots covering the brick walls of the Anping Tree House" width="1120" height="630" loading="lazy"></span>
         <h3>Anping Tree House<span class="zh">安平樹屋</span><button class="say sm" data-say="Anping Tree House" aria-label="Hear">🔊</button></h3>
         <p>A 19th-century warehouse of the British firm Tait &amp; Co., later abandoned and slowly swallowed by a giant <strong>banyan tree</strong> whose aerial roots now form its walls and roof. Opened to visitors in 2004, it is one of Taiwan's most photographed "ruins reclaimed by nature."</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/tainan/eternal-golden-castle.webp" alt="A black cannon on the wall of the Eternal Golden Castle" width="1120" height="630" loading="lazy"></span>
         <h3>Eternal Golden Castle<span class="zh">億載金城</span><button class="say sm" data-say="The Eternal Golden Castle" aria-label="Hear">🔊</button></h3>
         <p>Taiwan's first Western-style coastal fortress, built 1874–1876. The Qing official Shen Baozhen commissioned it after a Japanese expedition, had a <strong>French engineer</strong> design it, and armed it with British Armstrong cannon.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/tainan/confucius-temple.webp" alt="Red halls and a stone lion at the Tainan Confucius Temple" width="1120" height="630" loading="lazy"></span>
         <h3>Tainan Confucius Temple<span class="zh">臺南孔子廟</span><button class="say sm" data-say="Tainan Confucius Temple" aria-label="Hear">🔊</button></h3>
         <p>Founded in 1665, this is Taiwan's first Confucian temple and its first school, honoured with the title <strong>"全臺首學" — "the First Academy of Taiwan."</strong> Its tranquil red walls and old courtyards still host Confucius's birthday rites each September.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/tainan/grand-mazu-temple.webp" alt="The colourful front hall of the Grand Mazu Temple in Tainan" width="1120" height="630" loading="lazy"></span>
         <h3>Grand Mazu Temple<span class="zh">祀典大天后宮</span><button class="say sm" data-say="The Grand Mazu Temple" aria-label="Hear">🔊</button></h3>
         <p>Originally built in 1664 as a Southern Ming prince's mansion, it was converted into a temple in 1684 and became Taiwan's <strong>first official, government-sponsored Mazu temple</strong> — and the first to honour the sea goddess as "Empress of Heaven."</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/tainan/shennong-street.webp" alt="Painted lanterns and potted plants along Shennong Street" width="1120" height="630" loading="lazy"></span>
         <h3>Shennong Street<span class="zh">神農街</span><button class="say sm" data-say="Shennong Street" aria-label="Hear">🔊</button></h3>
         <p>A lovingly preserved Qing-dynasty lane in the heart of the old Wutiaogang port district. Having escaped modern road-widening, its low wooden shophouses now hold cafés, craft shops and galleries, glowing with <strong>lanterns</strong> at night.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/tainan/hayashi-department-store.webp" alt="The 1930s Hayashi Department Store on a street corner in Tainan" width="1120" height="630" loading="lazy"></span>
         <h3>Hayashi Department Store<span class="zh">林百貨</span><button class="say sm" data-say="Hayashi Department Store" aria-label="Hear">🔊</button></h3>
         <p>Opened in December 1932, "Hayashi" was Tainan's first department store, with one of Taiwan's earliest passenger <strong>elevators</strong> and a Shinto shrine on its rooftop. Beautifully restored, it reopened in 2014 as a boutique of local design.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/tainan/chimei-museum.webp" alt="The domed Chimei Museum glowing at dusk" width="1120" height="630" loading="lazy"></span>
         <h3>Chimei Museum<span class="zh">奇美博物館</span><button class="say sm" data-say="Chimei Museum" aria-label="Hear">🔊</button></h3>
         <p>A grand private museum founded by industrialist Shi Wen-long, its palatial building opened in 2015. It is famous for Western fine art, arms and armour, natural history, and what is billed as the world's largest collection of <strong>violins</strong>.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/tainan/jingzaijiao-salt-fields.webp" alt="A salt worker raking white salt at the Jingzaijiao Salt Fields" width="1120" height="630" loading="lazy"></span>
         <h3>Jingzaijiao Salt Fields<span class="zh">井仔腳瓦盤鹽田</span><button class="say sm" data-say="The Jingzaijiao salt fields" aria-label="Hear">🔊</button></h3>
         <p>Established in Beimen in 1818, these are Taiwan's oldest surviving salt fields and the last "tile-paved" evaporation ponds. At sunset the mirror-like pans turn <strong>gold and pink</strong>, and visitors can still rake the salt.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/tainan/sicao-green-tunnel.webp" alt="Mangrove branches arching over the water in the Sicao Green Tunnel" width="1120" height="630" loading="lazy"></span>
         <h3>Sicao Green Tunnel<span class="zh">四草綠色隧道</span><button class="say sm" data-say="The Sicao Green Tunnel" aria-label="Hear">🔊</button></h3>
         <p>A narrow mangrove waterway in Taijiang National Park where decades-old trees arch overhead to form a green "tunnel." Toured by flat-bottomed boat, it is nicknamed Taiwan's <strong>"Mini Amazon."</strong></p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/tainan/qigu-salt-mountain.webp" alt="The white Qigu Salt Mountain behind its name stone" width="1120" height="630" loading="lazy"></span>
         <h3>Qigu Salt Mountain &amp; Lagoon<span class="zh">七股鹽山與潟湖</span><button class="say sm" data-say="Qigu Salt Mountain and Lagoon" aria-label="Hear">🔊</button></h3>
         <p>A snow-white "mountain" of sun-dried sea salt left from over three centuries of salt-making (the fields closed in 2002), beside <strong>Qigu Lagoon</strong>, the largest lagoon in Taiwan and a remnant of the historic Taijiang Inner Sea.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/tainan/black-faced-spoonbills.webp" alt="Three black-faced spoonbills standing together" width="1120" height="630" loading="lazy"></span>
         <h3>Black-faced Spoonbill Reserve<span class="zh">黑面琵鷺保護區</span><button class="say sm" data-say="The black-faced spoonbill reserve" aria-label="Hear">🔊</button></h3>
         <p>The Zengwen River estuary at Qigu is the single most important wintering ground in the world for the endangered <strong>black-faced spoonbill</strong>. Each winter, from roughly October to April, thousands gather here — the planet's largest concentration.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2022%E5%B9%B4%E5%8E%9F%E7%86%B1%E8%98%AD%E9%81%AE%E5%9F%8E%E8%88%8A%E5%9D%80_10.jpg">Anping Old Fort</a> · Mrmarkertw · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Chihkan_Tower_54532-Tainan_(44807308082).jpg">Chihkan Tower</a> · xiquinhosilva · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Anping_Tree_House,_Tainan_City_(Taiwan).jpg">Anping Tree House</a> · Mkoo2010 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Eternal_Golden_Castle_54658-Tainan_(30966108708).jpg">Eternal Golden Castle</a> · xiquinhosilva · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Tainan_Confucian_Temple,_Chongsheng_Shrine_(%E5%B4%87%E8%81%96%E7%A5%A0),_Tainan_City_(Taiwan).jpg">Tainan Confucius Temple</a> · Mk2010 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2021%E5%B9%B4%E5%8F%B0%E5%8D%97%E5%A4%A7%E5%A4%A9%E5%90%8E%E5%AE%AE.jpg">Grand Mazu Temple</a> · Mrmarkertw · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Tainan_Shennong_St_1.jpg">Shennong Street</a> · Andrzej Otrębski · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2024%E5%BA%9C%E5%9F%8E%E8%BF%8E%E5%AA%BD%E7%A5%96-033.jpg">Hayashi Department Store</a> · Sin-siōng · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Chimei_Museum_%E5%A5%87%E7%BE%8E%E5%8D%9A%E7%89%A9%E9%A4%A8_-_panoramio.jpg">Chimei Museum</a> · lienyuan lee · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Memorybank2019-%E4%BA%95%E4%BB%94%E8%85%B3%E9%B9%BD%E7%94%B0.jpg">Jingzaijiao Salt Fields</a> · 張秀凰 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Taijiang_National_Park_sinjhong_002.jpg">Sicao Green Tunnel</a> · Sinjhong0227 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E4%B8%83%E8%82%A1%E9%B9%BD%E5%B1%B1.jpg">Qigu Salt Mountain &amp; Lagoon</a> · 月亮灣 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Aogu_Wetlands_and_Forest_Part_Yi-Cheng,_Chen_555593995_-_4.jpg">Black-faced Spoonbill Reserve</a> · YCCHEN TW · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · photographed at Aogu Wetland, Chiayi 攝於嘉義鰲鼓濕地</li>
+      </ul>
+    </details>
   </div>
 </section>
 

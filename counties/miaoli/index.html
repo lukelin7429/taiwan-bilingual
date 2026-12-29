@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#eaeff5);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#274b73);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#eaeff5);border-radius:16px;padding:24px 26px;}
@@ -122,47 +134,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Miaoli</h2></div>
     <div class="lmk cc-north">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/miaoli/shengxing-station.webp" alt="The yellow wooden front of the old Shengxing Station" width="1120" height="630" loading="lazy"></span>
         <h3>Shengxing Station &amp; the Old Mountain Line<span class="zh">勝興車站・舊山線</span><button class="say sm" data-say="Shengxing Station and the Old Mountain Line" aria-label="Hear">🔊</button></h3>
         <p>A wooden station opened in 1906, Shengxing was the <strong>highest point</strong> (about 402 m) on Taiwan's old west-coast main line until the line was rerouted in 1998. The preserved track between Shengxing and Longteng is now a popular <strong>rail-bike</strong> route through tunnels and viaducts.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/miaoli/longteng-bridge.webp" alt="The broken red-brick arches of the Longteng Bridge" width="1120" height="630" loading="lazy"></span>
         <h3>Longteng Broken Bridge<span class="zh">龍騰斷橋</span><button class="say sm" data-say="Longteng Broken Bridge" aria-label="Hear">🔊</button></h3>
         <p>Built in 1905–1906, these soaring red-brick arches across the Yutengping valley were <strong>destroyed by the April 1935 earthquake</strong>. The ruined piers were left standing and are now Miaoli's signature historic landmark.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/miaoli/sanyi-wood-sculpture-museum.webp" alt="A wooden elephant in front of the Sanyi Wood Sculpture Museum" width="1120" height="630" loading="lazy"></span>
         <h3>Sanyi Wood Sculpture Museum<span class="zh">三義木雕博物館</span><button class="say sm" data-say="The Sanyi Wood Sculpture Museum" aria-label="Hear">🔊</button></h3>
         <p>Opened in 1995 in Sanyi — <strong>Taiwan's woodcarving capital</strong> — this is the only public museum in Taiwan devoted entirely to wood sculpture, tracing the craft's local roots in the camphor-rich hills.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/miaoli/nanzhuang-osmanthus-alley.webp" alt="The narrow brick-walled Osmanthus Alley in Nanzhuang" width="1120" height="630" loading="lazy"></span>
         <h3>Nanzhuang Old Street<span class="zh">南庄老街・桂花巷</span><button class="say sm" data-say="Nanzhuang Old Street" aria-label="Hear">🔊</button></h3>
         <p>A nostalgic Hakka-and-Saisiyat mountain town with Japanese-style wooden shophouses rebuilt after the 1935 quake. The narrow <strong>"Osmanthus Alley" (桂花巷)</strong> is famous for osmanthus treats, lei cha and Hakka snacks.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/miaoli/dahu-strawberries.webp" alt="Ripe red strawberries growing on a farm in Dahu" width="1120" height="630" loading="lazy"></span>
         <h3>Dahu Strawberry Farms<span class="zh">大湖草莓・草莓文化館</span><button class="say sm" data-say="The Dahu strawberry farms" aria-label="Hear">🔊</button></h3>
         <p>Dahu is <strong>Taiwan's strawberry capital</strong>, said to account for around 80% of the country's strawberry output. The Strawberry Cultural Center and pick-your-own farms draw crowds from roughly December through April.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/miaoli/haowangjiao.webp" alt="A clifftop path at Haowangjiao with wind turbines and the sea beyond" width="1120" height="630" loading="lazy"></span>
         <h3>Houlong Haowangjiao Cape<span class="zh">後龍好望角</span><button class="say sm" data-say="Houlong Haowangjiao Cape" aria-label="Hear">🔊</button></h3>
         <p>A breezy clifftop cape on Miaoli's coast with a 360° viewing platform, sweeping sea views, giant <strong>wind turbines</strong> and the old coastal railway tunnels below — a favorite for sunsets.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/miaoli/tongxiao-shrine.webp" alt="The stone torii gate and steps of Tongxiao Shrine" width="1120" height="630" loading="lazy"></span>
         <h3>Tongxiao Shrine<span class="zh">通霄神社</span><button class="say sm" data-say="Tongxiao Shrine" aria-label="Hear">🔊</button></h3>
         <p>A rare surviving Japanese Shinto shrine built in 1937, later partly converted to a memorial hall. Damaged in the 1999 earthquake and restored, it sits on a hill with views over the seaside town of Tongxiao.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/miaoli/mingde-reservoir.webp" alt="A suspension bridge across Mingde Reservoir" width="1120" height="630" loading="lazy"></span>
         <h3>Mingde Reservoir<span class="zh">明德水庫</span><button class="say sm" data-say="Mingde Reservoir" aria-label="Hear">🔊</button></h3>
         <p>A scenic reservoir in Touwu Township (dam completed 1970), ringed by hills and walking trails. It supplies Miaoli City's water and is a peaceful spot for boating and lakeside strolls.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/miaoli/hakka-round-house.webp" alt="The round, fortress-like Miaoli Hakka Round House" width="1120" height="630" loading="lazy"></span>
         <h3>Miaoli Hakka Round House<span class="zh">苗栗客家圓樓</span><button class="say sm" data-say="The Miaoli Hakka Round House" aria-label="Hear">🔊</button></h3>
         <p>A modern round building in Houlong (opened 2014) inspired by the <em>tulou</em> round houses of Fujian, near the high-speed-rail zone, hosting Hakka cultural exhibitions and performances.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/miaoli/xiangtian-lake.webp" alt="Lotus leaves and flowers around Xiangtian Lake" width="1120" height="630" loading="lazy"></span>
         <h3>Xiangtian Lake (Nanzhuang)<span class="zh">向天湖</span><button class="say sm" data-say="Xiangtian Lake" aria-label="Hear">🔊</button></h3>
         <p>A small mountain lake and the heart of the Southern <strong>Saisiyat</strong> community, home to the Museum of Saisiyat Folklore and the principal site of the biennial pasta'ay, the Ritual of the Short Spirits.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E7%99%BE%E5%B9%B4%E5%8B%9D%E8%88%88%E7%81%AB%E8%BB%8A%E7%AB%99%E6%98%AF%E8%A5%BF%E9%83%A8%E7%B8%B1%E8%B2%AB%E9%90%B5%E8%B7%AF%E7%9A%84%E6%9C%80%E9%AB%98%E9%BB%9E.jpg">Shengxing Station &amp; the Old Mountain Line</a> · 張欽嵐 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E7%BE%8E%E5%93%89%E9%AD%9A%E8%97%A4%E5%9D%AA%E6%96%B7%E6%A9%8B.JPG">Longteng Broken Bridge</a> · 王崎 · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Sanyi_Wood_Sculpture_Museum,_Miaoli_(2).jpg">Sanyi Wood Sculpture Museum</a> · Ralff Nestor Nacor · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Sweet_Osmanthus_Lane,_Nanzhuang_20131023.jpg">Nanzhuang Old Street</a> · lienyuan lee · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Dahu_Township_Strawberry_1.jpg">Dahu Strawberry Farms</a> · Rick888chen · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Miaoli_Cape_of_Good_View_2.jpg">Houlong Haowangjiao Cape</a> · Rick888chen · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Torii_of_Tongxiao_Shrine_%E9%80%9A%E5%AE%B5%E7%A5%9E%E7%A4%BE%E9%B3%A5%E5%B1%85_-_panoramio.jpg">Tongxiao Shrine</a> · lienyuan lee · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Mingte_Reservoir_Suspension_Bridge_No.1_20151017_2.jpg">Mingde Reservoir</a> · Solomon203 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E8%8B%97%E6%A0%97%E5%AE%A2%E5%AE%B6%E5%9C%93%E6%A8%93.jpg">Miaoli Hakka Round House</a> · Outlookxp · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:View_of_the_lake_from_the_boardwalk_near_the_Raremean_Coffee_%26_Home_Stay,_as_taken_on_9th_October_2020.jpg">Xiangtian Lake (Nanzhuang)</a> · Kai3952 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 

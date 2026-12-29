@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#eaeff5);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#274b73);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#eaeff5);border-radius:16px;padding:24px 26px;}
@@ -122,47 +134,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Taoyuan</h2></div>
     <div class="lmk cc-north">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taoyuan/cihu-mausoleum.webp" alt="The entrance of the Cihu Mausoleum, with red-tiled roofs and white pillars" width="1120" height="630" loading="lazy"></span>
         <h3>Cihu &amp; the Two Chiangs Park<span class="zh">慈湖・兩蔣文化園區</span><button class="say sm" data-say="Cihu and the Two Chiangs Culture Park" aria-label="Hear">🔊</button></h3>
         <p>A quiet lakeside villa in Daxi where the body of former president Chiang Kai-shek rests, drawing crowds for its hourly <strong>military honor-guard changing ceremony</strong>. The nearby sculpture park gathers more than 100 Chiang statues removed from around Taiwan — likely the only such park on earth.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taoyuan/daxi-old-street.webp" alt="Ornate Baroque-style shophouse fronts lining Daxi Old Street" width="1120" height="630" loading="lazy"></span>
         <h3>Daxi Old Street<span class="zh">大溪老街</span><button class="say sm" data-say="Daxi Old Street" aria-label="Hear">🔊</button></h3>
         <p>A historic street of ornate <strong>Baroque-style shophouse facades</strong> built around 1918, fusing Western columns with Chinese carvings of bats and fish. Once a hub of the camphor and tea trades, Daxi is now famous as Taiwan's "tofu capital" for its dried tofu and as a center of fine woodcraft.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taoyuan/shimen-dam.webp" alt="The curving Shimen Dam and its deep-blue reservoir" width="1120" height="630" loading="lazy"></span>
         <h3>Shimen Reservoir<span class="zh">石門水庫</span><button class="say sm" data-say="Shimen Reservoir" aria-label="Hear">🔊</button></h3>
         <p>Completed in 1964 on the Dahan River, Shimen was <strong>Taiwan's first multi-purpose dam</strong> and remains one of its largest reservoirs. The dam, lake and surrounding hills are a scenic getaway, and the area is famous for "live fish" (活魚) restaurants serving reservoir fish many ways.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taoyuan/xiao-wulai-waterfall.webp" alt="Xiao Wulai Waterfall dropping between green forested slopes" width="1120" height="630" loading="lazy"></span>
         <h3>Xiao Wulai Skywalk &amp; Waterfall<span class="zh">小烏來天空步道・瀑布</span><button class="say sm" data-say="Xiao Wulai Skywalk and Waterfall" aria-label="Hear">🔊</button></h3>
         <p>Taiwan's <strong>first glass skywalk</strong>, jutting out over the 55-metre Xiao Wulai Waterfall in the mountains of Fuxing District. The transparent floor lets you look straight down into the gorge below.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taoyuan/lalashan.webp" alt="Forested mountain ridges at Lalashan under a blue sky" width="1120" height="630" loading="lazy"></span>
         <h3>Lalashan Giant Trees<span class="zh">拉拉山神木群</span><button class="say sm" data-say="The Lalashan Giant Trees" aria-label="Hear">🔊</button></h3>
         <p>A high mountain forest in Atayal territory ("Lala" comes from the Atayal word R'ra). Its main draw is a grove of around 24 <strong>giant Taiwan red cypress trees</strong>, the oldest roughly 1,500 years old. The area is also famous for its sweet high-altitude peaches.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taoyuan/longtan-lake.webp" alt="Nan-Tien Temple and a white suspension bridge beside Longtan Lake" width="1120" height="630" loading="lazy"></span>
         <h3>Longtan Lake &amp; Nan-Tien Temple<span class="zh">龍潭大池・南天宮</span><button class="say sm" data-say="Longtan Lake and Nan-Tien Temple" aria-label="Hear">🔊</button></h3>
         <p>The scenic heart of Hakka Longtan: a large pond (once an irrigation lake) with a <strong>temple-crowned island</strong> reached by an elegant cable-stayed footbridge that lights up at night. You can paddle swan boats or watch dragon-boat races here.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taoyuan/hakka-culture-museum.webp" alt="Red columns and wide steps at the Taoyuan Hakka Culture Museum" width="1120" height="630" loading="lazy"></span>
         <h3>Taoyuan Hakka Culture Museum<span class="zh">桃園市客家文化館</span><button class="say sm" data-say="The Taoyuan Hakka Culture Museum" aria-label="Hear">🔊</button></h3>
         <p>Opened in 2008 in Longtan, this museum preserves and showcases <strong>Hakka literature, music and audio-visual heritage</strong> — a fitting anchor for Taoyuan's deeply Hakka south.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taoyuan/window-on-china.webp" alt="A miniature Presidential Office Building at the Window on China theme park" width="1120" height="630" loading="lazy"></span>
         <h3>Window on China Theme Park<span class="zh">小人國主題樂園</span><button class="say sm" data-say="Window on China Theme Park" aria-label="Hear">🔊</button></h3>
         <p>A long-running theme park in Longtan famous for its <strong>miniature replicas</strong> of landmarks from Taiwan and around the world, alongside rides — a nostalgic family favorite for generations.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taoyuan/zhongzhen-village.webp" alt="A colourful poppy mural on a building in Zhongzhen New Village" width="1120" height="630" loading="lazy"></span>
         <h3>Zhongzhen Yunnan-Burmese Quarter<span class="zh">忠貞市場(雲南・緬甸)</span><button class="say sm" data-say="The Zhongzhen Yunnan-Burmese Quarter" aria-label="Hear">🔊</button></h3>
         <p>A vibrant market around a former military village settled by <strong>Yunnanese-Burmese</strong> troops and families repatriated to Taiwan in the 1950s–60s. It is Taiwan's go-to place for Yunnan-style mi-gan rice noodles and Burmese-Thai flavors.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/taoyuan/daxi-wood-art.webp" alt="The old wooden Wude Hall, part of the Daxi Wood Art Ecomuseum" width="1120" height="630" loading="lazy"></span>
         <h3>Daxi Wood Art Ecomuseum<span class="zh">大溪木藝生態博物館</span><button class="say sm" data-say="The Daxi Wood Art Ecomuseum" aria-label="Hear">🔊</button></h3>
         <p>Spread through old Japanese-era dormitory buildings, this ecomuseum celebrates Daxi's heritage of <strong>fine furniture and temple carving</strong> — the woodcraft that, with dried tofu, made the town's name.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Cihu_Mausoleum_02_20250514.jpg">Cihu &amp; the Two Chiangs Park</a> · 阿道 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Daxi_Old_Street_20120316.jpg">Daxi Old Street</a> · MiNe · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Shimen_Dam_Overlook.jpg">Shimen Reservoir</a> · Ken Marshall · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:2021_Xiao_Wulai_Waterfall_in_Fuxing_District_i.jpg">Xiao Wulai Skywalk &amp; Waterfall</a> · Taiwankengo · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E6%8B%89%E6%8B%89%E5%B1%B1_(cropped).jpg">Lalashan Giant Trees</a> · Jason · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:View_of_Longtan_Nantian_Temple_and_Longtan_Sightseeing_Suspension_Bridge_from_Longtan_Lake_01_20250618.jpg">Longtan Lake &amp; Nan-Tien Temple</a> · 阿道 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E6%A1%83%E5%9C%92%E5%AE%A2%E5%AE%B6%E6%96%87%E5%8C%96%E9%A4%A8_(32279619111).jpg">Taoyuan Hakka Culture Museum</a> · fullfen666 · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Presidential_Building_TW_model_in_WOC_20120609.jpg">Window on China Theme Park</a> · Solomon203 · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Zhong-zhen_Village_2025-11-15.jpg">Zhongzhen Yunnan-Burmese Quarter</a> · Foxy1219 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E6%A1%83%E5%9C%92%E5%B8%82%E7%AB%8B%E5%A4%A7%E6%BA%AA%E6%9C%A8%E8%97%9D%E7%94%9F%E6%85%8B%E5%8D%9A%E7%89%A9%E9%A4%A8%E6%AD%A6%E5%BE%B7%E6%AE%BF%E5%81%B4%E7%85%A7.jpg">Daxi Wood Art Ecomuseum</a> · Outlookxp · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 

@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#e6f3ec);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#155a41);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#e6f3ec);border-radius:16px;padding:24px 26px;}
@@ -122,47 +134,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Yunlin</h2></div>
     <div class="lmk cc-central">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yunlin/beigang-chaotian-temple.webp" alt="The ornate golden roofs of Beigang Chaotian Temple" width="1120" height="630" loading="lazy"></span>
         <h3>Beigang Chaotian Temple<span class="zh">北港朝天宮</span><button class="say sm" data-say="Beigang Chaotian Temple" aria-label="Hear">🔊</button></h3>
         <p>Founded in 1694 when the monk Shubi brought a Mazu statue from Meizhou, Fujian, this is one of Taiwan's most revered <strong>Mazu temples</strong>, drawing over a million pilgrims a year, famous for its ornate architecture and the Beigang Mazu pilgrimage.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yunlin/xiluo-bridge.webp" alt="The bright red Xiluo Bridge beyond a field of flowers" width="1120" height="630" loading="lazy"></span>
         <h3>Xiluo Bridge<span class="zh">西螺大橋</span><button class="say sm" data-say="Xiluo Bridge" aria-label="Hear">🔊</button></h3>
         <p>A red-painted steel-truss bridge over the Zhuoshui River linking Yunlin and Changhua, completed in 1952 and opened in 1953. At 1,939 metres with 31 spans, it was then the <strong>longest bridge in the Far East</strong> and appeared on banknotes and stamps.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yunlin/xiluo-yanping-old-street.webp" alt="Old concrete shophouses with balconies on Yanping Old Street in Xiluo" width="1120" height="630" loading="lazy"></span>
         <h3>Xiluo Yanping Old Street<span class="zh">西螺延平老街</span><button class="say sm" data-say="Xiluo Yanping Old Street" aria-label="Hear">🔊</button></h3>
         <p>A historic main street lined with <strong>neo-Baroque and Art Deco facades</strong>, most rebuilt after a 1935 earthquake during a regional boom. Home to old soy-sauce shops, the Jin Yu-cheng Clocktower and the nearby Fuxing Temple.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yunlin/beigang-daughter-bridge.webp" alt="The curving steel Beigang Daughter Bridge at dusk" width="1120" height="630" loading="lazy"></span>
         <h3>Beigang Daughter Bridge<span class="zh">北港女兒橋</span><button class="say sm" data-say="Beigang Daughter Bridge" aria-label="Hear">🔊</button></h3>
         <p>Formerly the Beigang Fuxing Iron Bridge, once Taiwan's longest <strong>sugar-railway bridge</strong>, built in the Japanese era to carry sugarcane. After its piers collapsed in 2002 it was restored as an artistic pedestrian "sky bridge" and renamed.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yunlin/huwei-sugar-factory.webp" alt="A yellow sugar train and old warehouses at the Huwei Sugar Factory" width="1120" height="630" loading="lazy"></span>
         <h3>Huwei Sugar Factory &amp; Iron Bridge<span class="zh">虎尾糖廠・虎尾鐵橋</span><button class="say sm" data-say="Huwei Sugar Factory and Iron Bridge" aria-label="Hear">🔊</button></h3>
         <p>A sugar refinery completed in 1906 that made Huwei a "sugar capital" — still operating, with Japanese-era relics and a small train. The nearby Huwei Iron Bridge has British-designed steel trusses on hollow arched piers.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yunlin/hand-puppet-museum.webp" alt="The red-brick and yellow Yunlin Hand Puppet Museum" width="1120" height="630" loading="lazy"></span>
         <h3>Yunlin Hand Puppet Museum<span class="zh">雲林布袋戲館</span><button class="say sm" data-say="The Yunlin Hand Puppet Museum" aria-label="Hear">🔊</button></h3>
         <p>Housed in a 1931 wooden building in Huwei (the former district office, the oldest in town), this museum celebrates budaixi <strong>glove-puppet theater</strong>. Huwei is honored as the "hometown of glove puppetry."</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yunlin/yunlin-story-house.webp" alt="The wooden Yunlin Story House and its small garden" width="1120" height="630" loading="lazy"></span>
         <h3>Yunlin Story House<span class="zh">雲林故事館</span><button class="say sm" data-say="Yunlin Story House" aria-label="Hear">🔊</button></h3>
         <p>A beautifully preserved Japanese-style wooden residence in Huwei, built 1920–1923 as the home of the Japanese-era county magistrate, restored and opened in 2006 as a community storytelling and reading space.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yunlin/gukeng-coffee.webp" alt="Tables and red lanterns outside a coffee house in Gukeng" width="1120" height="630" loading="lazy"></span>
         <h3>Gukeng Coffee &amp; Huashan<span class="zh">古坑咖啡・華山</span><button class="say sm" data-say="Gukeng Coffee and Huashan" aria-label="Hear">🔊</button></h3>
         <p>Gukeng's hilly Huashan area is the <strong>cradle of Taiwanese coffee</strong> — the Japanese grew coffee here from the early 1900s. After the 1999 earthquake the industry revived, and the hills are now dotted with cafés and a tree-shaded green tunnel.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yunlin/caoling.webp" alt="The village of Caoling below misty mountains" width="1120" height="630" loading="lazy"></span>
         <h3>Caoling Geopark<span class="zh">草嶺地質公園</span><button class="say sm" data-say="Caoling Geopark" aria-label="Hear">🔊</button></h3>
         <p>A mountain resort in Gukeng known for dramatic <strong>earthquake-and-landslide geology</strong>. The 1999 quake created (and later drained) New Caoling Lake; the area has waterfalls, cliffs and trails — a "microcosm" of Taiwan's geology.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/yunlin/janfusun-fancyworld.webp" alt="A red looping roller coaster at Janfusun Fancyworld" width="1120" height="630" loading="lazy"></span>
         <h3>Janfusun Fancyworld<span class="zh">劍湖山世界</span><button class="say sm" data-say="Janfusun Fancyworld" aria-label="Hear">🔊</button></h3>
         <p>A hillside amusement park in Gukeng open since 1988, covering about 60 hectares. Its landmark is the 88-metre <strong>Sky Wheel Ferris wheel</strong> with views across the Chianan Plain, plus roller coasters and family rides.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:202607_Chaotian_Temple_01.jpg">Beigang Chaotian Temple</a> · Jonashtand · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E8%A5%BF%E8%9E%BA%E5%A4%A7%E6%A9%8B--%E5%BC%B5%E5%88%A9%E8%81%B0.jpg">Xiluo Bridge</a> · Cpc3711 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E7%9C%81%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%A5%BF%E8%9E%BA%E9%8E%AE%E5%BB%B6%E5%B9%B3%E8%80%81%E8%A1%97.JPG">Xiluo Yanping Old Street</a> · Shangkuanlc · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://www.flickr.com/photos/44343967@N00/12191821746">Beigang Daughter Bridge</a> · 準建築人手札網站 Forgemind ArchiMedia · <a href="https://creativecommons.org/licenses/by/2.0/">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Scene_in_Huwei_Sugar_Factory.jpg">Huwei Sugar Factory &amp; Iron Bridge</a> · 夢夢狐 · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:DSC_9566-%E5%B8%83%E8%A2%8B%E6%88%B2%E9%A4%A8-%E8%99%8E%E5%B0%BE.jpg">Yunlin Hand Puppet Museum</a> · 黃庭富 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E7%9C%81%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%99%8E%E5%B0%BE%E9%8E%AE%E8%99%8E%E5%B0%BE%E6%95%85%E4%BA%8B%E9%A4%A8-1.JPG">Yunlin Story House</a> · Shangkuanlc · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%B7%B4%E7%99%BB%E5%92%96%E5%95%A1_%E5%8F%A4%E5%9D%91%E7%B8%BD%E5%BA%97.jpg">Gukeng Coffee &amp; Huashan</a> · Zsfi · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Overlooking_Caoling_from_Caoling_Elementary_School,_as_taken_on_5_October_2020.jpg">Caoling Geopark</a> · Kai3952 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Insane_Speed_1.jpg">Janfusun Fancyworld</a> · Roller Coaster Philosophy, Jeremy Thompson · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 

@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#f3e9f6);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#592a66);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#f3e9f6);border-radius:16px;padding:24px 26px;}
@@ -122,47 +134,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Matsu</h2></div>
     <div class="lmk cc-island">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/matsu/beihai-tunnel.webp" alt="Wooden boats on the water inside the Beihai Tunnel" width="1120" height="630" loading="lazy"></span>
         <h3>Beihai Tunnel<span class="zh">北海坑道</span><button class="say sm" data-say="Beihai Tunnel" aria-label="Hear">🔊</button></h3>
         <p>A vast "井"-shaped <strong>sea tunnel hand-dug by soldiers</strong> in the late 1960s to hide gunboats — about 640 m of waterways cut straight into granite. Today visitors paddle through it by sampan or kayak, and on summer nights it is one of the best places to see the Blue Tears glow.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/matsu/blue-tears.webp" alt="Glowing Blue Tears around the sea-wall blocks in Matsu at night" width="1120" height="630" loading="lazy"></span>
         <h3>The "Blue Tears"<span class="zh">藍眼淚</span><button class="say sm" data-say="The Blue Tears" aria-label="Hear">🔊</button></h3>
         <p>Matsu's signature natural wonder — a <strong>glowing blue light</strong> in the night sea caused by bioluminescent plankton that flash when disturbed by waves or oars. Seasonal, best seen roughly April to June, and never guaranteed — a matter of luck and conditions.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/matsu/qinbi-village.webp" alt="Stone houses of Qinbi Village on the hillside above the sea" width="1120" height="630" loading="lazy"></span>
         <h3>Qinbi Village<span class="zh">芹壁聚落</span><button class="say sm" data-say="Qinbi Village" aria-label="Hear">🔊</button></h3>
         <p>The most iconic Eastern-Fujian <strong>stone village</strong> in Matsu, its granite houses stacked up a hillside above a turquoise bay on Beigan — nicknamed the "Mediterranean of Matsu." Once a fishing community, it now holds homestays, cafés and galleries among the old stone walls.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/matsu/iron-fort.webp" alt="The Iron Fort built on a rocky headland" width="1120" height="630" loading="lazy"></span>
         <h3>Iron Fort<span class="zh">鐵堡</span><button class="say sm" data-say="The Iron Fort" aria-label="Hear">🔊</button></h3>
         <p>A tiny coastal fortress carved directly into a solitary lump of seaside rock, complete with gun ports, sleeping quarters and even kennels for guard dogs — a vivid sign of how thoroughly the islands were fortified during the Cold War.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/matsu/matsu-tianhou-temple.webp" alt="The orange-roofed Tianhou Temple in Nangan" width="1120" height="630" loading="lazy"></span>
         <h3>Nangan Tianhou Temple &amp; Mazu Statue<span class="zh">馬祖天后宮・媽祖巨神像</span><button class="say sm" data-say="Nangan Tianhou Temple and the giant Mazu statue" aria-label="Hear">🔊</button></h3>
         <p>The most important temple in Matsu, said to enshrine <strong>Mazu's tomb</strong>. On the hill above stands the Mazu statue, about 28.8 m tall — a height chosen to match the county's then-measured land area of 28.8 km² — built in 2009 from 365 granite blocks.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/matsu/dahan-stronghold.webp" alt="The camouflage-painted entrance of the Dahan Stronghold" width="1120" height="630" loading="lazy"></span>
         <h3>Dahan Stronghold<span class="zh">大漢據點</span><button class="say sm" data-say="Dahan Stronghold" aria-label="Hear">🔊</button></h3>
         <p>A three-level coastal <strong>tunnel-fort</strong> blasted into the Nangan cliffs in 1975–76, with a roughly 430 m tunnel network, gun positions facing the sea, and a command level inside the rock. It lies near the Beihai Tunnel along the Tieban Coast.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/matsu/dongyong-lighthouse.webp" alt="The white Dongyong Lighthouse above deep blue sea on Dongyin" width="1120" height="630" loading="lazy"></span>
         <h3>Dongyong Lighthouse (Dongyin)<span class="zh">東湧燈塔(東引)</span><button class="say sm" data-say="Dongyong Lighthouse" aria-label="Hear">🔊</button></h3>
         <p>A white <strong>British-built lighthouse</strong> on Dongyin's eastern tip, completed in 1904 in late-Victorian English style. About 14 m tall, it was the first lighthouse on the China coast to use an incandescent gas mantle, and is now a national historic site.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/matsu/dongquan-lighthouse.webp" alt="The Dongquan Lighthouse at the end of a white wall on Dongju" width="1120" height="630" loading="lazy"></span>
         <h3>Dongquan Lighthouse (Dongju)<span class="zh">東犬燈塔(東莒)</span><button class="say sm" data-say="Dongquan Lighthouse" aria-label="Hear">🔊</button></h3>
         <p>Built by the British in 1872 to guide ships to the newly opened treaty port of Fuzhou, this is the <strong>first granite lighthouse in Taiwan</strong>, about 19.5 m tall — a designated historic monument on Dongju Island.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/matsu/dapu-inscription.webp" alt="Red characters of the Dapu Inscription on Dongju" width="1120" height="630" loading="lazy"></span>
         <h3>Dapu Stone Inscription (Dongju)<span class="zh">大埔石刻(東莒)</span><button class="say sm" data-say="The Dapu Stone Inscription" aria-label="Hear">🔊</button></h3>
         <p>A 41-character cliff inscription, the oldest and largest in Matsu. It commemorates the Ming general Shen Yourong, who in 1617 captured 69 Japanese pirates on this island without losing a single soldier; carved in 1630 and rediscovered by soldiers in 1953.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/matsu/andong-tunnel.webp" alt="Lights inside the rock-cut Andong Tunnel on Dongyin" width="1120" height="630" loading="lazy"></span>
         <h3>Andong Tunnel (Dongyin)<span class="zh">安東坑道(東引)</span><button class="say sm" data-say="Andong Tunnel" aria-label="Hear">🔊</button></h3>
         <p>One of the most demanding military tunnels to visit in Matsu — a long, steep underground complex dug into Dongyin's hills, with chambers, gun positions and openings that frame dramatic sea views.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Beihai_Military_Tunnel_%E5%8C%97%E6%B5%B7%E5%9D%91%E9%81%93_-_panoramio_(1).jpg">Beihai Tunnel</a> · lienyuan lee · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E7%99%BC%E5%85%89%E7%9A%84%E8%97%8D%E7%9C%BC%E6%B7%9A.jpg">The "Blue Tears"</a> · ynes95 · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Qinbi_Village_%E8%8A%B9%E5%A3%81%E6%9D%91_-_panoramio_(5).jpg">Qinbi Village</a> · lienyuan lee · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E9%A6%AC%E7%A5%96%E9%90%B5%E5%A0%A1_20220311_074551193.jpg">Iron Fort</a> · Tcchang0825 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Magang_Tianhou_Temple_20240910_(1).jpg">Nangan Tianhou Temple &amp; Mazu Statue</a> · Foxy1219 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%A4%A7%E6%B1%89%E6%8D%AE%E7%82%B9_-_Dahan_Stronghold_-_2014.04_-_panoramio.jpg">Dahan Stronghold</a> · rheins · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E9%80%A3%E6%B1%9F%E7%B8%A3%E6%9D%B1%E6%B6%8C%E7%87%88%E5%A1%94.jpg">Dongyong Lighthouse (Dongyin)</a> · 王嘉新 · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E9%A6%AC%E7%A5%96%E6%9D%B1%E7%8A%AC%E7%87%88%E5%A1%94.jpg">Dongquan Lighthouse (Dongju)</a> · 李元鈞 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Dapu_Inscription_Juguang_Lienchiang.jpg">Dapu Stone Inscription (Dongju)</a> · Tslai · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%AE%89%E4%B8%9C%E5%9D%91%E9%81%93_-_Andong_Tunnel_-_2016.04_-_panoramio.jpg">Andong Tunnel (Dongyin)</a> · Chen Huang · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 

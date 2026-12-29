@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#eaeff5);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#274b73);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#eaeff5);border-radius:16px;padding:24px 26px;}
@@ -122,47 +134,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Hsinchu County</h2></div>
     <div class="lmk cc-north">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-county/beipu-jinguangfu.webp" alt="Lanterns and a carved doorway at the Jinguangfu hall in Beipu" width="1120" height="630" loading="lazy"></span>
         <h3>Beipu Old Street &amp; Jinguangfu<span class="zh">北埔老街・金廣福公館</span><button class="say sm" data-say="Beipu Old Street and the Jinguangfu Gongguan" aria-label="Hear">🔊</button></h3>
         <p>One of Taiwan's best-preserved Hakka towns, dense with old-house teahouses, persimmon shops and lei cha (ground tea). At its heart stands the <strong>Jinguangfu Gongguan</strong>, the 1835 land-development headquarters of Jiang Xiuluan — the county's only first-grade national monument.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-county/jiang-a-hsin-mansion.webp" alt="The two-storey Jiang A Hsin Mansion and its garden" width="1120" height="630" loading="lazy"></span>
         <h3>Jiang A Hsin Mansion<span class="zh">姜阿新洋樓</span><button class="say sm" data-say="The Jiang A Hsin Mansion" aria-label="Hear">🔊</button></h3>
         <p>A grand 1940s Western-style mansion built by the Beipu tea magnate Jiang A Hsin, just beside the old street. Its woodwork and elegance made it a key filming location for the hit Hakka period drama <strong>Gold Leaf (《茶金》)</strong>.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-county/emei-lake.webp" alt="The giant Maitreya Buddha statue rising above Emei Lake" width="1120" height="630" loading="lazy"></span>
         <h3>Emei Lake &amp; the Maitreya Buddha<span class="zh">峨眉湖・天恩彌勒佛院</span><button class="say sm" data-say="Emei Lake and the Maitreya Buddha" aria-label="Hear">🔊</button></h3>
         <p>Beside scenic Emei Lake rises a colossal bronze <strong>Maitreya Buddha</strong> statue, 72 metres tall and completed in 2011 — among the largest Maitreya statues in Asia. Lakeside paths and a suspension bridge make it a popular day trip.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-county/neiwan-station.webp" alt="Neiwan Station at the end of the Neiwan branch line" width="1120" height="630" loading="lazy"></span>
         <h3>Neiwan Old Street &amp; Railway<span class="zh">內灣老街・內灣線</span><button class="say sm" data-say="Neiwan Old Street and the Neiwan railway line" aria-label="Hear">🔊</button></h3>
         <p>A nostalgic Hakka mountain town at the end of the scenic <strong>Neiwan branch rail line</strong>. Once a logging and mining hub, it was revived around 2000 using the comic characters of local-born cartoonist Liu Hsing-chin, whose figures decorate shops and lampposts.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-county/leofoo-village.webp" alt="A palace-style building and pond at Leofoo Village Theme Park" width="1120" height="630" loading="lazy"></span>
         <h3>Leofoo Village Theme Park &amp; Safari<span class="zh">六福村主題遊樂園</span><button class="say sm" data-say="Leofoo Village Theme Park and Safari" aria-label="Hear">🔊</button></h3>
         <p>In Guanxi Township, this is Taiwan's pioneering combination of a drive-through <strong>African safari park</strong> (open since 1979) and a full theme park (since 1994) with four themed lands and major roller coasters — a genuine Hsinchu County landmark.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-county/smangus.webp" alt="The mountain village of Smangus below forested slopes" width="1120" height="630" loading="lazy"></span>
         <h3>Smangus<span class="zh">司馬庫斯</span><button class="say sm" data-say="Smangus" aria-label="Hear">🔊</button></h3>
         <p>A remote Atayal village in the high mountains of Jianshi, nicknamed <strong>"God's Tribe."</strong> It had no road until 1995 and no electricity until 1979; today it runs as a famous communal cooperative, and a forest trail leads to giant ancient cypress trees.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-county/qingquan.webp" alt="The rebuilt wooden house of Zhang Xueliang in Qingquan, Wufeng" width="1120" height="630" loading="lazy"></span>
         <h3>Qingquan Scenic Area<span class="zh">清泉風景區</span><button class="say sm" data-say="The Qingquan Scenic Area" aria-label="Hear">🔊</button></h3>
         <p>A hot-spring valley in Wufeng with deep cultural layers: the reconstructed residence where the "Young Marshal" <strong>Zhang Xueliang</strong> was held under house arrest (1946–1959), and the "Dream House" where writer <strong>San Mao</strong> lived in the 1980s. (Neither was born here.)</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-county/beipu-cold-spring.webp" alt="A stone arch bridge and name stone at Beipu Cold Spring" width="1120" height="630" loading="lazy"></span>
         <h3>Beipu Cold Spring<span class="zh">北埔冷泉</span><button class="say sm" data-say="Beipu Cold Spring" aria-label="Hear">🔊</button></h3>
         <p>A rare carbonated, sulfurous <strong>cold spring</strong> with water staying around 10–20°C year-round — one of only a handful of cold springs in the world, alongside Su'ao in Taiwan and one in Italy.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-county/guanxi.webp" alt="Golden rice fields below the hills in Guanxi" width="1120" height="630" loading="lazy"></span>
         <h3>Guanxi Old Town<span class="zh">關西老街</span><button class="say sm" data-say="Guanxi Old Town" aria-label="Hear">🔊</button></h3>
         <p>A quiet, over-90%-Hakka market town known both as the <strong>"hometown of grass jelly" (仙草)</strong> and as one of Taiwan's longevity towns, with dozens of residents over 80 and several centenarians.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/hsinchu-county/xinpu-persimmons.webp" alt="Bright orange persimmons drying on racks at a farm in Xinpu" width="1120" height="630" loading="lazy"></span>
         <h3>Xinpu Persimmon Farms<span class="zh">新埔柿餅農園</span><button class="say sm" data-say="The Xinpu persimmon farms" aria-label="Hear">🔊</button></h3>
         <p>In autumn, Xinpu's farms become Taiwan's most photographed scene of <strong>orange persimmons drying in racks</strong> under the fierce "Jiujiang wind." The combination of dry monsoon wind and tradition makes Xinpu Taiwan's persimmon-cake capital.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%8C%97%E5%9F%94-%E9%87%91%E5%BB%A3%E7%A6%8F_(4).jpg">Beipu Old Street &amp; Jinguangfu</a> · 小三可 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%A7%9C%E9%98%BF%E6%96%B0%E6%B4%8B%E6%A8%93.jpg">Jiang A Hsin Mansion</a> · Ckfhouse · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Tianen_Maitreya_Temple_20150703_02.jpg">Emei Lake &amp; the Maitreya Buddha</a> · 曾 成訓 · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Neiwan_Station_2024-01-06.jpg">Neiwan Old Street &amp; Railway</a> · Meow · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:306,_Taiwan,_%E6%96%B0%E7%AB%B9%E7%B8%A3%E9%97%9C%E8%A5%BF%E9%8E%AE%E4%BB%81%E5%AE%89%E9%87%8C_-_panoramio_(22).jpg">Leofoo Village Theme Park &amp; Safari</a> · 徐月春 · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Smangus.jpg">Smangus</a> · Peellden · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Zhang_Xueliang%27s_former_residence,Wufeng,_Hsinchu,_Taiwan.jpg">Qingquan Scenic Area</a> · Peellden · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Beipu_Cold_Spring.jpg">Beipu Cold Spring</a> · Peellden · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Guanxi_Nanmenkanxia_Paddy_field.jpg">Guanxi Old Town</a> · Tonyxp · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://www.flickr.com/photos/53367994@N00/10311921344">Xinpu Persimmon Farms</a> · KeroroTW · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 

@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,var(--jade-soft));}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,var(--jade-deep));}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,var(--jade-soft));border-radius:16px;padding:24px 26px;}
@@ -122,47 +134,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in Changhua</h2></div>
     <div class="lmk cc-central">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/changhua/baguashan-great-buddha.webp" alt="The Great Buddha of Baguashan seen from the air, with the temple behind" width="1120" height="630" loading="lazy"></span>
         <h3>Baguashan Great Buddha<span class="zh">八卦山大佛</span><button class="say sm" data-say="Baguashan Great Buddha" aria-label="Hear">🔊</button></h3>
         <p>A 22-metre black Buddha seated on Bagua Mountain above Changhua City, completed in 1961 and weighing over 300 tons. It is hollow and walk-in, with temple halls and twin nine-storey pagodas behind it, reached along a path lined with 32 stone Guanyin statues. It is the enduring symbol of the county.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/changhua/lukang-old-street.webp" alt="Red lanterns above a narrow lane in old Lukang at dusk" width="1120" height="630" loading="lazy"></span>
         <h3>Lukang Old Street<span class="zh">鹿港老街</span><button class="say sm" data-say="Lukang Old Street" aria-label="Hear">🔊</button></h3>
         <p>A 500-metre warren of preserved Qing-dynasty trade streets. Squeeze through <strong>Breast-Touching Lane (摸乳巷)</strong>, only about 70 cm wide; follow the winding <strong>Nine-Turns Lane (九曲巷)</strong>, curved to foil thieves and block the winter sea wind; and find the <strong>Half-Sided Well (半邊井)</strong>, built half outside a rich family's wall so poorer neighbours could draw water too.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/changhua/lukang-longshan-temple.webp" alt="An old banyan tree in the courtyard of Lukang Longshan Temple" width="1120" height="630" loading="lazy"></span>
         <h3>Lukang Longshan Temple<span class="zh">鹿港龍山寺</span><button class="say sm" data-say="Lukang Longshan Temple" aria-label="Hear">🔊</button></h3>
         <p>Moved here in 1786, this first-grade national heritage temple to Guanyin is treasured for its master woodcarving and the largest octagonal "spider-web" caisson ceiling in Taiwan. It is so exquisite it is often called <strong>"Taiwan's Forbidden City."</strong></p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/changhua/lukang-mazu-temple.webp" alt="The courtyard and incense burner of the Lukang Mazu Temple" width="1120" height="630" loading="lazy"></span>
         <h3>Lukang Mazu Temple<span class="zh">鹿港天后宮</span><button class="say sm" data-say="Lukang Mazu Temple" aria-label="Hear">🔊</button></h3>
         <p>One of Taiwan's most revered Mazu temples. By tradition, Admiral Shih Lang brought one of the original Meizhou Mazu statues here in 1683; centuries of incense smoke have darkened her face, so she is famous as the <strong>"Black-Faced Mazu" (黑面媽祖)</strong>.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/changhua/roundhouse.webp" alt="An orange locomotive on the turntable of the Changhua Roundhouse" width="1120" height="630" loading="lazy"></span>
         <h3>Fan-shaped Roundhouse<span class="zh">扇形車庫</span><button class="say sm" data-say="The fan-shaped roundhouse" aria-label="Hear">🔊</button></h3>
         <p>Built in 1922, this is the <strong>only surviving fan-shaped locomotive depot in Taiwan</strong>, with a working central turntable that swings engines into a fan of bays — earning it the nickname the "locomotive hotel." It still keeps two historic steam engines, CK101 and CK124.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/changhua/nanyao-temple.webp" alt="The main hall and curved roofs of Nanyao Temple" width="1120" height="630" loading="lazy"></span>
         <h3>Nanyao Temple<span class="zh">南瑤宮</span><button class="say sm" data-say="Nanyao Temple" aria-label="Hear">🔊</button></h3>
         <p>A beloved Mazu temple in Changhua City, completed in 1738 and affectionately called <strong>"Changhua Ma" (彰化媽)</strong>. It is regarded as the first temple in Taiwan to make an annual pilgrimage back to its "mother temple" in Beigang.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/changhua/tianwei-chrysanthemums.webp" alt="Red, yellow and purple chrysanthemums, the flowers Tianwei is famous for" width="1120" height="630" loading="lazy"></span>
         <h3>Tianwei Highway Garden<span class="zh">田尾公路花園</span><button class="say sm" data-say="Tianwei Highway Garden" aria-label="Hear">🔊</button></h3>
         <p>Taiwan's largest flower-and-nursery district, with 140+ garden shops along a cyclable loop. Its signature sight: hectares of chrysanthemums lit at night with grow-lights from October to December, turning Tianwei into an "ever-bright city of flowers."</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/changhua/xihu-sugar-refinery.webp" alt="A steam train from the Xihu Sugar Refinery passing cyclists and green trees" width="1120" height="630" loading="lazy"></span>
         <h3>Xihu Sugar Refinery<span class="zh">溪湖糖廠</span><button class="say sm" data-say="Xihu Sugar Refinery" aria-label="Hear">🔊</button></h3>
         <p>A Japanese-era sugar mill built in 1919; production ended in 2002 and it reopened as a heritage park. Ride the restored narrow-gauge <strong>"five-part" sugar train (五分車)</strong> and eat the famous Taisugar ice cream among preserved steam locomotives.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/changhua/wanggong-harbour.webp" alt="The black-and-white striped lighthouse at Wanggong under a blue sky" width="1120" height="630" loading="lazy"></span>
         <h3>Wanggong Fishing Harbour<span class="zh">王功漁港</span><button class="say sm" data-say="Wanggong Fishing Harbour" aria-label="Hear">🔊</button></h3>
         <p>Changhua's only fishing harbour, a centre of oyster farming in Fangyuan. Beside its black-and-white striped lighthouse, visitors ride <strong>ox-carts across the tidal flats</strong> to harvest and grill fresh oysters — and the "Fishing Boat Lights of Wanggong" is one of Changhua's classic eight scenic views.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/changhua/grey-faced-buzzard.webp" alt="A grey-faced buzzard in flight against a blue sky" width="1120" height="630" loading="lazy"></span>
         <h3>The "National Day Bird"<span class="zh">八卦山國慶鳥</span><button class="say sm" data-say="The grey-faced buzzard migration" aria-label="Hear">🔊</button></h3>
         <p>Every spring and autumn, <strong>grey-faced buzzards</strong> stream over Bagua Mountain on one of the world's great raptor migrations. Because the autumn peak falls near National Day (10 October), locals nickname them the "National Day Bird," and Changhua built Taiwan's first visitor centre devoted to them.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%85%AB%E5%8D%A6%E5%B1%B1%E5%A4%A7%E4%BD%9B%E9%A2%A8%E6%99%AF%E5%8D%80_(cropped).jpg">Baguashan Great Buddha</a> · 觀光局資訊室 · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E9%B9%BF%E6%B8%AF%E8%80%81%E8%A1%97%E5%B0%8F%E5%B7%B709.jpg">Lukang Old Street</a> · 林高志 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E9%B9%BF%E6%B8%AF_%E9%BE%8D%E5%B1%B1%E5%AF%BA_%E8%80%81%E6%A6%95%E6%A8%B9.jpg">Lukang Longshan Temple</a> · Lukang14 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E7%81%A3%E7%9C%81%E5%BD%B0%E5%8C%96%E7%B8%A3%E9%B9%BF%E6%B8%AF%E9%8E%AE%E5%A4%A9%E5%90%8E%E5%AE%AE-8.JPG">Lukang Mazu Temple</a> · Shangkuanlc · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Changhua_Railway_Roundhouse.jpg">Fan-shaped Roundhouse</a> · Samson Ng . D201@EAL · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Nanyao_Temple_03_20260623.jpg">Nanyao Temple</a> · 阿道 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Chrysanthemums_in_Luzhou_Lee_Family_Mansion.jpg">Tianwei Highway Garden</a> · Allervous · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · chrysanthemums photographed in Luzhou, New Taipei 菊花攝於新北蘆洲</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E8%87%BA%E7%B3%96346%E8%92%B8%E6%B0%A3%E6%A9%9F%E8%BB%8A.jpg">Xihu Sugar Refinery</a> · 台灣糖業公司 · free use with attribution</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%BD%B0%E5%8C%96_%E8%8A%B3%E8%8B%91%E7%87%88%E5%A1%94_(41131579692).jpg">Wanggong Fishing Harbour</a> · 大頭家族 from Taipei, Taiwan · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Butastur_indicus_in_flight.JPG">The "National Day Bird"</a> · Alpsdake · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a> · the same species, photographed in Gifu, Japan 同種鳥類，攝於日本岐阜</li>
+      </ul>
+    </details>
   </div>
 </section>
 
