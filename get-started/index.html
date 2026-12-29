@@ -36,7 +36,7 @@
   padding:72px 0 60px;
 }
 .gs-hero .eyebrow{
-  font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  font-size:clamp(17px,1.64vw,18px);font-weight:700;letter-spacing:.12em;text-transform:uppercase;
   color:var(--jade);margin-bottom:18px;
 }
 .gs-hero h1{
@@ -49,8 +49,8 @@
   font-size:clamp(21px,2.6vw,26px);font-weight:600;color:var(--jade-deep);
   margin-top:14px;line-height:1.4;
 }
-.gs-lead{margin-top:26px;font-size:20px;line-height:1.8;color:#3c4a44;max-width:62ch;}
-.gs-lead-zh{margin-top:14px;font-size:18px;line-height:1.95;color:var(--ink-soft);max-width:54ch;}
+.gs-lead{margin-top:26px;font-size:clamp(22px,2.27vw,25px);line-height:1.8;color:#3c4a44;max-width:62ch;}
+.gs-lead-zh{margin-top:14px;font-size:clamp(20px,2.09vw,23px);line-height:1.95;color:var(--ink-soft);max-width:54ch;}
 .gs-lead strong,.gs-lead-zh strong{color:var(--jade-deep);font-weight:700;}
 
 /* intro / free-service note */
@@ -59,8 +59,8 @@
   padding:46px 0;
 }
 .gs-note .wrap{max-width:880px;}
-.gs-note p{font-size:19px;line-height:1.85;color:#3c4a44;}
-.gs-note p.zh{font-size:18px;line-height:1.95;color:var(--ink-soft);margin-top:12px;}
+.gs-note p{font-size:clamp(21px,2.18vw,24px);line-height:1.85;color:#3c4a44;}
+.gs-note p.zh{font-size:clamp(20px,2.09vw,23px);line-height:1.95;color:var(--ink-soft);margin-top:12px;}
 .gs-note strong{color:var(--jade-deep);font-weight:700;}
 
 /* steps */
@@ -72,9 +72,9 @@
 }
 .gs-steps .intro .zh{
   font-family:'PingFang TC',sans-serif;
-  font-size:20px;font-weight:600;color:var(--jade-deep);margin-top:8px;
+  font-size:clamp(22px,2.27vw,25px);font-weight:600;color:var(--jade-deep);margin-top:8px;
 }
-.gs-steps .intro p{margin-top:16px;font-size:18px;line-height:1.8;color:var(--ink-soft);}
+.gs-steps .intro p{margin-top:16px;font-size:clamp(20px,2.09vw,23px);line-height:1.8;color:var(--ink-soft);}
 
 .step{
   display:grid;grid-template-columns:64px 1fr;gap:26px;
@@ -92,28 +92,28 @@
 }
 .step-body h3{
   font-family:'Playfair Display','PingFang TC',serif;
-  font-size:23px;font-weight:600;color:var(--ink);line-height:1.25;
+  font-size:clamp(25px,2.55vw,28px);font-weight:600;color:var(--ink);line-height:1.25;
 }
 .step-body .h3-zh{
   font-family:'PingFang TC',sans-serif;
-  font-size:20px;font-weight:600;color:var(--jade-deep);margin-top:4px;
+  font-size:clamp(22px,2.27vw,25px);font-weight:600;color:var(--jade-deep);margin-top:4px;
 }
-.step-body .desc{margin-top:14px;font-size:18px;line-height:1.8;color:var(--ink-soft);}
+.step-body .desc{margin-top:14px;font-size:clamp(20px,2.09vw,23px);line-height:1.8;color:var(--ink-soft);}
 .step-body .desc strong{color:var(--jade-deep);font-weight:700;}
 .step-list{margin-top:16px;list-style:none;}
 .step-list li{
   position:relative;padding-left:30px;margin-bottom:12px;
-  font-size:18px;line-height:1.7;color:var(--ink-soft);
+  font-size:clamp(20px,2.09vw,23px);line-height:1.7;color:var(--ink-soft);
 }
 .step-list li::before{
   content:"";position:absolute;left:4px;top:11px;
   width:9px;height:9px;border-radius:3px;background:var(--jade);
 }
 .step-list li strong{color:var(--ink);font-weight:700;}
-.step-list .sub{display:block;font-size:16px;color:var(--ink-soft);margin-top:3px;}
+.step-list .sub{display:block;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);margin-top:3px;}
 .tip{
   margin-top:16px;background:var(--jade-soft);border-radius:12px;
-  padding:14px 18px;font-size:16.5px;line-height:1.65;color:#3c4a44;
+  padding:14px 18px;font-size:clamp(18px,1.82vw,20px);line-height:1.65;color:#3c4a44;
 }
 .tip strong{color:var(--jade-deep);}
 
@@ -121,7 +121,7 @@
 .gs-submit{background:var(--jade-deep);color:#fff;padding:64px 0;}
 .gs-submit .wrap{max-width:840px;}
 .gs-submit .eyebrow{
-  font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;
+  font-size:clamp(17px,1.64vw,18px);font-weight:700;letter-spacing:.12em;text-transform:uppercase;
   color:#bfe3d6;margin-bottom:16px;
 }
 .gs-submit h2{
@@ -129,11 +129,11 @@
   font-size:clamp(26px,3.6vw,34px);font-weight:600;color:#fff;line-height:1.25;
 }
 .gs-submit .h2-zh{
-  font-family:'PingFang TC',sans-serif;font-size:20px;font-weight:600;
+  font-family:'PingFang TC',sans-serif;font-size:clamp(22px,2.27vw,25px);font-weight:600;
   color:#d8efe7;margin-top:8px;
 }
-.gs-submit p{margin-top:20px;font-size:19px;line-height:1.85;color:#e4f1ec;}
-.gs-submit p.zh{font-size:18px;line-height:1.95;color:#cfe5dd;margin-top:12px;}
+.gs-submit p{margin-top:20px;font-size:clamp(21px,2.18vw,24px);line-height:1.85;color:#e4f1ec;}
+.gs-submit p.zh{font-size:clamp(20px,2.09vw,23px);line-height:1.95;color:#cfe5dd;margin-top:12px;}
 .gs-submit strong{color:#fff;font-weight:700;}
 .send-steps{margin-top:28px;display:grid;gap:14px;}
 .send-step{
@@ -143,25 +143,25 @@
 }
 .send-step .n{
   flex:0 0 32px;width:32px;height:32px;border-radius:9px;
-  background:#bfe3d6;color:var(--jade-deep);font-weight:700;font-size:17px;
+  background:#bfe3d6;color:var(--jade-deep);font-weight:700;font-size:clamp(19px,1.91vw,21px);
   display:flex;align-items:center;justify-content:center;
 }
-.send-step .t{font-size:18px;line-height:1.6;color:#eef7f3;}
+.send-step .t{font-size:clamp(20px,2.09vw,23px);line-height:1.6;color:#eef7f3;}
 .send-step .t strong{color:#fff;}
 .contact-cta{
   display:inline-block;margin-top:34px;
   background:#fff;color:var(--jade-deep);
-  font-weight:700;font-size:17px;
+  font-weight:700;font-size:clamp(19px,1.91vw,21px);
   padding:15px 30px;border-radius:999px;
 }
 .contact-cta:hover{background:#eafff4;color:var(--jade-deep);}
-.contact-line{margin-top:18px;font-size:16px;color:#cfe5dd;}
+.contact-line{margin-top:18px;font-size:clamp(18px,1.82vw,20px);color:#cfe5dd;}
 .contact-line a{color:#fff;text-decoration:underline;}
 
 @media (max-width:780px){
   .gs-hero{padding:54px 0 44px;}
   .step{grid-template-columns:1fr;gap:18px;padding:26px 22px;}
-  .step-num{width:54px;height:54px;font-size:26px;}
+  .step-num{width:54px;height:54px;font-size:clamp(27px,2.73vw,30px);}
 }
 </style>
 <script>/*MTN-GUARD*/document.documentElement.classList.add('mtn');addEventListener('load',function(){setTimeout(function(){window.__mtn||document.documentElement.classList.remove('mtn')},1)})</script>

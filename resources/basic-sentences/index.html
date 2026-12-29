@@ -21,12 +21,12 @@
 <style>
   .pg-band{--b1:#0c3f74;--b2:#1769b0;--b3:#2487d0;color:#fff;padding:50px 0 52px;position:relative;overflow:hidden;}
   .pg-band::before{content:"";position:absolute;top:-120px;right:-100px;width:420px;height:420px;background:radial-gradient(circle,rgba(255,255,255,.14) 0%,transparent 70%);}
-  .pg-band .eyebrow{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#ffe7c2;margin-bottom:12px;}
+  .pg-band .eyebrow{font-size:clamp(17px,1.64vw,18px);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#ffe7c2;margin-bottom:12px;}
   .pg-band h1{font-family:'Playfair Display','PingFang TC',serif;font-size:clamp(32px,5vw,48px);font-weight:600;line-height:1.08;position:relative;z-index:1;}
-  .pg-band .sub{margin-top:14px;font-size:19px;color:#fff3e3;max-width:62ch;position:relative;z-index:1;}
-  .pg-band .sub-zh{margin-top:6px;font-size:16.5px;color:#ffe8cd;max-width:56ch;line-height:1.8;position:relative;z-index:1;}
+  .pg-band .sub{margin-top:14px;font-size:clamp(21px,2.18vw,24px);color:#fff3e3;max-width:62ch;position:relative;z-index:1;}
+  .pg-band .sub-zh{margin-top:6px;font-size:clamp(18px,1.82vw,20px);color:#ffe8cd;max-width:56ch;line-height:1.8;position:relative;z-index:1;}
 
-  .bs-intro{font-size:18px;color:var(--ink-soft);line-height:1.7;max-width:70ch;}
+  .bs-intro{font-size:clamp(20px,2.09vw,23px);color:var(--ink-soft);line-height:1.7;max-width:70ch;}
   .bs-intro b{color:#b45309;}
 
   .bs-grid{display:grid;grid-template-columns:1fr;gap:18px;margin-top:24px;}
@@ -35,16 +35,16 @@
   .bs-card{--cc:#d97706;--cc-deep:#b45309;background:#fff;border:1px solid var(--line);border-radius:16px;overflow:hidden;box-shadow:var(--shadow-sm);display:flex;flex-direction:column;transition:transform .18s,box-shadow .18s;}
   .bs-card:hover{transform:translateY(-3px);box-shadow:var(--shadow);}
   .bs-head{display:flex;align-items:center;gap:12px;padding:18px 20px 14px;}
-  .bs-num{flex:0 0 auto;width:32px;height:32px;border-radius:9px;background:#fbe7d2;color:#b45309;font-weight:800;font-size:14px;display:flex;align-items:center;justify-content:center;}
-  .bs-emoji{font-size:26px;}
-  .bs-topic{flex:1;font-size:18px;font-weight:700;color:var(--ink);line-height:1.25;}
+  .bs-num{flex:0 0 auto;width:32px;height:32px;border-radius:9px;background:#fbe7d2;color:#b45309;font-weight:800;font-size:clamp(17px,1.64vw,18px);display:flex;align-items:center;justify-content:center;}
+  .bs-emoji{font-size:clamp(27px,2.73vw,30px);}
+  .bs-topic{flex:1;font-size:clamp(20px,2.09vw,23px);font-weight:700;color:var(--ink);line-height:1.25;}
   .bs-head .say{flex:0 0 auto;}
   .bs-thumb{position:relative;aspect-ratio:16/9;background:#2a1705;cursor:pointer;overflow:hidden;border-top:1px solid var(--line);}
   .bs-thumb img{width:100%;height:100%;object-fit:cover;display:block;}
-  .bs-thumb .pl{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:23px;padding-left:3px;color:#fff;background:rgba(0,0,0,.5);box-shadow:0 6px 18px rgba(0,0,0,.4);transition:transform .18s,background .18s;pointer-events:none;}
+  .bs-thumb .pl{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:62px;height:62px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-size:clamp(25px,2.55vw,28px);padding-left:3px;color:#fff;background:rgba(0,0,0,.5);box-shadow:0 6px 18px rgba(0,0,0,.4);transition:transform .18s,background .18s;pointer-events:none;}
   .bs-thumb:hover .pl{background:#d97706;transform:translate(-50%,-50%) scale(1.08);}
   .bs-thumb iframe{position:absolute;inset:0;width:100%;height:100%;border:0;}
-  .bs-credit{margin-top:28px;font-size:14.5px;color:var(--ink-soft);border-left:3px solid var(--line);padding-left:14px;line-height:1.7;}
+  .bs-credit{margin-top:28px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);border-left:3px solid var(--line);padding-left:14px;line-height:1.7;}
 </style>
 <link rel="stylesheet" href="/assets/css/motion.css">
 <script>/*MTN-GUARD*/document.documentElement.classList.add('mtn');addEventListener('load',function(){setTimeout(function(){window.__mtn||document.documentElement.classList.remove('mtn')},1)})</script>

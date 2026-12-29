@@ -20,7 +20,7 @@
   margin: 0 0 12px;
   line-height: 1.7;
   color: var(--hub-ink);
-  font-size: 1rem;
+  font-size: clamp(18px,1.82vw,20px);
 }
 
 .bc-moe-card p:last-child {
@@ -28,7 +28,7 @@
   margin-top: 16px;
   padding-top: 14px;
   border-top: 1px dashed rgba(28, 77, 126, 0.25);
-  font-size: .97rem;
+  font-size: clamp(17px,1.73vw,19px);
 }
 
 .bc-moe-card strong { color: var(--c-blue-deep); font-weight: 600; }
@@ -72,7 +72,7 @@
 
 .bc-activity-num {
   display: inline-block;
-  font-size: .72rem;
+  font-size: clamp(13px,1.27vw,14px);
   font-weight: 700;
   letter-spacing: .14em;
   text-transform: uppercase;
@@ -86,7 +86,7 @@
 .bc-activity-title {
   margin: 0;
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: 1.55rem;
+  font-size: clamp(25px,2.55vw,28px);
   font-weight: 700;
   color: var(--bc-c-deep);
   line-height: 1.25;
@@ -95,7 +95,7 @@
 .bc-activity-zh {
   margin: 4px 0 10px;
   font-family: var(--hub-zh-font);
-  font-size: 1.05rem;
+  font-size: clamp(18px,1.82vw,20px);
   color: var(--hub-ink-soft);
   font-weight: 500;
   letter-spacing: .03em;
@@ -103,7 +103,7 @@
 
 .bc-activity-duration {
   display: inline-block;
-  font-size: .85rem;
+  font-size: clamp(15px,1.45vw,16px);
   color: var(--bc-c-deep);
   font-weight: 500;
   letter-spacing: .02em;
@@ -119,7 +119,7 @@
 .bc-h3 {
   margin: 0 0 8px;
   font-family: 'Playfair Display', Georgia, serif;
-  font-size: 1.02rem;
+  font-size: clamp(18px,1.82vw,20px);
   font-weight: 700;
   color: var(--bc-c-deep);
   letter-spacing: .01em;
@@ -129,7 +129,7 @@
   margin: 0 0 6px;
   line-height: 1.7;
   color: var(--hub-ink);
-  font-size: .98rem;
+  font-size: clamp(17px,1.73vw,19px);
 }
 
 .bc-activity-body .hub-zh {
@@ -155,14 +155,14 @@
   display: grid;
   grid-template-columns: 1fr;
   gap: 2px;
-  font-size: .95rem;
+  font-size: clamp(17px,1.73vw,19px);
   line-height: 1.6;
 }
 
 .bc-script-line strong {
   color: var(--bc-c-deep);
   font-weight: 600;
-  font-size: .82rem;
+  font-size: clamp(15px,1.45vw,16px);
   letter-spacing: .02em;
   text-transform: uppercase;
 }
@@ -183,7 +183,7 @@
 .bc-vocab .chip {
   background: var(--bc-c-soft);
   color: var(--bc-c-deep);
-  font-size: .88rem;
+  font-size: clamp(17px,1.64vw,18px);
   font-weight: 500;
   padding: 5px 11px;
   border-radius: 14px;
@@ -213,7 +213,7 @@
   border-radius: 6px;
   padding: 14px 18px;
   line-height: 1.65;
-  font-size: .98rem;
+  font-size: clamp(17px,1.73vw,19px);
   color: var(--hub-ink);
   cursor: pointer;
   transition: background .15s ease, border-color .15s ease;
@@ -236,7 +236,7 @@
   margin-left: 26px;
   font-family: var(--hub-zh-font);
   color: var(--hub-ink-soft);
-  font-size: .94rem;
+  font-size: clamp(17px,1.73vw,19px);
   line-height: 1.75;
   word-break: keep-all;
   line-break: strict;
@@ -247,7 +247,7 @@
   .bc-moe-card { padding: 22px 20px; }
   .bc-activity-head { padding: 18px 20px 14px; }
   .bc-activity-body { padding: 18px 20px 22px; }
-  .bc-activity-title { font-size: 1.32rem; }
+  .bc-activity-title { font-size: clamp(23px,2.36vw,26px); }
   .bc-checklist label { padding: 12px 14px; }
   .bc-checklist .hub-zh { margin-left: 0; }
 }

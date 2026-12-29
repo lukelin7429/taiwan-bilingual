@@ -38,17 +38,17 @@
    the rem root drives every fixed-rem text size across the Hub, so raising it
    here lifts all reading text + labels uniformly. Headings use clamp()+vw and
    stay viewport-driven. Body base mirrors yangming exactly: 20px → 23px. */
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; font-size: 18px; }
-@media (min-width: 720px) { html { font-size: 20px; } }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; font-size: clamp(20px,2.09vw,23px); }
+@media (min-width: 720px) { html { font-size: clamp(22px,2.27vw,25px); } }
 body {
   margin: 0;
   font-family: var(--hub-en-font), var(--hub-zh-font);
   color: var(--hub-ink);
   background: var(--hub-bg);
   line-height: 1.65;
-  font-size: 20px;
+  font-size: clamp(22px,2.27vw,25px);
 }
-@media (min-width: 720px) { body { font-size: 23px; } }
+@media (min-width: 720px) { body { font-size: clamp(25px,2.55vw,28px); } }
 img { max-width: 100%; height: auto; display: block; }
 a { color: var(--hub-primary); text-decoration: none; }
 a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
@@ -69,7 +69,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
 }
 .hub-brand {
   display: inline-flex; align-items: center; gap: 12px;
-  font-family: var(--hub-serif); font-weight: 700; font-size: 1.25rem;
+  font-family: var(--hub-serif); font-weight: 700; font-size: clamp(22px,2.27vw,25px);
   letter-spacing: .01em; color: var(--hub-primary-deep);
   text-decoration: none;
 }
@@ -82,7 +82,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
 .hub-brand-wordmark { display: flex; flex-direction: column; }
 .hub-brand small {
   font-family: var(--hub-zh-font);
-  display: block; font-size: .68rem; font-weight: 400; letter-spacing: .22em;
+  display: block; font-size: clamp(13px,1.27vw,14px); font-weight: 400; letter-spacing: .22em;
   color: var(--hub-ink-faint); margin-top: 2px;
 }
 .hub-nav ul {
@@ -91,7 +91,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
 }
 .hub-nav a.hub-nav-link {
   display: block; padding: 8px 14px; border-radius: 8px;
-  font-weight: 500; font-size: .95rem;
+  font-weight: 500; font-size: clamp(17px,1.73vw,19px);
   color: var(--hub-ink); text-decoration: none;
   transition: background .15s, color .15s;
 }
@@ -115,7 +115,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
 .hub-h2 { font-size: clamp(1.45rem, 2.3vw, 1.9rem); line-height: 1.2; }
 .hub-eyebrow {
   text-transform: uppercase; letter-spacing: .22em;
-  font-size: .82rem; font-weight: 600; color: var(--hub-accent);
+  font-size: clamp(15px,1.45vw,16px); font-weight: 600; color: var(--hub-accent);
   margin: 0 0 14px;
 }
 .hub-zh { font-family: var(--hub-zh-font); color: var(--hub-ink-soft); }
@@ -150,14 +150,14 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
   position: relative; z-index: 1;
 }
 .hub-hero-text p {
-  font-size: 1.08rem; color: var(--hub-ink-soft);
+  font-size: clamp(19px,1.91vw,21px); color: var(--hub-ink-soft);
   max-width: 52ch;
 }
 .hub-hero-text p + p { margin-top: 12px; }
 .hub-hero-actions { margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap; }
 .hub-btn {
   display: inline-block; padding: 12px 22px; border-radius: 8px;
-  font-weight: 600; font-size: .95rem; text-decoration: none;
+  font-weight: 600; font-size: clamp(17px,1.73vw,19px); text-decoration: none;
   transition: transform .15s, box-shadow .15s, background .15s;
 }
 .hub-btn--primary {
@@ -205,7 +205,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
   margin: 0 0 28px;
 }
 .hub-editorial-hero-lede {
-  font-size: 1.18rem;
+  font-size: clamp(20px,2.09vw,23px);
   line-height: 1.55;
   color: var(--hub-ink-soft);
   max-width: 42ch;
@@ -214,7 +214,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
 }
 .hub-editorial-hero-lede-zh {
   font-family: var(--hub-zh-font);
-  font-size: 1.02rem;
+  font-size: clamp(18px,1.82vw,20px);
   line-height: 1.75;
   color: var(--hub-ink-soft);
   max-width: 36em;
@@ -239,13 +239,13 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
 }
 .hub-editorial-hero-pull-zh {
   font-family: var(--hub-zh-font);
-  font-size: 1rem;
+  font-size: clamp(18px,1.82vw,20px);
   line-height: 1.7;
   color: var(--hub-ink-soft);
   margin: 0 0 18px;
 }
 .hub-editorial-hero-attr {
-  font-size: .78rem;
+  font-size: clamp(14px,1.36vw,15px);
   letter-spacing: .18em;
   text-transform: uppercase;
   color: var(--hub-ink-faint);
@@ -321,7 +321,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
   text-shadow: 0 1px 0 rgba(0,0,0,.04);
 }
 .hub-curve-hero-lede {
-  font-size: 1.08rem;
+  font-size: clamp(19px,1.91vw,21px);
   line-height: 1.55;
   color: rgba(255,255,255,.95);
   max-width: 42ch;
@@ -330,7 +330,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
 }
 .hub-curve-hero-lede-zh {
   font-family: var(--hub-zh-font);
-  font-size: .98rem;
+  font-size: clamp(17px,1.73vw,19px);
   line-height: 1.8;
   color: rgba(255,255,255,.88);
   max-width: 36em;
@@ -392,13 +392,13 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
 }
 .hub-curve-hero-pull-zh {
   font-family: var(--hub-zh-font);
-  font-size: 1.02rem;
+  font-size: clamp(18px,1.82vw,20px);
   line-height: 1.7;
   color: var(--hub-ink-soft);
   margin: 0 0 20px;
 }
 .hub-curve-hero-attr {
-  font-size: .78rem;
+  font-size: clamp(14px,1.36vw,15px);
   letter-spacing: .2em;
   text-transform: uppercase;
   color: var(--hub-ink-faint);
@@ -445,7 +445,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
   display: inline-block;
   padding: 13px 24px;
   border-radius: 8px;
-  font-weight: 600; font-size: 1rem;
+  font-weight: 600; font-size: clamp(18px,1.82vw,20px);
   text-decoration: none;
   transition: transform .15s, background .15s, color .15s, box-shadow .15s;
 }
@@ -636,7 +636,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
   position: absolute; pointer-events: none;
   background: var(--hub-ink); color: #fff;
   padding: 8px 12px; border-radius: 8px;
-  font-size: .85rem; font-weight: 500;
+  font-size: clamp(15px,1.45vw,16px); font-weight: 500;
   opacity: 0; transform: translate(-50%, -125%);
   transition: opacity .12s;
   white-space: nowrap; line-height: 1.4;
@@ -646,11 +646,11 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
 .hub-map-tooltip strong {
   display: block;
   font-family: var(--hub-zh-font);
-  font-size: .95rem;
+  font-size: clamp(17px,1.73vw,19px);
   font-weight: 600;
 }
-.hub-map-tooltip .en { color: #c9d6d2; font-size: .78rem; font-weight: 500; }
-.hub-map-tooltip .count { color: var(--hub-accent); font-size: .78rem; font-weight: 700; }
+.hub-map-tooltip .en { color: #c9d6d2; font-size: clamp(14px,1.36vw,15px); font-weight: 500; }
+.hub-map-tooltip .count { color: var(--hub-accent); font-size: clamp(14px,1.36vw,15px); font-weight: 700; }
 .hub-map-tooltip.visible { opacity: 1; }
 .hub-map-tooltip::after {
   content: ""; position: absolute;
@@ -662,7 +662,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
   position: absolute;
   bottom: 8px; left: 8px;
   display: flex; align-items: center; gap: 8px;
-  font-size: .7rem; color: var(--hub-ink-faint);
+  font-size: clamp(13px,1.27vw,14px); color: var(--hub-ink-faint);
   background: rgba(251,247,232,.7);
   padding: 4px 10px; border-radius: 999px;
   pointer-events: none;
@@ -703,16 +703,16 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
   text-decoration: none;
 }
 .hub-card h3 {
-  font-family: var(--hub-serif); margin: 0 0 8px; font-size: 1.3rem;
+  font-family: var(--hub-serif); margin: 0 0 8px; font-size: clamp(22px,2.27vw,25px);
   color: var(--c-blue-deep);
 }
 .hub-feature-grid .hub-card:nth-child(5n+2) h3 { color: var(--c-green-deep); }
 .hub-feature-grid .hub-card:nth-child(5n+3) h3 { color: var(--c-orange-deep); }
 .hub-feature-grid .hub-card:nth-child(5n+4) h3 { color: var(--c-purple-deep); }
 .hub-feature-grid .hub-card:nth-child(5n+5) h3 { color: var(--hub-primary-deep); }
-.hub-card p { margin: 0; color: var(--hub-ink-soft); font-size: 1rem; line-height: 1.6; }
+.hub-card p { margin: 0; color: var(--hub-ink-soft); font-size: clamp(18px,1.82vw,20px); line-height: 1.6; }
 .hub-card .hub-card-meta {
-  margin-top: 16px; font-size: .82rem; letter-spacing: .15em;
+  margin-top: 16px; font-size: clamp(15px,1.45vw,16px); letter-spacing: .15em;
   text-transform: uppercase; color: var(--hub-accent); font-weight: 700;
 }
 .hub-feature-grid .hub-card:nth-child(5n+2) .hub-card-meta { color: var(--c-green-deep); }
@@ -741,12 +741,12 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
   transform: translateX(2px);
 }
 .partner-link__label {
-  font-weight: 600; font-size: .92rem;
+  font-weight: 600; font-size: clamp(17px,1.64vw,18px);
   color: var(--hub-ink);
   font-family: var(--hub-zh-font), var(--hub-en-font);
 }
 .partner-link__url {
-  font-size: .82rem;
+  font-size: clamp(15px,1.45vw,16px);
   color: var(--c-blue-deep);
   font-weight: 500;
   letter-spacing: .01em;
@@ -761,7 +761,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
   position: absolute; top: 16px; right: 16px;
   background: var(--hub-primary); color: #fff;
   padding: 4px 10px; border-radius: 999px;
-  font-size: .68rem; letter-spacing: .15em; text-transform: uppercase; font-weight: 700;
+  font-size: clamp(13px,1.27vw,14px); letter-spacing: .15em; text-transform: uppercase; font-weight: 700;
   line-height: 1.4;
 }
 @media (max-width: 900px) {
@@ -789,8 +789,8 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
 .hub-township-block:nth-of-type(4n+2) .hub-township-head h2 { color: var(--c-green-deep); }
 .hub-township-block:nth-of-type(4n+3) .hub-township-head h2 { color: var(--c-orange-deep); }
 .hub-township-block:nth-of-type(4n+4) .hub-township-head h2 { color: var(--c-purple-deep); }
-.hub-township-head .zh { font-family: var(--hub-zh-font); color: var(--hub-ink-soft); font-size: 1.05rem; font-weight: 500; }
-.hub-township-head .meta { color: var(--hub-ink-faint); font-size: .85rem; margin-left: auto; font-weight: 500; }
+.hub-township-head .zh { font-family: var(--hub-zh-font); color: var(--hub-ink-soft); font-size: clamp(18px,1.82vw,20px); font-weight: 500; }
+.hub-township-head .meta { color: var(--hub-ink-faint); font-size: clamp(15px,1.45vw,16px); margin-left: auto; font-weight: 500; }
 
 .hub-school-grid {
   display: grid;
@@ -839,15 +839,15 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
   padding: 14px 16px 16px;
 }
 .hub-school-card .name {
-  font-weight: 600; font-size: 1.02rem; color: var(--hub-ink);
+  font-weight: 600; font-size: clamp(18px,1.82vw,20px); color: var(--hub-ink);
   margin: 0 0 4px; line-height: 1.3;
 }
 .hub-school-card .zh {
   font-family: var(--hub-zh-font); color: var(--hub-ink-soft);
-  font-size: .9rem; margin: 0 0 4px;
+  font-size: clamp(17px,1.64vw,18px); margin: 0 0 4px;
 }
 .hub-school-card .township {
-  font-size: .76rem;
+  font-size: clamp(14px,1.36vw,15px);
   color: var(--hub-ink-faint);
   margin: 0 0 10px;
   letter-spacing: .02em;
@@ -858,7 +858,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
 }
 .hub-school-card .badge {
   display: inline-block; padding: 3px 10px; border-radius: 999px;
-  font-size: .7rem; letter-spacing: .1em; text-transform: uppercase;
+  font-size: clamp(13px,1.27vw,14px); letter-spacing: .1em; text-transform: uppercase;
   background: var(--c-blue-soft); color: var(--c-blue-deep); font-weight: 700;
 }
 .hub-school-card .badge.jh { background: #fff4e6; color: #b06a00; }
@@ -914,11 +914,11 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
 .fet-card:nth-child(4n+3) .fet-initials { color: var(--c-orange-deep); background: var(--c-orange-soft); }
 .fet-card:nth-child(4n+4) .fet-initials { color: var(--c-purple-deep); background: var(--c-purple-soft); }
 .fet-name {
-  font-weight: 600; font-size: 1.05rem; line-height: 1.25;
+  font-weight: 600; font-size: clamp(18px,1.82vw,20px); line-height: 1.25;
   color: var(--hub-ink); margin: 0 0 4px;
 }
 .fet-school {
-  font-size: .95rem; color: var(--c-blue-deep);
+  font-size: clamp(17px,1.73vw,19px); color: var(--c-blue-deep);
   font-weight: 600; margin: 0;
 }
 .fet-card:nth-child(4n+2) .fet-school { color: var(--c-green-deep); }
@@ -926,7 +926,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
 .fet-card:nth-child(4n+4) .fet-school { color: var(--c-purple-deep); }
 .fet-school-zh {
   font-family: var(--hub-zh-font);
-  font-size: .92rem; color: var(--hub-ink-soft);
+  font-size: clamp(17px,1.64vw,18px); color: var(--hub-ink-soft);
   margin: 2px 0 0;
 }
 
@@ -937,7 +937,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
   border-left: 3px solid var(--hub-accent);
   border-radius: 6px;
   color: var(--hub-ink-soft);
-  font-size: .95rem;
+  font-size: clamp(17px,1.73vw,19px);
 }
 
 /* ----- Search bar ----- */
@@ -947,7 +947,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
 }
 .hub-search input {
   width: 100%; padding: 14px 20px 14px 48px;
-  font-size: 1rem; border: 1px solid var(--hub-line);
+  font-size: clamp(18px,1.82vw,20px); border: 1px solid var(--hub-line);
   border-radius: 999px; background: #fff;
   color: var(--hub-ink);
   transition: border-color .15s, box-shadow .15s;
@@ -982,11 +982,11 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
   display: grid; grid-template-columns: 1.4fr 1fr 1fr; gap: 48px;
 }
 .hub-footer h4 {
-  font-size: .82rem; letter-spacing: .24em; text-transform: uppercase;
+  font-size: clamp(15px,1.45vw,16px); letter-spacing: .24em; text-transform: uppercase;
   font-weight: 700; color: #ffd28a; margin: 0 0 18px;
 }
 .hub-footer p, .hub-footer a {
-  font-size: .96rem; color: rgba(255,255,255,.85); margin: 6px 0;
+  font-size: clamp(17px,1.73vw,19px); color: rgba(255,255,255,.85); margin: 6px 0;
   line-height: 1.6;
 }
 .hub-footer a {
@@ -1002,7 +1002,7 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
   margin-top: 44px; padding-top: 24px;
   border-top: 1px solid rgba(255,255,255,.14);
   max-width: 1200px; margin-left: auto; margin-right: auto;
-  font-size: .82rem; color: rgba(255,255,255,.55); text-align: center;
+  font-size: clamp(15px,1.45vw,16px); color: rgba(255,255,255,.55); text-align: center;
 }
 .hub-footer-credit a {
   display: inline;
@@ -1048,14 +1048,14 @@ a:hover { color: var(--hub-primary-deep); text-decoration: underline; }
 }
 .home-stat-label {
   margin: 6px 0 0;
-  font-size: .82rem; color: rgba(255,255,255,.85);
+  font-size: clamp(15px,1.45vw,16px); color: rgba(255,255,255,.85);
   font-weight: 600; letter-spacing: .12em;
   text-transform: uppercase;
 }
 .home-stat-label .zh {
   font-family: var(--hub-zh-font);
   display: block;
-  font-size: .85rem; font-weight: 500;
+  font-size: clamp(15px,1.45vw,16px); font-weight: 500;
   text-transform: none; letter-spacing: .04em;
   color: rgba(255,255,255,.7);
   margin-top: 4px;

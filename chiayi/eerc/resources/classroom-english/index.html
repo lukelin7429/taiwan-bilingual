@@ -13,16 +13,16 @@
 .ce-grid { display:grid; grid-template-columns:repeat(2,1fr); gap:22px; margin-top:44px; }
 .ce-card { background:#fff; border:1px solid var(--line); border-radius:var(--radius); overflow:hidden; box-shadow:var(--shadow-sm); }
 .ce-head { padding:20px 24px; }
-.ce-num { font-size:12px; font-weight:700; letter-spacing:.12em; text-transform:uppercase; opacity:.7; margin-bottom:4px; }
+.ce-num { font-size:clamp(14px,1.36vw,15px); font-weight:700; letter-spacing:.12em; text-transform:uppercase; opacity:.7; margin-bottom:4px; }
 .ce-title-en { font-family:'Playfair Display',serif; font-size:21px; font-weight:700; margin-bottom:3px; }
-.ce-title-zh { font-size:14px; opacity:.75; }
+.ce-title-zh { font-size:clamp(17px,1.64vw,18px); opacity:.75; }
 .ce-phrases { padding:4px 24px 20px; }
 .ce-phrase { display:flex; align-items:flex-start; justify-content:space-between; gap:12px; padding:13px 0; border-bottom:1px solid rgba(255,255,255,.18); }
 .ce-phrase:last-child { border-bottom:none; }
 .ce-phrase-texts { flex:1; }
 .ce-en { font-size:18px; font-weight:500; color:#fff; line-height:1.45; }
-.ce-zh { font-size:14px; opacity:.75; margin-top:4px; color:#fff; }
-.ce-say { background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.3); border-radius:999px; padding:5px 12px; font-size:13px; font-weight:600; color:#fff; cursor:pointer; white-space:nowrap; font-family:inherit; transition:background .18s; flex-shrink:0; }
+.ce-zh { font-size:clamp(17px,1.64vw,18px); opacity:.75; margin-top:4px; color:#fff; }
+.ce-say { background:rgba(255,255,255,.18); border:1px solid rgba(255,255,255,.3); border-radius:999px; padding:5px 12px; font-size:clamp(15px,1.45vw,16px); font-weight:600; color:#fff; cursor:pointer; white-space:nowrap; font-family:inherit; transition:background .18s; flex-shrink:0; }
 .ce-say:hover { background:rgba(255,255,255,.32); }
 .ce-say.speaking { background:rgba(255,255,255,.5); }
 /* Card accent colors */
@@ -256,7 +256,7 @@
       <div>
         <p style="font-family:'Playfair Display',serif;font-size:24px;font-weight:700;color:#fff;margin-bottom:6px">Practice Tip 學習小撇步</p>
         <p style="font-size:19px;color:rgba(255,255,255,.82);max-width:54ch;line-height:1.55">Listen to each phrase 3 times, then cover the Chinese and try to say it from memory. Repeat daily for two weeks and the phrases will stick!</p>
-        <p style="font-size:16px;color:rgba(255,255,255,.6);margin-top:8px">每個短句聽 3 次，然後遮住中文自己試著說出來。每天練習兩週，這些短句就會變成反射動作！</p>
+        <p style="font-size:clamp(18px,1.82vw,20px);color:rgba(255,255,255,.6);margin-top:8px">每個短句聽 3 次，然後遮住中文自己試著說出來。每天練習兩週，這些短句就會變成反射動作！</p>
       </div>
       <div style="font-size:64px">🎯</div>
     </div>

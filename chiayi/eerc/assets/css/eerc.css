@@ -80,7 +80,7 @@ a:hover { color: var(--forest); }
   display: block;
 }
 .brand-text .brand-zh {
-  font-size: 13px;
+  font-size: clamp(15px,1.45vw,16px);
   color: var(--ink-soft);
   display: block;
 }
@@ -90,7 +90,7 @@ a:hover { color: var(--forest); }
   gap: 6px;
 }
 .topbar-nav a {
-  font-size: 15px;
+  font-size: clamp(17px,1.73vw,19px);
   font-weight: 500;
   color: var(--ink-soft);
   padding: 7px 14px;
@@ -154,7 +154,7 @@ a:hover { color: var(--forest); }
   background: rgba(196,160,85,.22);
   border: 1px solid rgba(196,160,85,.4);
   color: var(--mist);
-  font-size: 13px;
+  font-size: clamp(15px,1.45vw,16px);
   font-weight: 600;
   letter-spacing: .08em;
   text-transform: uppercase;
@@ -217,7 +217,7 @@ a:hover { color: var(--forest); }
   padding: 0 28px;
 }
 .page-banner-eyebrow {
-  font-size: 13px;
+  font-size: clamp(15px,1.45vw,16px);
   font-weight: 600;
   letter-spacing: .1em;
   text-transform: uppercase;
@@ -249,7 +249,7 @@ a:hover { color: var(--forest); }
 .section-mist { background: var(--mist-light); }
 .section-head { margin-bottom: 44px; }
 .section-eyebrow {
-  font-size: 13px;
+  font-size: clamp(15px,1.45vw,16px);
   font-weight: 600;
   letter-spacing: .1em;
   text-transform: uppercase;
@@ -316,7 +316,7 @@ a:hover { color: var(--forest); }
   margin-bottom: 4px;
 }
 .township-card-zh {
-  font-size: 15px;
+  font-size: clamp(17px,1.73vw,19px);
   color: var(--mist);
   font-weight: 600;
   margin-bottom: 10px;
@@ -376,7 +376,7 @@ a:hover { color: var(--forest); }
   margin-bottom: 6px;
 }
 .resource-card-zh {
-  font-size: 16px;
+  font-size: clamp(18px,1.82vw,20px);
   color: var(--mist);
   font-weight: 600;
   margin-bottom: 12px;
@@ -392,7 +392,7 @@ a:hover { color: var(--forest); }
   align-items: center;
   gap: 6px;
   margin-top: 20px;
-  font-size: 15px;
+  font-size: clamp(17px,1.73vw,19px);
   font-weight: 600;
   color: var(--forest-mid);
 }
@@ -423,7 +423,7 @@ a:hover { color: var(--forest); }
   color: var(--forest);
 }
 .vocab-pos {
-  font-size: 13px;
+  font-size: clamp(15px,1.45vw,16px);
   color: var(--mist);
   font-weight: 600;
 }
@@ -440,7 +440,7 @@ a:hover { color: var(--forest); }
   margin-bottom: 4px;
 }
 .vocab-ex-zh {
-  font-size: 15px;
+  font-size: clamp(17px,1.73vw,19px);
   color: var(--ink-soft);
 }
 .say-btn {
@@ -451,7 +451,7 @@ a:hover { color: var(--forest); }
   border: 1px solid var(--line);
   border-radius: 999px;
   padding: 5px 12px;
-  font-size: 14px;
+  font-size: clamp(17px,1.64vw,18px);
   font-weight: 600;
   color: var(--forest);
   cursor: pointer;
@@ -484,7 +484,7 @@ a:hover { color: var(--forest); }
   margin-bottom: 4px;
 }
 .highlight-title-zh {
-  font-size: 15px;
+  font-size: clamp(17px,1.73vw,19px);
   color: var(--mist);
   font-weight: 600;
   margin-bottom: 12px;
@@ -496,7 +496,7 @@ a:hover { color: var(--forest); }
   margin-bottom: 8px;
 }
 .highlight-text-zh {
-  font-size: 16px;
+  font-size: clamp(18px,1.82vw,20px);
   color: var(--ink-soft);
   line-height: 1.6;
 }
@@ -510,13 +510,13 @@ a:hover { color: var(--forest); }
   padding: 18px 22px;
 }
 .fact-en { font-size: 20px; color: var(--ink); line-height: 1.55; margin-bottom: 6px; }
-.fact-zh { font-size: 16px; color: var(--ink-soft); }
+.fact-zh { font-size: clamp(18px,1.82vw,20px); color: var(--ink-soft); }
 
 /* ── School List ──────────────────────────────────────────── */
 .schools-section { padding: 60px 0; background: var(--forest-light); }
 .school-level-group { margin-bottom: 36px; }
 .school-level-title {
-  font-size: 15px;
+  font-size: clamp(17px,1.73vw,19px);
   font-weight: 700;
   letter-spacing: .08em;
   text-transform: uppercase;
@@ -545,7 +545,7 @@ a:hover { color: var(--forest); }
   color: var(--ink);
   box-shadow: 0 2px 6px rgba(30,66,32,.08);
 }
-.school-tag .school-zh { color: var(--ink-soft); font-size: 14px; }
+.school-tag .school-zh { color: var(--ink-soft); font-size: clamp(17px,1.64vw,18px); }
 
 /* ── Phrase Cards (Classroom / Announcements) ─────────────── */
 .phrase-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 20px; }
@@ -561,9 +561,9 @@ a:hover { color: var(--forest); }
   color: #fff;
   padding: 16px 20px;
 }
-.phrase-num { font-size: 12px; font-weight: 700; letter-spacing: .1em; opacity: .7; margin-bottom: 4px; }
+.phrase-num { font-size: clamp(14px,1.36vw,15px); font-weight: 700; letter-spacing: .1em; opacity: .7; margin-bottom: 4px; }
 .phrase-title-en { font-family: 'Playfair Display', serif; font-size: 20px; font-weight: 700; }
-.phrase-title-zh { font-size: 14px; opacity: .75; margin-top: 2px; }
+.phrase-title-zh { font-size: clamp(17px,1.64vw,18px); opacity: .75; margin-top: 2px; }
 .phrase-list { padding: 18px 20px; }
 .phrase-item {
   padding: 12px 0;
@@ -576,7 +576,7 @@ a:hover { color: var(--forest); }
 .phrase-item:last-child { border-bottom: none; }
 .phrase-texts { flex: 1; }
 .phrase-en { font-size: 18px; color: var(--ink); font-weight: 500; }
-.phrase-zh { font-size: 15px; color: var(--ink-soft); margin-top: 3px; }
+.phrase-zh { font-size: clamp(17px,1.73vw,19px); color: var(--ink-soft); margin-top: 3px; }
 
 /* ── Festival Cards ───────────────────────────────────────── */
 .festival-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
@@ -593,8 +593,8 @@ a:hover { color: var(--forest); }
 .festival-card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
 .festival-emoji { font-size: 48px; margin-bottom: 14px; }
 .festival-en { font-family: 'Playfair Display', serif; font-size: 19px; font-weight: 700; color: var(--forest); margin-bottom: 4px; }
-.festival-zh { font-size: 15px; color: var(--mist); font-weight: 600; margin-bottom: 10px; }
-.festival-date { font-size: 15px; color: var(--ink-soft); }
+.festival-zh { font-size: clamp(17px,1.73vw,19px); color: var(--mist); font-weight: 600; margin-bottom: 10px; }
+.festival-date { font-size: clamp(17px,1.73vw,19px); color: var(--ink-soft); }
 
 /* ── Footer ───────────────────────────────────────────────── */
 .site-footer {
@@ -606,14 +606,14 @@ a:hover { color: var(--forest); }
 }
 .site-footer .wrap { display: flex; justify-content: space-between; align-items: flex-start; gap: 32px; flex-wrap: wrap; }
 .footer-brand .brand-en { font-family: 'Playfair Display', serif; font-size: 20px; color: #fff; font-weight: 700; margin-bottom: 4px; }
-.footer-brand .brand-zh { font-size: 15px; color: rgba(255,255,255,.6); }
-.footer-links { display: flex; gap: 28px; }
-.footer-links a { color: rgba(255,255,255,.7); font-size: 15px; transition: color .2s; }
+.footer-brand .brand-zh { font-size: clamp(17px,1.73vw,19px); color: rgba(255,255,255,.6); }
+.footer-links { display: flex; flex-wrap: wrap; gap: 8px 28px; }
+.footer-links a { color: rgba(255,255,255,.7); font-size: clamp(17px,1.73vw,19px); transition: color .2s; }
 .footer-links a:hover { color: var(--mist); }
-.footer-credit { font-size: 14px; color: rgba(255,255,255,.45); margin-top: 6px; }
+.footer-credit { font-size: clamp(17px,1.64vw,18px); color: rgba(255,255,255,.45); margin-top: 6px; }
 
 /* ── Breadcrumb ───────────────────────────────────────────── */
-.breadcrumb { padding: 14px 0; font-size: 15px; color: var(--ink-soft); }
+.breadcrumb { padding: 14px 0; font-size: clamp(17px,1.73vw,19px); color: var(--ink-soft); }
 .breadcrumb a { color: var(--forest-mid); }
 .breadcrumb span { margin: 0 6px; }
 
@@ -622,7 +622,7 @@ a:hover { color: var(--forest); }
   display: inline-flex;
   align-items: center;
   gap: 6px;
-  font-size: 15px;
+  font-size: clamp(17px,1.73vw,19px);
   font-weight: 600;
   color: var(--forest-mid);
   margin-bottom: 28px;
@@ -641,7 +641,7 @@ a:hover { color: var(--forest); }
   .highlights-grid { grid-template-columns: 1fr; }
   .phrase-grid { grid-template-columns: 1fr; }
   .festival-grid { grid-template-columns: repeat(2, 1fr); }
-  .school-tags .school-tag { font-size: 16px; }
+  .school-tags .school-tag { font-size: clamp(18px,1.82vw,20px); }
   #chiayi-map { height: 360px; }
   .nav-toggle { display: flex; }
   .topbar-nav {
@@ -659,7 +659,7 @@ a:hover { color: var(--forest); }
     gap: 4px;
   }
   .topbar-nav.open { display: flex; }
-  .topbar-nav a { font-size: 16px; padding: 10px 16px; width: 100%; }
+  .topbar-nav a { font-size: clamp(18px,1.82vw,20px); padding: 10px 16px; width: 100%; }
   @media (max-width: 480px) {
     .township-grid { grid-template-columns: 1fr; }
     .festival-grid { grid-template-columns: 1fr 1fr; }
@@ -747,7 +747,7 @@ a:hover { color: var(--forest); }
 .photo-credit {
   position: absolute;
   bottom: 8px; right: 14px;
-  font-size: 11px;
+  font-size: clamp(13px,1.27vw,14px);
   color: rgba(255,255,255,.48);
   z-index: 10;
 }

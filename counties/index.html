@@ -41,10 +41,10 @@
 <style>
   .pg-band{--b1:#0c4f57;--b2:#0e8a8f;--b3:#16a7a0;color:#fff;padding:56px 0 58px;position:relative;overflow:hidden;}
   .pg-band::before{content:"";position:absolute;top:-120px;right:-100px;width:420px;height:420px;background:radial-gradient(circle,rgba(255,255,255,.10) 0%,transparent 70%);}
-  .pg-band .eyebrow{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#cdeadd;margin-bottom:14px;}
+  .pg-band .eyebrow{font-size:clamp(17px,1.64vw,18px);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#cdeadd;margin-bottom:14px;}
   .pg-band h1{font-family:'Playfair Display','PingFang TC',serif;font-size:clamp(32px,5vw,50px);font-weight:600;line-height:1.08;position:relative;z-index:1;}
-  .pg-band .sub{margin-top:16px;font-size:20px;color:#e7f3ee;max-width:62ch;position:relative;z-index:1;}
-  .pg-band .sub-zh{margin-top:8px;font-size:18px;color:#cfe6dd;max-width:56ch;line-height:1.85;position:relative;z-index:1;}
+  .pg-band .sub{margin-top:16px;font-size:clamp(22px,2.27vw,25px);color:#e7f3ee;max-width:62ch;position:relative;z-index:1;}
+  .pg-band .sub-zh{margin-top:8px;font-size:clamp(20px,2.09vw,23px);color:#cfe6dd;max-width:56ch;line-height:1.85;position:relative;z-index:1;}
   .imap-wrap{display:grid;grid-template-columns:1fr;gap:30px;align-items:center;}
   @media(min-width:820px){.imap-wrap{grid-template-columns:330px 1fr;gap:48px;}}
   .imap-visual{position:relative;}
@@ -57,16 +57,16 @@
   .tw-imap .ic-link:hover .r-central,.tw-imap .ic-link:focus .r-central{fill:#2f8f6c;}
   .tw-imap .ic-link:hover .r-south,.tw-imap .ic-link:focus .r-south{fill:#c89a3f;}
   .tw-imap .ic-link:hover .r-east,.tw-imap .ic-link:focus .r-east{fill:#3f9fb0;}
-  .imap-label{position:absolute;left:50%;top:6px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;background:var(--jade-deep);color:#fff;font-size:14px;font-weight:600;padding:5px 8px 5px 14px;border-radius:999px;opacity:0;transition:opacity .15s;white-space:nowrap;}
+  .imap-label{position:absolute;left:50%;top:6px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;background:var(--jade-deep);color:#fff;font-size:clamp(17px,1.64vw,18px);font-weight:600;padding:5px 8px 5px 14px;border-radius:999px;opacity:0;transition:opacity .15s;white-space:nowrap;}
   .imap-label.on{opacity:1;}
-  .imap-label .say{width:26px;height:26px;font-size:13px;border-color:rgba(255,255,255,.5);background:rgba(255,255,255,.15);color:#fff;}
+  .imap-label .say{width:26px;height:26px;font-size:clamp(15px,1.45vw,16px);border-color:rgba(255,255,255,.5);background:rgba(255,255,255,.15);color:#fff;}
   .imap-text h2{font-family:'Playfair Display','PingFang TC',serif;font-size:clamp(24px,3.2vw,30px);font-weight:600;color:var(--ink);line-height:1.2;}
-  .imap-text p{margin-top:14px;font-size:18px;color:var(--ink-soft);line-height:1.7;}
+  .imap-text p{margin-top:14px;font-size:clamp(20px,2.09vw,23px);color:var(--ink-soft);line-height:1.7;}
   .imap-legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:20px;}
-  .imap-legend span{display:inline-flex;align-items:center;gap:7px;font-size:14.5px;color:var(--ink-soft);}
+  .imap-legend span{display:inline-flex;align-items:center;gap:7px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
   .imap-legend i{width:14px;height:14px;border-radius:4px;display:inline-block;}
   .lg-n{background:#a9c2dd;} .lg-c{background:#9ed0b6;} .lg-s{background:#e6cd96;} .lg-e{background:#9ccfd9;}
-  .imap-hint{margin-top:14px;font-size:14.5px;color:var(--ink-soft);}
+  .imap-hint{margin-top:14px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
 </style>
 
 <header class="pg-band">
@@ -111,7 +111,7 @@
       <div class="imap-text">
         <h2>Tap a county — learn its English name</h2>
         <p>Hover or tap a county to see its English name, then click to open its page. The whole island is colour-coded by region.</p>
-        <p class="zh" style="font-size:16px;">把游標移到或點一下縣市,看它的英文名稱,再點進去看介紹。全島依地區上色。</p>
+        <p class="zh" style="font-size:clamp(18px,1.82vw,20px);">把游標移到或點一下縣市,看它的英文名稱,再點進去看介紹。全島依地區上色。</p>
         <div class="imap-legend">
           <span><i class="lg-n"></i>North 北部</span>
           <span><i class="lg-c"></i>Central 中部</span>
@@ -129,36 +129,43 @@
     <div class="cgroup-head"><span class="cgroup-en">Northern Taiwan</span><span class="cgroup-zh">北部</span></div>
     <div class="cgrid">
       <a class="ccard cc-north" href="/counties/keelung/">
+        <span class="ph"><img src="/assets/img/counties/keelung.webp" alt="Zhengbin Fishing Harbor 正濱漁港彩色屋" width="960" height="640" loading="lazy"><span class="cap">Zhengbin Fishing Harbor<span lang="zh-Hant">正濱漁港</span></span></span>
         <div class="nm"><h3>Keelung</h3><span class="zh">基隆市</span></div>
         <p>A rain-loving port city wrapped by mountains and sea, where Taiwan&#x27;s busiest harbour meets a world-famous night market.</p>
         <span class="go">Explore Keelung <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-north" href="/counties/taipei/">
+        <span class="ph"><img src="/assets/img/counties/taipei.webp" alt="Taipei 101 台北 101" width="960" height="640" loading="lazy"><span class="cap">Taipei 101<span lang="zh-Hant">台北 101</span></span></span>
         <div class="nm"><h3>Taipei</h3><span class="zh">臺北市</span></div>
         <p>Taiwan&#x27;s bustling capital, where a record-setting skyscraper, grand museums and lively night markets blend modern energy with deep tradition.</p>
         <span class="go">Explore Taipei <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-north" href="/counties/new-taipei/">
+        <span class="ph"><img src="/assets/img/counties/new-taipei.webp" alt="Jiufen 九份" width="960" height="640" loading="lazy"><span class="cap">Jiufen<span lang="zh-Hant">九份</span></span></span>
         <div class="nm"><h3>New Taipei</h3><span class="zh">新北市</span></div>
         <p>The great city ring around Taipei — mountain old streets, sky lanterns, sea cliffs and riverside towns.</p>
         <span class="go">Explore New Taipei <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-north" href="/counties/taoyuan/">
+        <span class="ph"><img src="/assets/img/counties/taoyuan.webp" alt="Daxi Bridge 大溪橋" width="960" height="640" loading="lazy"><span class="cap">Daxi Bridge<span lang="zh-Hant">大溪橋</span></span></span>
         <div class="nm"><h3>Taoyuan</h3><span class="zh">桃園市</span></div>
         <p>Northern Taiwan&#x27;s gateway city, where the main international airport meets old-town wood-craft streets and mountain lakes.</p>
         <span class="go">Explore Taoyuan <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-north" href="/counties/hsinchu-county/">
+        <span class="ph"><img src="/assets/img/counties/hsinchu-county.webp" alt="Smangus 司馬庫斯" width="960" height="640" loading="lazy"><span class="cap">Smangus<span lang="zh-Hant">司馬庫斯</span></span></span>
         <div class="nm"><h3>Hsinchu County</h3><span class="zh">新竹縣</span></div>
         <p>A green, hilly county that is one of Taiwan&#x27;s strongest heartlands of Hakka culture, with old streets, tea and mountain railways.</p>
         <span class="go">Explore Hsinchu County <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-north" href="/counties/hsinchu-city/">
+        <span class="ph"><img src="/assets/img/counties/hsinchu-city.webp" alt="Hsinchu Station 新竹車站" width="960" height="640" loading="lazy"><span class="cap">Hsinchu Station<span lang="zh-Hant">新竹車站</span></span></span>
         <div class="nm"><h3>Hsinchu City</h3><span class="zh">新竹市</span></div>
         <p>Taiwan&#x27;s high-tech capital, where the famous Science Park sits beside a centuries-old temple market loved for its street food.</p>
         <span class="go">Explore Hsinchu City <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-north" href="/counties/miaoli/">
+        <span class="ph"><img src="/assets/img/counties/miaoli.webp" alt="Longteng Bridge 龍騰斷橋" width="960" height="640" loading="lazy"><span class="cap">Longteng Bridge<span lang="zh-Hant">龍騰斷橋</span></span></span>
         <div class="nm"><h3>Miaoli</h3><span class="zh">苗栗縣</span></div>
         <p>A mountain-and-strawberry county at the heart of Hakka Taiwan, famous for wood carving, hot springs and snowy tung blossoms.</p>
         <span class="go">Explore Miaoli <span class="arr">→</span></span>
@@ -167,21 +174,25 @@
     <div class="cgroup-head"><span class="cgroup-en">Central Taiwan</span><span class="cgroup-zh">中部</span></div>
     <div class="cgrid">
       <a class="ccard cc-central" href="/counties/taichung/">
+        <span class="ph"><img src="/assets/img/counties/taichung.webp" alt="Gaomei Wetlands 高美濕地" width="960" height="640" loading="lazy"><span class="cap">Gaomei Wetlands<span lang="zh-Hant">高美濕地</span></span></span>
         <div class="nm"><h3>Taichung</h3><span class="zh">臺中市</span></div>
         <p>Central Taiwan&#x27;s metropolis and the birthplace of bubble tea, with a sculptural opera house, a windmill-lined sunset coast and the island&#x27;s greatest Mazu pilgrimage.</p>
         <span class="go">Explore Taichung <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-central" href="/counties/changhua/">
+        <span class="ph"><img src="/assets/img/counties/changhua.webp" alt="Lukang Old Street 鹿港老街" width="960" height="640" loading="lazy"><span class="cap">Lukang Old Street<span lang="zh-Hant">鹿港老街</span></span></span>
         <div class="nm"><h3>Changhua</h3><span class="zh">彰化縣</span></div>
         <p>Taiwan&#x27;s rice barn and a living museum of temple towns — frozen-in-time Lukang, a giant hilltop Great Buddha and the home of the bawan meatball.</p>
         <span class="go">Explore Changhua <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-central" href="/counties/nantou/">
+        <span class="ph"><img src="/assets/img/counties/nantou.webp" alt="Sun Moon Lake 日月潭" width="960" height="640" loading="lazy"><span class="cap">Sun Moon Lake<span lang="zh-Hant">日月潭</span></span></span>
         <div class="nm"><h3>Nantou</h3><span class="zh">南投縣</span></div>
         <p>Taiwan&#x27;s only landlocked county — misty mountains, alpine meadows and a shimmering lake at the island&#x27;s very centre.</p>
         <span class="go">Explore Nantou <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-central" href="/counties/yunlin/">
+        <span class="ph"><img src="/assets/img/counties/yunlin.webp" alt="Beigang Chaotian Temple 北港朝天宮" width="960" height="640" loading="lazy"><span class="cap">Beigang Chaotian Temple<span lang="zh-Hant">北港朝天宮</span></span></span>
         <div class="nm"><h3>Yunlin</h3><span class="zh">雲林縣</span></div>
         <p>Taiwan&#x27;s farming county — a sunny patchwork of rice fields and coffee hills that feeds the island and keeps its folk arts alive.</p>
         <span class="go">Explore Yunlin <span class="arr">→</span></span>
@@ -190,26 +201,31 @@
     <div class="cgroup-head"><span class="cgroup-en">Southern Taiwan</span><span class="cgroup-zh">南部</span></div>
     <div class="cgrid">
       <a class="ccard cc-south" href="/counties/chiayi/">
+        <span class="ph"><img src="/assets/img/counties/chiayi.webp" alt="Alishan Forest Railway 阿里山森林鐵路" width="960" height="640" loading="lazy"><span class="cap">Alishan Forest Railway<span lang="zh-Hant">阿里山森林鐵路</span></span></span>
         <div class="nm"><h3>Chiayi County</h3><span class="zh">嘉義縣</span></div>
         <p>From Alishan&#x27;s sunrise and sea of clouds to high-mountain tea, the oyster coast at Dongshi and the Palace Museum&#x27;s Southern Branch.</p>
         <span class="go">Explore Chiayi County <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-south" href="/counties/chiayi-city/">
+        <span class="ph"><img src="/assets/img/counties/chiayi-city.webp" alt="Hinoki Village 檜意森活村" width="960" height="640" loading="lazy"><span class="cap">Hinoki Village<span lang="zh-Hant">檜意森活村</span></span></span>
         <div class="nm"><h3>Chiayi City</h3><span class="zh">嘉義市</span></div>
         <p>A warm, walkable city where Japanese-era cypress houses, a baseball legend and the Tropic of Cancer all meet over a bowl of turkey rice.</p>
         <span class="go">Explore Chiayi City <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-south" href="/counties/tainan/">
+        <span class="ph"><img src="/assets/img/counties/tainan.webp" alt="Chihkan Tower 赤崁樓" width="960" height="640" loading="lazy"><span class="cap">Chihkan Tower<span lang="zh-Hant">赤崁樓</span></span></span>
         <div class="nm"><h3>Tainan</h3><span class="zh">臺南市</span></div>
         <p>Taiwan&#x27;s oldest city and former capital, where 400 years of history live on in ancient forts, hundreds of temples and legendary street food.</p>
         <span class="go">Explore Tainan <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-south" href="/counties/kaohsiung/">
+        <span class="ph"><img src="/assets/img/counties/kaohsiung.webp" alt="Fo Guang Shan 佛光山" width="960" height="640" loading="lazy"><span class="cap">Fo Guang Shan<span lang="zh-Hant">佛光山</span></span></span>
         <div class="nm"><h3>Kaohsiung</h3><span class="zh">高雄市</span></div>
         <p>Southern Taiwan&#x27;s great harbour city, where ships, art warehouses, lakeside pagodas and a giant Buddha sit side by side along the water.</p>
         <span class="go">Explore Kaohsiung <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-south" href="/counties/pingtung/">
+        <span class="ph"><img src="/assets/img/counties/pingtung.webp" alt="Eluanbi Lighthouse 鵝鑾鼻燈塔" width="960" height="640" loading="lazy"><span class="cap">Eluanbi Lighthouse<span lang="zh-Hant">鵝鑾鼻燈塔</span></span></span>
         <div class="nm"><h3>Pingtung</h3><span class="zh">屏東縣</span></div>
         <p>The warm, sunny tip of Taiwan — tropical beaches, an old walled town and the island&#x27;s richest fruit basket.</p>
         <span class="go">Explore Pingtung <span class="arr">→</span></span>
@@ -218,16 +234,19 @@
     <div class="cgroup-head"><span class="cgroup-en">Eastern Taiwan</span><span class="cgroup-zh">東部</span></div>
     <div class="cgrid">
       <a class="ccard cc-east" href="/counties/yilan/">
+        <span class="ph"><img src="/assets/img/counties/yilan.webp" alt="Guishan Island 龜山島" width="960" height="640" loading="lazy"><span class="cap">Guishan Island<span lang="zh-Hant">龜山島</span></span></span>
         <div class="nm"><h3>Yilan</h3><span class="zh">宜蘭縣</span></div>
         <p>A green, rainy land of steaming hot springs, ocean-view islands and lively night markets just over the mountains from Taipei.</p>
         <span class="go">Explore Yilan <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-east" href="/counties/hualien/">
+        <span class="ph"><img src="/assets/img/counties/hualien.webp" alt="Qingshui Cliff 清水斷崖" width="960" height="640" loading="lazy"><span class="cap">Qingshui Cliff<span lang="zh-Hant">清水斷崖</span></span></span>
         <div class="nm"><h3>Hualien</h3><span class="zh">花蓮縣</span></div>
         <p>Taiwan&#x27;s largest county, where towering marble gorges meet the deep blue Pacific and Indigenous Amis culture thrives.</p>
         <span class="go">Explore Hualien <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-east" href="/counties/taitung/">
+        <span class="ph"><img src="/assets/img/counties/taitung.webp" alt="Sanxiantai 三仙台" width="960" height="640" loading="lazy"><span class="cap">Sanxiantai<span lang="zh-Hant">三仙台</span></span></span>
         <div class="nm"><h3>Taitung</h3><span class="zh">臺東縣</span></div>
         <p>A laid-back coastal county of Indigenous villages, drifting hot-air balloons and pristine offshore islands.</p>
         <span class="go">Explore Taitung <span class="arr">→</span></span>
@@ -236,21 +255,52 @@
     <div class="cgroup-head"><span class="cgroup-en">Outlying Islands</span><span class="cgroup-zh">離島</span></div>
     <div class="cgrid">
       <a class="ccard cc-island" href="/counties/penghu/">
+        <span class="ph"><img src="/assets/img/counties/penghu.webp" alt="Twin Hearts Stone Weir 雙心石滬" width="960" height="640" loading="lazy"><span class="cap">Twin Hearts Stone Weir<span lang="zh-Hant">雙心石滬</span></span></span>
         <div class="nm"><h3>Penghu</h3><span class="zh">澎湖縣</span></div>
         <p>An island archipelago of black basalt cliffs, white coral beaches and the romantic twin-heart stone weir.</p>
         <span class="go">Explore Penghu <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-island" href="/counties/kinmen/">
+        <span class="ph"><img src="/assets/img/counties/kinmen.webp" alt="Juguang Tower 莒光樓" width="960" height="640" loading="lazy"><span class="cap">Juguang Tower<span lang="zh-Hant">莒光樓</span></span></span>
         <div class="nm"><h3>Kinmen</h3><span class="zh">金門縣</span></div>
         <p>A frontline island steeped in battlefield history, traditional Min-style villages and famous sorghum liquor.</p>
         <span class="go">Explore Kinmen <span class="arr">→</span></span>
       </a>
       <a class="ccard cc-island" href="/counties/matsu/">
+        <span class="ph"><img src="/assets/img/counties/matsu.webp" alt="Qinbi Village 芹壁聚落" width="960" height="640" loading="lazy"><span class="cap">Qinbi Village<span lang="zh-Hant">芹壁聚落</span></span></span>
         <div class="nm"><h3>Matsu (Lienchiang)</h3><span class="zh">連江縣・馬祖</span></div>
         <p>A misty cluster of islands famous for glowing &#x27;blue tears&#x27; seas and stone villages in eastern-Fujian style.</p>
         <span class="go">Explore Matsu <span class="arr">→</span></span>
       </a>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Panoramic_View_of_Zhengbin_Fishing_Port_07.23_(2).jpg">Zhengbin Fishing Harbor</a> · Supanut Arunoprayote · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Taipei_Skyline_2022.06.29.jpg">Taipei 101</a> · 毛貓大少爺 · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:A-mei_Tea_House.jpg">Jiufen</a> · lumoplank · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Daxi-Township_Taoyuan_Daxi-Bridge-01.jpg">Daxi Bridge</a> · CEphoto, Uwe Aranas · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Smangus.jpg">Smangus</a> · Peellden · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E6%96%B0%E7%AB%B9%E7%81%AB%E8%BB%8A%E7%AB%99(%E5%B7%B4%E6%B4%9B%E5%85%8B%E9%A2%A8%E6%A0%BC).jpg">Hsinchu Station</a> · 曾傳富 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E8%8B%97%E6%A0%97%E9%AD%9A%E8%97%A4%E5%9D%AA%E6%96%B7%E6%A9%8B.jpg">Longteng Bridge</a> · Wikimedia Commons · Public domain</li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Sunset_of_Gaomei_Wetland.JPG">Gaomei Wetlands</a> · 阿爾特斯 · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E9%B9%BF%E6%B8%AF%E8%80%81%E8%A1%97%E5%B0%8F%E5%B7%B707.jpg">Lukang Old Street</a> · 林高志 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://www.pexels.com/photo/5656454/">Sun Moon Lake</a> · Pexels · <a href="https://www.pexels.com/license/">Pexels License</a></li>
+        <li><a href="https://www.flickr.com/photos/92585929@N06/25037566619">Beigang Chaotian Temple</a> · Chi-Hung Lin · <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Alishan,_Part_IV_-_Alishan5348.jpg">Alishan Forest Railway</a> · lumoplank · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E6%AA%9C%E6%84%8F%E6%A3%AE%E6%B4%BB%E6%9D%91--%E5%BC%B5%E5%88%A9%E8%81%B0jpg.jpg">Hinoki Village</a> · Cpc3711 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:(TWN-Tainan_City)_Chihkan_Tower_2026-12-05_-_1.jpg">Chihkan Tower</a> · S5A-0043 · <a href="https://creativecommons.org/licenses/by/4.0">CC BY 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Fo_Guang_Shan_Buddha_Museum_%E4%BD%9B%E5%85%89%E5%B1%B1%E4%BD%9B%E9%99%80%E7%B4%80%E5%BF%B5%E9%A4%A8_.jpg">Fo Guang Shan</a> · Huicheng1967 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Eluanbi_Lighthouse_02.jpg">Eluanbi Lighthouse</a> · Bernard Gagnon · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Gueishan_Island_20151220.jpg">Guishan Island</a> · 翁維德 (Wei-Te Wong) · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Taiwan_2009_CingShui_Cliffs_on_SuHua_Highway_FRD_6762_Pano_Extracted.jpg">Qingshui Cliff</a> · Fred Hsu · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Sansiantai_Bridge_01.jpg">Sanxiantai</a> · Bernard Gagnon · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Double-Heart_of_Stacked_Stones_20150721.jpg">Twin Hearts Stone Weir</a> · Zeze0729 · <a href="http://creativecommons.org/licenses/by-sa/3.0/">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Juguang_Tower_20180727.jpg">Juguang Tower</a> · 姜 明雄 · <a href="http://creativecommons.org/publicdomain/zero/1.0/deed.en">CC0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E8%8A%B9%E5%A3%81%E8%81%9A%E8%90%BD.jpg">Qinbi Village</a> · 張雅倫 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 

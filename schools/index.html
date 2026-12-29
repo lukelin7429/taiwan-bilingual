@@ -20,10 +20,10 @@
 <style>
   .pg-band{--b1:#114b2e;--b2:#1f7a44;--b3:#2f9457;color:#fff;padding:56px 0 58px;position:relative;overflow:hidden;}
   .pg-band::before{content:"";position:absolute;top:-120px;right:-100px;width:420px;height:420px;background:radial-gradient(circle,rgba(255,255,255,.10) 0%,transparent 70%);}
-  .pg-band .eyebrow{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#cdeadd;margin-bottom:14px;}
+  .pg-band .eyebrow{font-size:clamp(17px,1.64vw,18px);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#cdeadd;margin-bottom:14px;}
   .pg-band h1{font-family:'Playfair Display','PingFang TC',serif;font-size:clamp(32px,5vw,50px);font-weight:600;line-height:1.08;position:relative;z-index:1;}
-  .pg-band .sub{margin-top:16px;font-size:20px;color:#e7f3ee;max-width:62ch;position:relative;z-index:1;}
-  .pg-band .sub-zh{margin-top:8px;font-size:18px;color:#cfe6dd;max-width:56ch;line-height:1.85;position:relative;z-index:1;}
+  .pg-band .sub{margin-top:16px;font-size:clamp(22px,2.27vw,25px);color:#e7f3ee;max-width:62ch;position:relative;z-index:1;}
+  .pg-band .sub-zh{margin-top:8px;font-size:clamp(20px,2.09vw,23px);color:#cfe6dd;max-width:56ch;line-height:1.85;position:relative;z-index:1;}
 
   .imap-wrap{display:grid;grid-template-columns:1fr;gap:30px;align-items:center;}
   @media(min-width:820px){.imap-wrap{grid-template-columns:330px 1fr;gap:48px;}}
@@ -37,24 +37,24 @@
   .tw-imap .ic-link:hover .r-central,.tw-imap .ic-link:focus .r-central{fill:#2f8f6c;}
   .tw-imap .ic-link:hover .r-south,.tw-imap .ic-link:focus .r-south{fill:#c89a3f;}
   .tw-imap .ic-link:hover .r-east,.tw-imap .ic-link:focus .r-east{fill:#3f9fb0;}
-  .imap-label{position:absolute;left:50%;top:6px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;background:var(--jade-deep);color:#fff;font-size:14px;font-weight:600;padding:5px 8px 5px 14px;border-radius:999px;opacity:0;transition:opacity .15s;white-space:nowrap;}
+  .imap-label{position:absolute;left:50%;top:6px;transform:translateX(-50%);display:flex;align-items:center;gap:8px;background:var(--jade-deep);color:#fff;font-size:clamp(17px,1.64vw,18px);font-weight:600;padding:5px 8px 5px 14px;border-radius:999px;opacity:0;transition:opacity .15s;white-space:nowrap;}
   .imap-label.on{opacity:1;}
-  .imap-label .say{width:26px;height:26px;font-size:13px;border-color:rgba(255,255,255,.5);background:rgba(255,255,255,.15);color:#fff;}
+  .imap-label .say{width:26px;height:26px;font-size:clamp(15px,1.45vw,16px);border-color:rgba(255,255,255,.5);background:rgba(255,255,255,.15);color:#fff;}
   .imap-text h2{font-family:'Playfair Display','PingFang TC',serif;font-size:clamp(24px,3.2vw,30px);font-weight:600;color:var(--ink);line-height:1.2;}
-  .imap-text p{margin-top:14px;font-size:18px;color:var(--ink-soft);line-height:1.7;}
+  .imap-text p{margin-top:14px;font-size:clamp(20px,2.09vw,23px);color:var(--ink-soft);line-height:1.7;}
   .imap-legend{display:flex;flex-wrap:wrap;gap:14px;margin-top:20px;}
-  .imap-legend span{display:inline-flex;align-items:center;gap:7px;font-size:14.5px;color:var(--ink-soft);}
+  .imap-legend span{display:inline-flex;align-items:center;gap:7px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
   .imap-legend i{width:14px;height:14px;border-radius:4px;display:inline-block;}
   .lg-n{background:#a9c2dd;} .lg-c{background:#9ed0b6;} .lg-s{background:#e6cd96;} .lg-e{background:#9ccfd9;}
-  .imap-hint{margin-top:14px;font-size:14.5px;color:var(--ink-soft);}
+  .imap-hint{margin-top:14px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
   .tw-imap .ic-link.is-ready .county{stroke:#fff;}
   .tw-imap .ic-link:not(.is-ready){opacity:.55;}
 
   .sgroup{margin-bottom:14px;}
   .sgroup-head{display:flex;align-items:baseline;gap:12px;margin:34px 0 18px;padding-bottom:10px;border-bottom:2px solid var(--line);}
   .sgroup-head:first-of-type{margin-top:0;}
-  .sgroup-en{font-family:'Playfair Display','PingFang TC',serif;font-size:24px;font-weight:700;color:var(--jade-deep);}
-  .sgroup-zh{font-size:16px;color:var(--ink-soft);font-weight:600;}
+  .sgroup-en{font-family:'Playfair Display','PingFang TC',serif;font-size:clamp(25px,2.55vw,28px);font-weight:700;color:var(--jade-deep);}
+  .sgroup-zh{font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);font-weight:600;}
 
   .slist{display:grid;grid-template-columns:1fr;gap:14px;}
   @media(min-width:720px){.slist{grid-template-columns:1fr 1fr;}}
@@ -62,29 +62,29 @@
     padding:18px 20px;box-shadow:var(--shadow-sm);transition:transform .18s,box-shadow .18s,border-color .18s;color:var(--ink);}
   .srow:hover{transform:translateY(-3px);box-shadow:var(--shadow);border-color:var(--jade);}
   .srow .lvl{flex:0 0 auto;width:52px;height:52px;border-radius:12px;display:flex;align-items:center;justify-content:center;
-    font-size:24px;background:var(--jade-soft);}
+    font-size:clamp(25px,2.55vw,28px);background:var(--jade-soft);}
   .srow .body{flex:1;min-width:0;}
-  .srow .nm{font-size:18px;font-weight:700;color:var(--ink);line-height:1.25;}
+  .srow .nm{font-size:clamp(20px,2.09vw,23px);font-weight:700;color:var(--ink);line-height:1.25;}
   .srow .nm .zh{color:var(--ink-soft);font-weight:600;}
-  .srow .meta{margin-top:3px;font-size:14px;color:var(--ink-soft);}
-  .srow .go{flex:0 0 auto;font-size:14px;font-weight:700;color:var(--jade);white-space:nowrap;}
+  .srow .meta{margin-top:3px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .srow .go{flex:0 0 auto;font-size:clamp(17px,1.64vw,18px);font-weight:700;color:var(--jade);white-space:nowrap;}
   .srow:hover .go{color:var(--jade-deep);}
 
   .hubcard{display:flex;align-items:center;gap:18px;flex-wrap:wrap;background:var(--jade-soft);border-radius:16px;padding:26px 30px;}
   .hubcard .ic{font-size:40px;}
   .hubcard .t{flex:1;min-width:220px;}
-  .hubcard h3{font-family:'Playfair Display','PingFang TC',serif;font-size:22px;color:var(--jade-deep);}
-  .hubcard p{margin-top:6px;font-size:16px;color:#3c4a44;line-height:1.6;}
-  .hubcard a.btn{background:var(--jade-deep);color:#fff;font-weight:700;font-size:15px;padding:11px 22px;border-radius:999px;white-space:nowrap;}
+  .hubcard h3{font-family:'Playfair Display','PingFang TC',serif;font-size:clamp(23px,2.36vw,26px);color:var(--jade-deep);}
+  .hubcard p{margin-top:6px;font-size:clamp(18px,1.82vw,20px);color:#3c4a44;line-height:1.6;}
+  .hubcard a.btn{background:var(--jade-deep);color:#fff;font-weight:700;font-size:clamp(17px,1.73vw,19px);padding:11px 22px;border-radius:999px;white-space:nowrap;}
   .hubcard a.btn:hover{background:var(--jade);color:#fff;}
 
   .join{margin-top:34px;background:#fff;border:1px solid var(--line);border-top:5px solid var(--gold,#d4a017);border-radius:16px;padding:30px 32px;}
-  .join h2{font-family:'Playfair Display','PingFang TC',serif;font-size:24px;color:var(--ink);margin-bottom:6px;}
-  .join .zh-h{font-size:17px;color:var(--ink-soft);font-weight:600;margin-bottom:14px;}
+  .join h2{font-family:'Playfair Display','PingFang TC',serif;font-size:clamp(25px,2.55vw,28px);color:var(--ink);margin-bottom:6px;}
+  .join .zh-h{font-size:clamp(19px,1.91vw,21px);color:var(--ink-soft);font-weight:600;margin-bottom:14px;}
   .join ol{margin:0 0 0 1.1em;padding:0;}
-  .join li{font-size:17px;color:var(--ink-soft);line-height:1.7;margin-bottom:8px;}
-  .join li .zh{display:block;font-size:15px;color:var(--ink-soft);}
-  .join .cta{display:inline-block;margin-top:16px;background:var(--gold,#d4a017);color:#3a2c08;font-weight:700;font-size:16px;padding:12px 24px;border-radius:999px;}
+  .join li{font-size:clamp(19px,1.91vw,21px);color:var(--ink-soft);line-height:1.7;margin-bottom:8px;}
+  .join li .zh{display:block;font-size:clamp(17px,1.73vw,19px);color:var(--ink-soft);}
+  .join .cta{display:inline-block;margin-top:16px;background:var(--gold,#d4a017);color:#3a2c08;font-weight:700;font-size:clamp(18px,1.82vw,20px);padding:12px 24px;border-radius:999px;}
   .join .cta:hover{filter:brightness(.95);}
 
   /* ===== Netflix-style horizontal shelf (overrides the .school-grid grid for this page) ===== */
@@ -92,25 +92,25 @@
   .school-grid{display:flex;gap:22px;overflow-x:auto;scroll-snap-type:x proximity;scroll-behavior:smooth;
     padding:8px 4px 26px;scroll-padding-left:4px;-webkit-overflow-scrolling:touch;scrollbar-width:none;}
   .school-grid::-webkit-scrollbar{display:none;}
-  /* Each card is a 1:1 square tile — photo on top, text below */
+  /* Each card: photo on top, text below. Height follows the text so names are never cut off. */
   .school-grid > .school-card{flex:0 0 min(80vw,324px);scroll-snap-align:start;
-    aspect-ratio:1/1;flex-direction:column;}
-  .school-grid > .school-card .sc-photo{flex:0 0 44%;width:100%;height:44%;aspect-ratio:auto;object-fit:cover;}
+    flex-direction:column;}
+  .school-grid > .school-card .sc-photo{flex:0 0 auto;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;}
   .school-grid > .school-card .sc-body{flex:1;min-width:0;overflow:hidden;padding:15px 20px 16px;justify-content:flex-start;}
   .school-grid > .school-card .card-tag{margin-bottom:10px;}
-  .school-grid > .school-card .card-name{font-size:19px;line-height:1.16;
+  .school-grid > .school-card .card-name{font-size:clamp(21px,2.18vw,24px);line-height:1.16;
     display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden;}
-  .school-grid > .school-card .card-zh{margin-top:4px;font-size:14px;}
+  .school-grid > .school-card .card-zh{margin-top:4px;font-size:clamp(17px,1.64vw,18px);}
   /* the long description doesn't fit a square tile — keep tiles clean (full text lives on the homepage cards) */
   .school-grid > .school-card .card-line{display:none;}
-  .school-grid > .school-card .card-loc{margin-top:auto;padding-top:8px;font-size:12px;}
-  .school-grid > .school-card .card-go{margin-top:5px;font-size:13.5px;}
+  .school-grid > .school-card .card-loc{margin-top:auto;padding-top:8px;font-size:clamp(14px,1.36vw,15px);}
+  .school-grid > .school-card .card-go{margin-top:5px;font-size:clamp(15px,1.45vw,16px);}
   @media(max-width:600px){
-    .school-grid > .school-card .card-name{font-size:17px;}
+    .school-grid > .school-card .card-name{font-size:clamp(19px,1.91vw,21px);}
     .school-grid > .school-card .sc-body{padding:13px 17px 14px;}
   }
-  .shelf-btn{position:absolute;top:169px;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;
-    border:1px solid var(--line);background:rgba(255,255,255,.95);box-shadow:var(--shadow);font-size:24px;line-height:1;
+  .shelf-btn{position:absolute;top:45%;transform:translateY(-50%);width:46px;height:46px;border-radius:50%;
+    border:1px solid var(--line);background:rgba(255,255,255,.95);box-shadow:var(--shadow);font-size:clamp(25px,2.55vw,28px);line-height:1;
     color:var(--jade-deep);cursor:pointer;display:none;align-items:center;justify-content:center;z-index:4;
     transition:background .15s,transform .15s;}
   .shelf-btn:hover{background:#fff;transform:translateY(-50%) scale(1.08);}
@@ -118,7 +118,7 @@
   .shelf-btn[hidden]{display:none!important;}
   @media(min-width:880px){.shelf-btn{display:flex;}}
   .seeall-bar{margin-top:6px;}
-  .seeall-bar a{display:inline-flex;align-items:center;gap:8px;background:var(--jade-deep);color:#fff;font-weight:700;font-size:15.5px;padding:12px 24px;border-radius:999px;}
+  .seeall-bar a{display:inline-flex;align-items:center;gap:8px;background:var(--jade-deep);color:#fff;font-weight:700;font-size:clamp(17px,1.73vw,19px);padding:12px 24px;border-radius:999px;}
   .seeall-bar a:hover{background:var(--jade);color:#fff;}
   @media (prefers-reduced-motion: reduce){.school-grid{scroll-behavior:auto;} .school-card{transition:none;}}
 </style>
@@ -157,7 +157,7 @@
 <section class="section" style="padding-bottom:0;">
   <div class="wrap">
     <div class="sgroup-head"><span class="sgroup-en">Browse by county</span><span class="sgroup-zh">依縣市瀏覽</span></div>
-    <p style="margin:-6px 0 20px;font-size:16px;color:var(--ink-soft);">Tap a county to see every school there — schools with their own bilingual site, and simple one-page introductions for the rest. Changhua is live first; other counties are being added.｜點一個縣市，看該縣市所有學校——已有雙語站的學校，以及其餘學校的簡易介紹頁。彰化縣先上線，其他縣市陸續加入中。</p>
+    <p style="margin:-6px 0 20px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);">Tap a county to see every school there — schools with their own bilingual site, and simple one-page introductions for the rest. Changhua is live first; other counties are being added.｜點一個縣市，看該縣市所有學校——已有雙語站的學校，以及其餘學校的簡易介紹頁。彰化縣先上線，其他縣市陸續加入中。</p>
     <div class="imap-wrap">
       <div class="imap-visual">
         <div class="imap-label" id="imapLabel"></div>
@@ -188,7 +188,7 @@
       <div class="imap-text">
         <h2>Tap a county — see its schools</h2>
         <p>Hover or tap a county to see its English name, then click to open its school directory.</p>
-        <p class="zh" style="font-size:16px;">把游標移到或點一下縣市，看它的英文名稱，再點進去看該縣市的學校列表。</p>
+        <p class="zh" style="font-size:clamp(18px,1.82vw,20px);">把游標移到或點一下縣市，看它的英文名稱，再點進去看該縣市的學校列表。</p>
         <div class="imap-legend">
           <span><i class="lg-n"></i>North 北部</span>
           <span><i class="lg-c"></i>Central 中部</span>
@@ -205,7 +205,7 @@
   <div class="wrap">
 
     <div class="sgroup-head"><span class="sgroup-en">Featured bilingual school sites</span><span class="sgroup-zh">精選雙語校站</span></div>
-    <p style="margin:-6px 0 4px;font-size:16px;color:var(--ink-soft);">Browse the schools already telling their story in English. ｜瀏覽這些已用英文說自己故事的學校。</p>
+    <p style="margin:-6px 0 4px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);">Browse the schools already telling their story in English. ｜瀏覽這些已用英文說自己故事的學校。</p>
 
     <div class="list-search">
       <span class="ls-ic">🔍</span>

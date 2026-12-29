@@ -15,23 +15,23 @@
 .fest-banner { padding:22px 26px 18px; }
 .fest-emoji { font-size:42px; margin-bottom:8px; }
 .fest-title-en { font-family:'Playfair Display',serif; font-size:22px; font-weight:700; color:#fff; margin-bottom:3px; }
-.fest-title-zh { font-size:15px; color:rgba(255,255,255,.72); margin-bottom:6px; }
-.fest-date { font-size:13px; font-weight:600; color:rgba(255,255,255,.55); letter-spacing:.05em; }
+.fest-title-zh { font-size:clamp(17px,1.73vw,19px); color:rgba(255,255,255,.72); margin-bottom:6px; }
+.fest-date { font-size:clamp(15px,1.45vw,16px); font-weight:600; color:rgba(255,255,255,.55); letter-spacing:.05em; }
 .fest-body { padding:22px 26px; }
 .fest-about-en { font-size:18px; line-height:1.65; color:var(--ink); margin-bottom:10px; }
-.fest-about-zh { font-size:16px; line-height:1.65; color:var(--ink-soft); margin-bottom:18px; padding:12px 14px; background:var(--forest-light); border-radius:8px; }
+.fest-about-zh { font-size:clamp(18px,1.82vw,20px); line-height:1.65; color:var(--ink-soft); margin-bottom:18px; padding:12px 14px; background:var(--forest-light); border-radius:8px; }
 .fest-vocab { margin-top:16px; }
-.fest-vocab-label { font-size:12px; font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--forest); margin-bottom:10px; }
+.fest-vocab-label { font-size:clamp(14px,1.36vw,15px); font-weight:700; letter-spacing:.1em; text-transform:uppercase; color:var(--forest); margin-bottom:10px; }
 .fest-vocab-list { display:flex; flex-wrap:wrap; gap:8px; }
 .fest-vw { display:flex; align-items:center; gap:6px; background:var(--forest-light); border-radius:8px; padding:6px 12px; }
-.fest-vw-en { font-size:16px; font-weight:600; color:var(--forest); }
-.fest-vw-zh { font-size:13px; color:var(--ink-soft); }
-.fest-say { background:var(--forest); border:none; border-radius:999px; padding:3px 9px; font-size:12px; font-weight:600; color:#fff; cursor:pointer; font-family:inherit; transition:background .18s; }
+.fest-vw-en { font-size:clamp(18px,1.82vw,20px); font-weight:600; color:var(--forest); }
+.fest-vw-zh { font-size:clamp(15px,1.45vw,16px); color:var(--ink-soft); }
+.fest-say { background:var(--forest); border:none; border-radius:999px; padding:3px 9px; font-size:clamp(14px,1.36vw,15px); font-weight:600; color:#fff; cursor:pointer; font-family:inherit; transition:background .18s; }
 .fest-say:hover { background:var(--bamboo); }
 .fest-say.speaking { background:#c4a055; }
 .fest-phrase { margin-top:16px; background:#f8fbf8; border:1px solid var(--line); border-radius:8px; padding:14px 16px; }
 .fest-phrase-en { font-size:17px; color:var(--ink); font-weight:500; display:flex; align-items:flex-start; justify-content:space-between; gap:10px; margin-bottom:5px; }
-.fest-phrase-zh { font-size:15px; color:var(--ink-soft); }
+.fest-phrase-zh { font-size:clamp(17px,1.73vw,19px); color:var(--ink-soft); }
 @media(max-width:720px){ .fest-grid{ grid-template-columns:1fr; } }
 </style>
   <link rel="stylesheet" href="/assets/css/search.css">
@@ -313,14 +313,14 @@
       <p style="font-family:'Playfair Display',serif;font-size:24px;font-weight:700;color:#fff;margin-bottom:6px">🌏 Universal Festival Words</p>
       <p style="font-size:18px;color:rgba(255,255,255,.75);margin-bottom:24px">These words appear in almost every cultural celebration. Learn them once — use them everywhere.</p>
       <div style="display:flex;flex-wrap:wrap;gap:10px">
-        <span style="background:rgba(255,255,255,.15);border-radius:8px;padding:8px 16px;font-size:17px;color:#fff;display:flex;align-items:center;gap:8px">celebration <span style="opacity:.65">慶典</span> <button class="fest-say" onclick="say('celebration',this)" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 9px;font-size:12px;color:#fff;cursor:pointer;font-family:inherit">🔊</button></span>
-        <span style="background:rgba(255,255,255,.15);border-radius:8px;padding:8px 16px;font-size:17px;color:#fff;display:flex;align-items:center;gap:8px">tradition <span style="opacity:.65">傳統</span> <button class="fest-say" onclick="say('tradition',this)" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 9px;font-size:12px;color:#fff;cursor:pointer;font-family:inherit">🔊</button></span>
-        <span style="background:rgba(255,255,255,.15);border-radius:8px;padding:8px 16px;font-size:17px;color:#fff;display:flex;align-items:center;gap:8px">ceremony <span style="opacity:.65">典禮</span> <button class="fest-say" onclick="say('ceremony',this)" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 9px;font-size:12px;color:#fff;cursor:pointer;font-family:inherit">🔊</button></span>
-        <span style="background:rgba(255,255,255,.15);border-radius:8px;padding:8px 16px;font-size:17px;color:#fff;display:flex;align-items:center;gap:8px">gather <span style="opacity:.65">聚集</span> <button class="fest-say" onclick="say('gather',this)" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 9px;font-size:12px;color:#fff;cursor:pointer;font-family:inherit">🔊</button></span>
-        <span style="background:rgba(255,255,255,.15);border-radius:8px;padding:8px 16px;font-size:17px;color:#fff;display:flex;align-items:center;gap:8px">honor <span style="opacity:.65">尊敬；紀念</span> <button class="fest-say" onclick="say('honor',this)" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 9px;font-size:12px;color:#fff;cursor:pointer;font-family:inherit">🔊</button></span>
-        <span style="background:rgba(255,255,255,.15);border-radius:8px;padding:8px 16px;font-size:17px;color:#fff;display:flex;align-items:center;gap:8px">cultural <span style="opacity:.65">文化的</span> <button class="fest-say" onclick="say('cultural',this)" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 9px;font-size:12px;color:#fff;cursor:pointer;font-family:inherit">🔊</button></span>
-        <span style="background:rgba(255,255,255,.15);border-radius:8px;padding:8px 16px;font-size:17px;color:#fff;display:flex;align-items:center;gap:8px">feast <span style="opacity:.65">盛宴</span> <button class="fest-say" onclick="say('feast',this)" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 9px;font-size:12px;color:#fff;cursor:pointer;font-family:inherit">🔊</button></span>
-        <span style="background:rgba(255,255,255,.15);border-radius:8px;padding:8px 16px;font-size:17px;color:#fff;display:flex;align-items:center;gap:8px">ritual <span style="opacity:.65">儀式</span> <button class="fest-say" onclick="say('ritual',this)" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 9px;font-size:12px;color:#fff;cursor:pointer;font-family:inherit">🔊</button></span>
+        <span style="background:rgba(255,255,255,.15);border-radius:8px;padding:8px 16px;font-size:17px;color:#fff;display:flex;align-items:center;gap:8px">celebration <span style="opacity:.65">慶典</span> <button class="fest-say" onclick="say('celebration',this)" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 9px;font-size:clamp(14px,1.36vw,15px);color:#fff;cursor:pointer;font-family:inherit">🔊</button></span>
+        <span style="background:rgba(255,255,255,.15);border-radius:8px;padding:8px 16px;font-size:17px;color:#fff;display:flex;align-items:center;gap:8px">tradition <span style="opacity:.65">傳統</span> <button class="fest-say" onclick="say('tradition',this)" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 9px;font-size:clamp(14px,1.36vw,15px);color:#fff;cursor:pointer;font-family:inherit">🔊</button></span>
+        <span style="background:rgba(255,255,255,.15);border-radius:8px;padding:8px 16px;font-size:17px;color:#fff;display:flex;align-items:center;gap:8px">ceremony <span style="opacity:.65">典禮</span> <button class="fest-say" onclick="say('ceremony',this)" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 9px;font-size:clamp(14px,1.36vw,15px);color:#fff;cursor:pointer;font-family:inherit">🔊</button></span>
+        <span style="background:rgba(255,255,255,.15);border-radius:8px;padding:8px 16px;font-size:17px;color:#fff;display:flex;align-items:center;gap:8px">gather <span style="opacity:.65">聚集</span> <button class="fest-say" onclick="say('gather',this)" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 9px;font-size:clamp(14px,1.36vw,15px);color:#fff;cursor:pointer;font-family:inherit">🔊</button></span>
+        <span style="background:rgba(255,255,255,.15);border-radius:8px;padding:8px 16px;font-size:17px;color:#fff;display:flex;align-items:center;gap:8px">honor <span style="opacity:.65">尊敬；紀念</span> <button class="fest-say" onclick="say('honor',this)" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 9px;font-size:clamp(14px,1.36vw,15px);color:#fff;cursor:pointer;font-family:inherit">🔊</button></span>
+        <span style="background:rgba(255,255,255,.15);border-radius:8px;padding:8px 16px;font-size:17px;color:#fff;display:flex;align-items:center;gap:8px">cultural <span style="opacity:.65">文化的</span> <button class="fest-say" onclick="say('cultural',this)" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 9px;font-size:clamp(14px,1.36vw,15px);color:#fff;cursor:pointer;font-family:inherit">🔊</button></span>
+        <span style="background:rgba(255,255,255,.15);border-radius:8px;padding:8px 16px;font-size:17px;color:#fff;display:flex;align-items:center;gap:8px">feast <span style="opacity:.65">盛宴</span> <button class="fest-say" onclick="say('feast',this)" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 9px;font-size:clamp(14px,1.36vw,15px);color:#fff;cursor:pointer;font-family:inherit">🔊</button></span>
+        <span style="background:rgba(255,255,255,.15);border-radius:8px;padding:8px 16px;font-size:17px;color:#fff;display:flex;align-items:center;gap:8px">ritual <span style="opacity:.65">儀式</span> <button class="fest-say" onclick="say('ritual',this)" style="background:rgba(255,255,255,.2);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:3px 9px;font-size:clamp(14px,1.36vw,15px);color:#fff;cursor:pointer;font-family:inherit">🔊</button></span>
       </div>
     </div>
   </div>

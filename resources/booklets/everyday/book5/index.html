@@ -21,44 +21,44 @@
 <style>
   .pg-band{--b1:#0c4f57;--b2:#0e8a8f;--b3:#16a7a0;color:#fff;padding:56px 0 58px;position:relative;overflow:hidden;}
   .pg-band::before{content:"";position:absolute;top:-120px;right:-100px;width:420px;height:420px;background:radial-gradient(circle,rgba(255,255,255,.10) 0%,transparent 70%);}
-  .pg-band .eyebrow{font-size:14px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#cdeadd;margin-bottom:14px;}
+  .pg-band .eyebrow{font-size:clamp(17px,1.64vw,18px);font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:#cdeadd;margin-bottom:14px;}
   .pg-band h1{font-family:'Playfair Display','PingFang TC',serif;font-size:clamp(32px,5vw,50px);font-weight:600;line-height:1.08;position:relative;z-index:1;}
-  .pg-band .sub{margin-top:16px;font-size:20px;color:#e7f3ee;max-width:66ch;position:relative;z-index:1;}
-  .pg-band .sub-zh{margin-top:8px;font-size:18px;color:#cfe6dd;max-width:60ch;line-height:1.85;position:relative;z-index:1;}
-  .pg-band .breadcrumb{margin-bottom:12px;font-size:14px;color:#a8d5c5;}
+  .pg-band .sub{margin-top:16px;font-size:clamp(22px,2.27vw,25px);color:#e7f3ee;max-width:66ch;position:relative;z-index:1;}
+  .pg-band .sub-zh{margin-top:8px;font-size:clamp(20px,2.09vw,23px);color:#cfe6dd;max-width:60ch;line-height:1.85;position:relative;z-index:1;}
+  .pg-band .breadcrumb{margin-bottom:12px;font-size:clamp(17px,1.64vw,18px);color:#a8d5c5;}
   .pg-band .breadcrumb a{color:#a8d5c5;text-decoration:underline;text-decoration-color:rgba(168,213,197,.4);}
   .pg-band .breadcrumb a:hover{color:#fff;}
   .unit{background:#fff;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow-sm);overflow:hidden;margin-bottom:2rem;}
   .unit-head{display:flex;align-items:center;gap:1rem;padding:1.3rem 1.6rem;background:linear-gradient(120deg,var(--jade-deep),var(--jade));color:#fff;}
-  .unit-head .no{flex:none;width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.16);display:grid;place-items:center;font-family:"Playfair Display","PingFang TC",serif;font-weight:600;font-size:1.2rem;}
-  .unit-head h3{color:#fff;margin:0;font-size:1.4rem;}
-  .unit-dl{margin-left:auto;flex:none;background:rgba(255,255,255,.18);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:.85rem;font-weight:700;white-space:nowrap;transition:background .2s;}
+  .unit-head .no{flex:none;width:46px;height:46px;border-radius:12px;background:rgba(255,255,255,.16);display:grid;place-items:center;font-family:"Playfair Display","PingFang TC",serif;font-weight:600;font-size:clamp(21px,2.18vw,24px);}
+  .unit-head h3{color:#fff;margin:0;font-size:clamp(23px,2.36vw,26px);}
+  .unit-dl{margin-left:auto;flex:none;background:rgba(255,255,255,.18);color:#fff;border-radius:999px;padding:.4rem .9rem;font-size:clamp(15px,1.45vw,16px);font-weight:700;white-space:nowrap;transition:background .2s;}
   .unit-dl:hover{background:rgba(255,255,255,.32);color:#fff;}
   .unit-body{padding:clamp(1.3rem,3vw,2rem);}
-  .spk{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border:0;background:var(--jade-soft);color:var(--jade-deep);width:30px;height:30px;border-radius:50%;font-size:.95rem;vertical-align:middle;transition:background .2s,transform .2s;flex:none;}
+  .spk{display:inline-flex;align-items:center;justify-content:center;cursor:pointer;border:0;background:var(--jade-soft);color:var(--jade-deep);width:30px;height:30px;border-radius:50%;font-size:clamp(17px,1.73vw,19px);vertical-align:middle;transition:background .2s,transform .2s;flex:none;}
   .spk:hover{background:var(--jade);color:#fff;transform:scale(1.1);}
-  .spk.lg{width:38px;height:38px;font-size:1.1rem;}
+  .spk.lg{width:38px;height:38px;font-size:clamp(19px,1.91vw,21px);}
   .spk.on{background:#e6840a;color:#fff;}
   .audio-row{display:flex;align-items:center;gap:.8rem;flex-wrap:wrap;margin:.4rem 0 1.2rem;}
   .audio-row audio{height:38px;}
-  .tr-toggle{background:none;border:1px dashed #c5b89a;color:var(--ink-soft);border-radius:999px;padding:.4rem 1rem;cursor:pointer;font-weight:600;font-size:.9rem;transition:border-color .2s,color .2s;}
+  .tr-toggle{background:none;border:1px dashed #c5b89a;color:var(--ink-soft);border-radius:999px;padding:.4rem 1rem;cursor:pointer;font-weight:600;font-size:clamp(17px,1.64vw,18px);transition:border-color .2s,color .2s;}
   .tr-toggle:hover{border-color:var(--jade);color:var(--jade-deep);}
   .tr-box{margin-top:.7rem;padding:1rem 1.2rem;background:var(--jade-soft);border-radius:12px;color:var(--ink-soft);display:none;line-height:1.8;}
   .tr-box.show{display:block;}
   .vocab-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(215px,1fr));gap:.6rem;}
   .vchip{display:inline-flex;align-items:center;gap:.5rem;background:var(--jade-soft);border:1px solid var(--line);border-radius:12px;padding:.5rem .9rem;justify-content:flex-start;}
   .vchip b{color:var(--ink);}
-  .vchip .pos{color:#9a6a12;font-size:.82rem;}
+  .vchip .pos{color:#9a6a12;font-size:clamp(15px,1.45vw,16px);}
   .vchip .zh{color:var(--ink-soft);}
   .teach-audio{display:grid;gap:.6rem;margin-top:.4rem;}
-  .teach-audio .ta{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;font-size:.92rem;color:var(--ink-soft);}
+  .teach-audio .ta{display:flex;align-items:center;gap:.7rem;flex-wrap:wrap;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
   .teach-audio audio{height:34px;}
   .quiz{border:1px solid var(--line);border-radius:12px;padding:1.1rem 1.3rem;margin-top:.8rem;}
   .quiz .q{font-weight:600;margin-bottom:.7rem;}
   .quiz-opts{display:grid;gap:.5rem;}
-  .quiz-opt{text-align:left;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;cursor:pointer;font-size:1rem;transition:all .15s;display:flex;align-items:center;}
+  .quiz-opt{text-align:left;background:#fff;border:1px solid var(--line);border-radius:10px;padding:.6rem .9rem;cursor:pointer;font-size:clamp(18px,1.82vw,20px);transition:all .15s;display:flex;align-items:center;}
   .quiz-opt:hover{border-color:var(--jade);}
-  .quiz-opt .ql{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:6px;background:var(--jade-soft);color:var(--jade-deep);font-weight:700;font-size:.85rem;margin-right:.6rem;flex:none;}
+  .quiz-opt .ql{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:6px;background:var(--jade-soft);color:var(--jade-deep);font-weight:700;font-size:clamp(15px,1.45vw,16px);margin-right:.6rem;flex:none;}
   .quiz-opts.done .quiz-opt{cursor:default;}
   .quiz-opt.right .ql{background:#3f9e63;color:#fff;}
   .quiz-opt.wrong .ql{background:#cf6b5e;color:#fff;}
@@ -67,21 +67,21 @@
   .rd-photos{display:flex;gap:1rem;flex-wrap:wrap;margin-bottom:1.4rem;}
   .rd-photos img{flex:1 1 240px;min-width:0;max-height:280px;object-fit:cover;border-radius:14px;border:1px solid var(--line);box-shadow:var(--shadow-sm);}
   .passage-block{margin-bottom:1rem;}
-  .rd-para{display:flex;gap:.6rem;align-items:flex-start;font-size:1.16rem;line-height:1.95;margin:0 0 .9rem;color:var(--ink);}
+  .rd-para{display:flex;gap:.6rem;align-items:flex-start;font-size:clamp(20px,2.09vw,23px);line-height:1.95;margin:0 0 .9rem;color:var(--ink);}
   .rd-para .spk{margin-top:.3rem;}
   .qa-list{display:grid;gap:.7rem;}
   .qa{border:1px solid var(--line);border-radius:12px;padding:.9rem 1.2rem;}
   .qa .q{display:flex;gap:.5rem;align-items:flex-start;font-weight:600;margin:0 0 .6rem;}
   .qa .tr-toggle{margin:0;}
-  .sub-head{font-weight:700;font-size:.8rem;letter-spacing:.14em;text-transform:uppercase;color:#9a6a12;margin:1.6rem 0 .6rem;}
-  .gnotes{margin-top:1.2rem;font-size:.95rem;color:var(--ink-soft);line-height:1.7;}
+  .sub-head{font-weight:700;font-size:clamp(14px,1.36vw,15px);letter-spacing:.14em;text-transform:uppercase;color:#9a6a12;margin:1.6rem 0 .6rem;}
+  .gnotes{margin-top:1.2rem;font-size:clamp(17px,1.73vw,19px);color:var(--ink-soft);line-height:1.7;}
   .gnotes p{margin:0 0 .4rem;}
   .turn{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin:.5rem 0;}
   @media(max-width:600px){.turn{grid-template-columns:1fr;}}
   .turn .said{background:var(--jade-soft);border-radius:12px;padding:.8rem 1rem;}
-  .turn .said .who{font-weight:700;color:var(--jade-deep);font-size:.85rem;margin-bottom:.3rem;}
+  .turn .said .who{font-weight:700;color:var(--jade-deep);font-size:clamp(15px,1.45vw,16px);margin-bottom:.3rem;}
   .section{padding:48px 0 64px;}
-  @media(max-width:640px){.unit-head h3{font-size:1.1rem;} .rd-para{font-size:1.05rem;}}
+  @media(max-width:640px){.unit-head h3{font-size:clamp(19px,1.91vw,21px);} .rd-para{font-size:clamp(18px,1.82vw,20px);}}
 </style>
 <link rel="stylesheet" href="/assets/css/motion.css">
 <script>/*MTN-GUARD*/document.documentElement.classList.add('mtn');addEventListener('load',function(){setTimeout(function(){window.__mtn||document.documentElement.classList.remove('mtn')},1)})</script>
@@ -122,7 +122,7 @@
         <p class="passage">Today is a very special day because it is little Jimmy’s first birthday. All of his family has come to <span class="kw">celebrate</span> with him. There is a <span class="kw">beautifully</span> <span class="kw">decorated</span> cake in the middle of the table. Jimmy looks <span class="kw">hungrily</span> at the cake as everyone <span class="kw">claps</span> and sings “Happy Birthday” to him.</p>
         <div class="audio-row">
           <button class="spk lg" data-say="Today is a very special day because it is little Jimmy’s first birthday. All of his family has come to celebrate with him. There is a beautifully decorated cake in the middle of the table. Jimmy looks hungrily at the cake as everyone claps and sings “Happy Birthday” to him." aria-label="朗讀課文">🔊</button>
-          <span class="muted" style="font-size:.9rem">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit01.mp3"></audio>
+          <span class="muted" style="font-size:clamp(17px,1.64vw,18px)">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit01.mp3"></audio>
         </div>
         <button class="tr-toggle" data-target="b05u01-tr">顯示中文翻譯</button>
         <div class="tr-box" id="b05u01-tr">今天是一個非常特別的日子，因為今天是小吉米的一歲生日。所有的家人都與他一同慶祝。在桌子的中間有一個裝飾精美的蛋糕。當每個人都拍手為吉米唱生日快樂歌時，他飢餓似地盯著蛋糕看。</div>
@@ -159,7 +159,7 @@
         <p class="passage">Marty always rides his bike <span class="kw">carelessly</span>. He <span class="kw">daydreams</span> and sings while he rides. One day he is going to have a <span class="kw">serious</span> <span class="kw">accident</span>. This time he luckily <span class="kw">crashed</span> into a wall. Next time it might be a car or truck. He needs to learn the rules of the road.</p>
         <div class="audio-row">
           <button class="spk lg" data-say="Marty always rides his bike carelessly. He daydreams and sings while he rides. One day he is going to have a serious accident. This time he luckily crashed into a wall. Next time it might be a car or truck. He needs to learn the rules of the road." aria-label="朗讀課文">🔊</button>
-          <span class="muted" style="font-size:.9rem">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit02.mp3"></audio>
+          <span class="muted" style="font-size:clamp(17px,1.64vw,18px)">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit02.mp3"></audio>
         </div>
         <button class="tr-toggle" data-target="b05u02-tr">顯示中文翻譯</button>
         <div class="tr-box" id="b05u02-tr">馬帝騎腳踏車總是漫不經心。當他騎車時，他邊胡思亂想邊唱歌。總有一天他會發生嚴重的車禍。這次他很幸運的只是撞到牆壁。下一次，他也許就會撞到車子或是卡車。他需要學習道路交通規則。</div>
@@ -196,7 +196,7 @@
         <p class="passage">Travis loves the smell of the bakery. It makes him <span class="kw">instantly</span> hungry. He quickly grabs a tray and a pair of <span class="kw">tongs</span>. He slowly walks down the <span class="kw">aisle</span> and <span class="kw">stares</span> hungrily at all the baking. There are so many choices that he can’t make up his mind.</p>
         <div class="audio-row">
           <button class="spk lg" data-say="Travis loves the smell of the bakery. It makes him instantly hungry. He quickly grabs a tray and a pair of tongs. He slowly walks down the aisle and stares hungrily at all the baking. There are so many choices that he can’t make up his mind." aria-label="朗讀課文">🔊</button>
-          <span class="muted" style="font-size:.9rem">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit03.mp3"></audio>
+          <span class="muted" style="font-size:clamp(17px,1.64vw,18px)">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit03.mp3"></audio>
         </div>
         <button class="tr-toggle" data-target="b05u03-tr">顯示中文翻譯</button>
         <div class="tr-box" id="b05u03-tr">崔必斯喜歡麵包店的味道，這種味道會讓他立刻變餓。他很快地拿了一個托盤和夾子。他沿著通道緩緩地走著，並且垂涎地看著所有的麵包。因為有太多的選擇了，以致於他拿不定主意要買什麼。</div>
@@ -233,7 +233,7 @@
         <p class="passage">Penelope is filling her <span class="kw">thermos</span> with water before she goes to work. She <span class="kw">pushes</span> down on the blue <span class="kw">handle</span>. The water <span class="kw">pours</span> out of the bottle into her <span class="kw">thermos</span>. Then she puts the <span class="kw">lid</span> back on the <span class="kw">thermos</span>. Now she will have water all day long at work.</p>
         <div class="audio-row">
           <button class="spk lg" data-say="Penelope is filling her thermos with water before she goes to work. She pushes down on the blue handle. The water pours out of the bottle into her thermos. Then she puts the lid back on the thermos. Now she will have water all day long at work." aria-label="朗讀課文">🔊</button>
-          <span class="muted" style="font-size:.9rem">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit04.mp3"></audio>
+          <span class="muted" style="font-size:clamp(17px,1.64vw,18px)">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit04.mp3"></audio>
         </div>
         <button class="tr-toggle" data-target="b05u04-tr">顯示中文翻譯</button>
         <div class="tr-box" id="b05u04-tr">潘娜洛普在上班前將她的保溫瓶裝滿水。她按下出水鈕上藍色的壓板，水就從桶子注入到她的保溫瓶裡。接著她將蓋子蓋回保溫瓶。現在，在她上班時，整天都有水可以喝了。</div>
@@ -270,7 +270,7 @@
         <p class="passage">Luke needs to prepare for his English class. He carefully places a worksheet in the <span class="kw">photocopier</span> and closes the lid. Then he <span class="kw">punches</span> in the number of copies he wants. Once that is done, he pushes the start <span class="kw">button</span>.</p>
         <div class="audio-row">
           <button class="spk lg" data-say="Luke needs to prepare for his English class. He carefully places a worksheet in the photocopier and closes the lid. Then he punches in the number of copies he wants. Once that is done, he pushes the start button." aria-label="朗讀課文">🔊</button>
-          <span class="muted" style="font-size:.9rem">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit05.mp3"></audio>
+          <span class="muted" style="font-size:clamp(17px,1.64vw,18px)">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit05.mp3"></audio>
         </div>
         <button class="tr-toggle" data-target="b05u05-tr">顯示中文翻譯</button>
         <div class="tr-box" id="b05u05-tr">路克需要為他的英語課做準備。他小心地將一張練習題放在影印機上，接著蓋上蓋板。然後，他輸入了他想要影印的數量。這些都完成後，他按了啟動的按鈕。</div>
@@ -307,7 +307,7 @@
         <p class="passage">Laura’s family doesn’t have a <span class="kw">clothesline</span>. <span class="kw">Instead</span>, they use chairs to <span class="kw">air out</span> their blankets in the <span class="kw">driveway</span>. They lay the blankets across the chairs so that they don’t touch the dirty ground. I hope they don’t hang their <span class="kw">underwear</span> outside, too!</p>
         <div class="audio-row">
           <button class="spk lg" data-say="Laura’s family doesn’t have a clothesline. Instead, they use chairs to air out their blankets in the driveway. They lay the blankets across the chairs so that they don’t touch the dirty ground. I hope they don’t hang their underwear outside, too!" aria-label="朗讀課文">🔊</button>
-          <span class="muted" style="font-size:.9rem">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit06.mp3"></audio>
+          <span class="muted" style="font-size:clamp(17px,1.64vw,18px)">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit06.mp3"></audio>
         </div>
         <button class="tr-toggle" data-target="b05u06-tr">顯示中文翻譯</button>
         <div class="tr-box" id="b05u06-tr">蘿拉的家沒有曬衣繩，他們用椅子代替，將被子放在車道上通風。他們將被子鋪在椅子上，如此一來，被子才不會碰到骯髒的地面。我希望他們不會也將內衣褲吊掛在外面。</div>
@@ -344,7 +344,7 @@
         <p class="passage">Little Tim is spending the day on the <span class="kw">seashore</span>. He loves to play in the sand. He <span class="kw">digs</span> holes to see what he can find. Sometimes he finds little <span class="kw">crabs</span>. Sometimes he finds <span class="kw">clams</span>. Maybe someday he will find <span class="kw">treasure</span>.</p>
         <div class="audio-row">
           <button class="spk lg" data-say="Little Tim is spending the day on the seashore. He loves to play in the sand. He digs holes to see what he can find. Sometimes he finds little crabs. Sometimes he finds clams. Maybe someday he will find treasure." aria-label="朗讀課文">🔊</button>
-          <span class="muted" style="font-size:.9rem">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit07.mp3"></audio>
+          <span class="muted" style="font-size:clamp(17px,1.64vw,18px)">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit07.mp3"></audio>
         </div>
         <button class="tr-toggle" data-target="b05u07-tr">顯示中文翻譯</button>
         <div class="tr-box" id="b05u07-tr">小提姆一整天在海邊玩，他喜歡在沙灘上玩沙。他挖洞看看可以找到什麼東西。有時候他發現小螃蟹，有的時候他發現蛤蜊。也許有一天，他將會找到寶藏。</div>
@@ -381,7 +381,7 @@
         <p class="passage">Janice goes to the playground every Sunday. She meets other <span class="kw">neighborhood</span> girls there and they play together. She really likes the <span class="kw">slide</span>. It is fun to climb to the top and <span class="kw">slide</span> down. Janice <span class="kw">giggles</span> happily as she <span class="kw">slides</span> to the <span class="kw">bottom</span>.</p>
         <div class="audio-row">
           <button class="spk lg" data-say="Janice goes to the playground every Sunday. She meets other neighborhood girls there and they play together. She really likes the slide. It is fun to climb to the top and slide down. Janice giggles happily as she slides to the bottom." aria-label="朗讀課文">🔊</button>
-          <span class="muted" style="font-size:.9rem">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit08.mp3"></audio>
+          <span class="muted" style="font-size:clamp(17px,1.64vw,18px)">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit08.mp3"></audio>
         </div>
         <button class="tr-toggle" data-target="b05u08-tr">顯示中文翻譯</button>
         <div class="tr-box" id="b05u08-tr">珍妮絲每個星期日都到遊戲場。在那邊她會遇見住在附近的女孩子，並且和她們一起玩。她真的很喜歡玩溜滑梯。爬到上面再溜下來是很好玩的。當珍妮絲往下溜到底部時，她高興地咯咯笑。</div>
@@ -418,7 +418,7 @@
         <p class="passage">Jillian’s favorite place is the park. She comes here <span class="kw">whenever</span> she wants to be <span class="kw">alone</span>. Then she carefully climbs up the tree in the <span class="kw">middle</span> of the park. No one can <span class="kw">bother</span> her up in the tree. Sometimes she even sleeps up there on a big <span class="kw">limb</span>.</p>
         <div class="audio-row">
           <button class="spk lg" data-say="Jillian’s favorite place is the park. She comes here whenever she wants to be alone. Then she carefully climbs up the tree in the middle of the park. No one can bother her up in the tree. Sometimes she even sleeps up there on a big limb." aria-label="朗讀課文">🔊</button>
-          <span class="muted" style="font-size:.9rem">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit09.mp3"></audio>
+          <span class="muted" style="font-size:clamp(17px,1.64vw,18px)">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit09.mp3"></audio>
         </div>
         <button class="tr-toggle" data-target="b05u09-tr">顯示中文翻譯</button>
         <div class="tr-box" id="b05u09-tr">茱莉安最喜歡的地方是公園。每當她想要獨處時，她就會來到這裡，然後小心翼翼的爬上公園中間的樹。當她在樹上時，沒有人可以打擾她。有時候，她甚至睡在大樹幹上面。</div>
@@ -455,7 +455,7 @@
         <p class="passage">Ruby is playing on the swing <span class="kw">set</span> with her mom. They are having a <span class="kw">contest</span> to see who can go the highest. Ruby <span class="kw">leans</span> back and pushes out her legs on the way <span class="kw">forward</span>. Then she <span class="kw">tucks</span> her legs in on the way back. This makes her go faster and higher.</p>
         <div class="audio-row">
           <button class="spk lg" data-say="Ruby is playing on the swing set with her mom. They are having a contest to see who can go the highest. Ruby leans back and pushes out her legs on the way forward. Then she tucks her legs in on the way back. This makes her go faster and higher." aria-label="朗讀課文">🔊</button>
-          <span class="muted" style="font-size:.9rem">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit10.mp3"></audio>
+          <span class="muted" style="font-size:clamp(17px,1.64vw,18px)">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit10.mp3"></audio>
         </div>
         <button class="tr-toggle" data-target="b05u10-tr">顯示中文翻譯</button>
         <div class="tr-box" id="b05u10-tr">露比和她的媽媽正在玩鞦韆，她們正在比賽看誰能夠盪得最高。在往前盪的時候，露比的身體向後傾斜，並且把雙腳往前伸；然後在往後盪時，她縮回雙腳。這樣可以使她盪得更快更高。</div>
@@ -492,7 +492,7 @@
         <p class="passage">These young ladies are taking a <span class="kw">pottery</span> class. They listen to the teacher’s <span class="kw">directions</span>. Then they watch her <span class="kw">mold</span> the <span class="kw">clay</span>. After that, they can try doing it by themselves. The teacher can show them what to do if anyone has a problem.</p>
         <div class="audio-row">
           <button class="spk lg" data-say="These young ladies are taking a pottery class. They listen to the teacher’s directions. Then they watch her mold the clay. After that, they can try doing it by themselves. The teacher can show them what to do if anyone has a problem." aria-label="朗讀課文">🔊</button>
-          <span class="muted" style="font-size:.9rem">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit11.mp3"></audio>
+          <span class="muted" style="font-size:clamp(17px,1.64vw,18px)">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit11.mp3"></audio>
         </div>
         <button class="tr-toggle" data-target="b05u11-tr">顯示中文翻譯</button>
         <div class="tr-box" id="b05u11-tr">這些年輕的女士們正在上陶藝課。她們聽從老師的指導，然後她們看著她捏塑黏土。之後，她們可以試著自己動手做。如果任何人有問題，老師會為她們示範怎麼做。</div>
@@ -529,7 +529,7 @@
         <p class="passage">A big <span class="kw">watermelon</span> sits on a table covered with newspaper. Kyle sees the <span class="kw">watermelon</span> and <span class="kw">suddenly</span> becomes hungry. He grabs a <span class="kw">slice</span> and begins to eat it. Bits of <span class="kw">watermelon</span> fly everywhere. In no time, the <span class="kw">whole</span> <span class="kw">watermelon</span> is gone. Oh no! He didn’t <span class="kw">spit</span> out the <span class="kw">seeds</span>.</p>
         <div class="audio-row">
           <button class="spk lg" data-say="A big watermelon sits on a table covered with newspaper. Kyle sees the watermelon and suddenly becomes hungry. He grabs a slice and begins to eat it. Bits of watermelon fly everywhere. In no time, the whole watermelon is gone. Oh no! He didn’t spit out the seeds." aria-label="朗讀課文">🔊</button>
-          <span class="muted" style="font-size:.9rem">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit12.mp3"></audio>
+          <span class="muted" style="font-size:clamp(17px,1.64vw,18px)">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit12.mp3"></audio>
         </div>
         <button class="tr-toggle" data-target="b05u12-tr">顯示中文翻譯</button>
         <div class="tr-box" id="b05u12-tr">一顆大西瓜放在舖了報紙的桌子上。凱爾看見西瓜後，突然變得很餓 。他拿了一片西瓜，然後就開始吃。一小塊一小塊的西瓜噴的到處都是。很快地，整顆西瓜就被吃完了。噢，不！他沒有把西瓜籽吐出來！</div>
@@ -566,7 +566,7 @@
         <p class="passage">There are lots of different games to play at the <span class="kw">arcade</span>, but Eugene likes the racing game the best. It is almost like driving a real car. It has a <span class="kw">steering wheel</span>, a <span class="kw">gearshift</span>, a <span class="kw">gas pedal</span> and a <span class="kw">brake</span>. Unlike a real car, this car runs on coins and not on gas.</p>
         <div class="audio-row">
           <button class="spk lg" data-say="There are lots of different games to play at the arcade, but Eugene likes the racing game the best. It is almost like driving a real car. It has a steering wheel, a gearshift, a gas pedal and a brake. Unlike a real car, this car runs on coins and not on gas." aria-label="朗讀課文">🔊</button>
-          <span class="muted" style="font-size:.9rem">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit13.mp3"></audio>
+          <span class="muted" style="font-size:clamp(17px,1.64vw,18px)">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit13.mp3"></audio>
         </div>
         <button class="tr-toggle" data-target="b05u13-tr">顯示中文翻譯</button>
         <div class="tr-box" id="b05u13-tr">遊樂場有很多不同的遊戲可以玩，但是尤金最喜歡玩賽車遊戲。玩這個遊戲跟開真正的汽車幾乎一樣，它有方向盤、變速排檔、油門及煞車。和真正的汽車不一樣的是，這台車的運轉是用硬幣而不是汽油。</div>
@@ -603,7 +603,7 @@
         <p class="passage">Two students are getting ready to race. But this isn’t a <span class="kw">normal</span> race. They have to quickly <span class="kw">roll</span> a <span class="kw">tire</span> across the <span class="kw">finish line</span>. It sounds easy, but it is hard to <span class="kw">roll</span> the <span class="kw">tire</span> <span class="kw">straight</span>. And sometimes the <span class="kw">tire</span> <span class="kw">rolls</span> faster than you can run.</p>
         <div class="audio-row">
           <button class="spk lg" data-say="Two students are getting ready to race. But this isn’t a normal race. They have to quickly roll a tire across the finish line. It sounds easy, but it is hard to roll the tire straight. And sometimes the tire rolls faster than you can run." aria-label="朗讀課文">🔊</button>
-          <span class="muted" style="font-size:.9rem">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit14.mp3"></audio>
+          <span class="muted" style="font-size:clamp(17px,1.64vw,18px)">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit14.mp3"></audio>
         </div>
         <button class="tr-toggle" data-target="b05u14-tr">顯示中文翻譯</button>
         <div class="tr-box" id="b05u14-tr">有兩位學生正在準備比賽，但這不是一般的比賽。他們必須快速地滾動輪胎穿過終點線。聽起來很簡單，但是要讓輪胎筆直地滾動是很困難的。而且有時候，輪胎滾動的速度會比你跑得還要快。</div>
@@ -640,7 +640,7 @@
         <p class="passage">Tina and her friend have come to the <span class="kw">supermarket</span> to buy fresh vegetables. There are so many different vegetables in the <span class="kw">cooler</span>. Some are already <span class="kw">packaged</span> and some you put in a bag yourself. Tina checks out the <span class="kw">mushrooms</span> while her friend looks for a <span class="kw">cabbage</span>.</p>
         <div class="audio-row">
           <button class="spk lg" data-say="Tina and her friend have come to the supermarket to buy fresh vegetables. There are so many different vegetables in the cooler. Some are already packaged and some you put in a bag yourself. Tina checks out the mushrooms while her friend looks for a cabbage." aria-label="朗讀課文">🔊</button>
-          <span class="muted" style="font-size:.9rem">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit15.mp3"></audio>
+          <span class="muted" style="font-size:clamp(17px,1.64vw,18px)">課文朗讀（真人）</span><audio controls preload="none" src="https://github.com/lukelin7429/twrses/releases/download/audio-everyday/Everyday_Book05_Unit15.mp3"></audio>
         </div>
         <button class="tr-toggle" data-target="b05u15-tr">顯示中文翻譯</button>
         <div class="tr-box" id="b05u15-tr">提娜和她的朋友到超市買新鮮的蔬菜。在冷藏櫃裡有很多不同的蔬菜。有些已經包裝好了，而有些則是要你自己拿來放在袋子裡。當提娜的朋友在找高麗菜時，她正看著蘑菇。</div>

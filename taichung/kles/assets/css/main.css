@@ -77,14 +77,14 @@ a:hover{color:var(--sand-deep);}
 .topbar-name small{
   display:block;
   font-family:'PingFang TC',sans-serif;
-  font-size:12.5px;font-weight:500;
+  font-size:clamp(14px,1.36vw,15px);font-weight:500;
   color:var(--ink-soft);margin-top:2px;letter-spacing:.04em;
 }
 .topbar-nav{
   display:flex;gap:22px;flex-wrap:wrap;justify-content:flex-end;
 }
 .topbar-nav a{
-  color:var(--ink);font-size:14.5px;font-weight:500;
+  color:var(--ink);font-size:clamp(17px,1.64vw,18px);font-weight:500;
   letter-spacing:.04em;text-decoration:none;
 }
 .topbar-nav a:hover{color:var(--teal);}
@@ -106,7 +106,7 @@ a:hover{color:var(--sand-deep);}
 .title > .wrap{position:relative;z-index:1;}
 .title__eyebrow{
   display:inline-block;
-  font-size:13.5px;letter-spacing:.28em;
+  font-size:clamp(15px,1.45vw,16px);letter-spacing:.28em;
   color:rgba(255,232,195,.95);font-weight:700;
   text-transform:uppercase;
   margin-bottom:16px;
@@ -160,7 +160,7 @@ section{padding:90px 0;}
 .section-head{text-align:center;margin-bottom:60px;}
 .section-head .eyebrow{
   display:inline-block;
-  color:var(--sand-deep);font-size:14.5px;font-weight:700;
+  color:var(--sand-deep);font-size:clamp(17px,1.64vw,18px);font-weight:700;
   letter-spacing:.22em;text-transform:uppercase;
   margin-bottom:14px;
 }
@@ -205,7 +205,7 @@ section{padding:90px 0;}
   transform:translate(-50%,-50%);
   background:#fff;
   padding:0 14px;
-  font-size:13.5px;
+  font-size:clamp(15px,1.45vw,16px);
   color:var(--ink-soft);
   letter-spacing:.12em;
   text-transform:uppercase;
@@ -228,7 +228,7 @@ section{padding:90px 0;}
 }
 .lineage__label{
   text-align:center;
-  font-size:13px;font-weight:700;
+  font-size:clamp(15px,1.45vw,16px);font-weight:700;
   letter-spacing:.18em;text-transform:uppercase;
   color:var(--teal-deep);
   margin-bottom:24px;
@@ -246,10 +246,10 @@ section{padding:90px 0;}
 }
 .lineage__trunk .name-zh{
   font-family:'PingFang TC',sans-serif;
-  font-size:15px;color:var(--ink-soft);margin-top:4px;
+  font-size:clamp(17px,1.73vw,19px);color:var(--ink-soft);margin-top:4px;
 }
 .lineage__trunk .year{
-  font-size:12px;color:var(--sand-deep);font-weight:700;
+  font-size:clamp(14px,1.36vw,15px);color:var(--sand-deep);font-weight:700;
   letter-spacing:.14em;margin-top:6px;
 }
 .lineage__arrow{
@@ -264,18 +264,18 @@ section{padding:90px 0;}
   color:var(--ink);
 }
 .lineage__branch-step .step-label{
-  font-size:11.5px;font-weight:700;
+  font-size:clamp(13px,1.27vw,14px);font-weight:700;
   letter-spacing:.18em;color:var(--sand-deep);
   margin-bottom:4px;
 }
 .lineage__branch-step .step-text{
   font-family:'Cormorant Garamond',serif;
-  font-size:16px;color:var(--ink);
+  font-size:clamp(18px,1.82vw,20px);color:var(--ink);
   line-height:1.4;
 }
 .lineage__branch-step .step-text small{
   display:block;font-family:'PingFang TC',sans-serif;
-  font-size:13.5px;color:var(--ink-soft);margin-top:2px;
+  font-size:clamp(15px,1.45vw,16px);color:var(--ink-soft);margin-top:2px;
 }
 .lineage__seed{
   background:var(--teal);color:#fff;
@@ -290,7 +290,7 @@ section{padding:90px 0;}
   background:var(--sand);color:#fff;
   width:26px;height:26px;border-radius:99px;
   display:flex;align-items:center;justify-content:center;
-  font-size:14px;
+  font-size:clamp(17px,1.64vw,18px);
 }
 .lineage__seed .name{
   font-family:'Cormorant Garamond',serif;
@@ -299,22 +299,22 @@ section{padding:90px 0;}
 }
 .lineage__seed .name-zh{
   font-family:'PingFang TC',sans-serif;
-  font-size:16px;margin-top:4px;
+  font-size:clamp(18px,1.82vw,20px);margin-top:4px;
   color:rgba(255,255,255,.92);
 }
 .lineage__seed .year{
-  font-size:12.5px;color:rgba(255,255,255,.85);font-weight:700;
+  font-size:clamp(14px,1.36vw,15px);color:rgba(255,255,255,.85);font-weight:700;
   letter-spacing:.14em;margin-top:6px;
 }
 .lineage__caption{
   margin-top:20px;text-align:center;
   font-family:'Cormorant Garamond',serif;font-style:italic;
-  font-size:15.5px;color:var(--ink-soft);line-height:1.6;
+  font-size:clamp(17px,1.73vw,19px);color:var(--ink-soft);line-height:1.6;
 }
 .lineage__caption .zh{
   display:block;font-style:normal;
   font-family:'PingFang TC',sans-serif;
-  font-size:14px;margin-top:4px;
+  font-size:clamp(17px,1.64vw,18px);margin-top:4px;
 }
 
 
@@ -395,7 +395,7 @@ section{padding:90px 0;}
   width:100%;height:100%;object-fit:cover;object-position:center top;
 }
 .principal-text .role{
-  color:var(--sand-deep);font-size:14px;font-weight:700;
+  color:var(--sand-deep);font-size:clamp(17px,1.64vw,18px);font-weight:700;
   letter-spacing:.2em;text-transform:uppercase;
   margin-bottom:10px;
 }
@@ -411,7 +411,7 @@ section{padding:90px 0;}
   font-weight:500;margin-top:6px;
 }
 .principal-text .since{
-  font-size:14.5px;color:var(--ink-soft);
+  font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);
   font-style:italic;margin-top:8px;
 }
 .principal-text blockquote{
@@ -436,7 +436,7 @@ section{padding:90px 0;}
   display:inline-flex;align-items:center;gap:8px;
   padding:11px 22px;border:1.5px solid var(--teal);
   border-radius:99px;color:var(--teal-deep);
-  font-weight:600;font-size:15px;letter-spacing:.04em;
+  font-weight:600;font-size:clamp(17px,1.73vw,19px);letter-spacing:.04em;
   transition:background .2s,color .2s;
 }
 .principal-cta:hover{background:var(--teal);color:#fff;}
@@ -482,7 +482,7 @@ section{padding:90px 0;}
 .life-card__body{padding:26px 28px 30px;}
 .life-card .tag{
   display:inline-block;
-  font-size:13px;letter-spacing:.14em;text-transform:uppercase;
+  font-size:clamp(15px,1.45vw,16px);letter-spacing:.14em;text-transform:uppercase;
   color:var(--sand-deep);font-weight:700;
   margin-bottom:8px;
 }
@@ -513,7 +513,7 @@ section{padding:90px 0;}
   padding:14px 28px;
   background:var(--teal);
   color:#fff;border-radius:99px;
-  font-weight:600;font-size:16px;letter-spacing:.04em;
+  font-weight:600;font-size:clamp(18px,1.82vw,20px);letter-spacing:.04em;
   transition:background .2s,transform .2s;
 }
 .life-cta-link:hover{background:var(--teal-deep);color:#fff;transform:translateY(-2px);}
@@ -546,7 +546,7 @@ section{padding:90px 0;}
 }
 .contact dl{display:grid;gap:18px;}
 .contact dt{
-  font-size:13.5px;letter-spacing:.18em;text-transform:uppercase;
+  font-size:clamp(15px,1.45vw,16px);letter-spacing:.18em;text-transform:uppercase;
   color:#ffe8c3;font-weight:700;
   margin-bottom:4px;
 }
@@ -562,7 +562,7 @@ section{padding:90px 0;}
 /* ============ Footer ============ */
 footer{
   background:#0a1f23;color:rgba(255,255,255,.62);
-  padding:36px 0;font-size:15px;
+  padding:36px 0;font-size:clamp(17px,1.73vw,19px);
   border-top:1px solid rgba(255,255,255,.08);
 }
 footer .wrap{
@@ -590,7 +590,7 @@ footer .partner a:hover{border-bottom-color:#ffe8c3;}
 .page-hero--gate-left,.page-hero--gate-center,.page-hero--gate-right{}
 .page-hero .eyebrow{
   display:inline-block;
-  font-size:13px;letter-spacing:.24em;text-transform:uppercase;
+  font-size:clamp(15px,1.45vw,16px);letter-spacing:.24em;text-transform:uppercase;
   color:rgba(255,232,195,.95);font-weight:700;
   margin-bottom:14px;
   text-shadow:0 1px 3px rgba(0,0,0,.55),0 2px 12px rgba(0,0,0,.4);
@@ -688,7 +688,7 @@ footer .partner a:hover{border-bottom-color:#ffe8c3;}
 .playlist-head{margin-bottom:30px;}
 .playlist-head .eyebrow{
   display:inline-block;
-  color:var(--sand-deep);font-size:13.5px;font-weight:700;
+  color:var(--sand-deep);font-size:clamp(15px,1.45vw,16px);font-weight:700;
   letter-spacing:.22em;text-transform:uppercase;
   margin-bottom:10px;
 }
@@ -728,12 +728,12 @@ footer .partner a:hover{border-bottom-color:#ffe8c3;}
 .playlist-meta{
   display:flex;flex-wrap:wrap;gap:18px;
   margin-top:18px;
-  font-size:14.5px;color:var(--ink-soft);
+  font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);
 }
 .playlist-meta .tag{
   background:var(--sand-soft);color:var(--sand-deep);
   padding:4px 12px;border-radius:99px;
-  font-size:13px;font-weight:600;letter-spacing:.04em;
+  font-size:clamp(15px,1.45vw,16px);font-weight:600;letter-spacing:.04em;
 }
 
 
@@ -755,7 +755,7 @@ footer .partner a:hover{border-bottom-color:#ffe8c3;}
 .curriculum-card:nth-child(2){border-top-color:var(--sand);}
 .curriculum-card:nth-child(3){border-top-color:var(--teal-deep);}
 .curriculum-card .grade{
-  font-size:12.5px;font-weight:700;
+  font-size:clamp(14px,1.36vw,15px);font-weight:700;
   letter-spacing:.18em;text-transform:uppercase;
   color:var(--sand-deep);
   margin-bottom:8px;
@@ -767,7 +767,7 @@ footer .partner a:hover{border-bottom-color:#ffe8c3;}
 }
 .curriculum-card h4 .zh{
   display:block;font-family:'PingFang TC',sans-serif;
-  font-size:16px;color:var(--ink-soft);
+  font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);
   font-weight:500;margin-top:2px;
 }
 .curriculum-card .periods{
@@ -837,7 +837,7 @@ footer .partner a:hover{border-bottom-color:#ffe8c3;}
   border-radius:10px;
 }
 .station-body .phrases .label{
-  font-size:11.5px;font-weight:700;
+  font-size:clamp(13px,1.27vw,14px);font-weight:700;
   letter-spacing:.18em;text-transform:uppercase;
   color:var(--teal-deep);margin-bottom:8px;
 }
@@ -850,7 +850,7 @@ footer .partner a:hover{border-bottom-color:#ffe8c3;}
 }
 .station-body .phrases li .zh{
   display:block;font-family:'PingFang TC',sans-serif;
-  font-size:16px;color:var(--ink-soft);margin-top:2px;
+  font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);margin-top:2px;
 }
 
 
@@ -875,7 +875,7 @@ footer .partner a:hover{border-bottom-color:#ffe8c3;}
   width:100%;height:100%;object-fit:cover;object-position:center top;
 }
 .principal-portrait .text .role{
-  color:var(--sand-deep);font-size:14px;font-weight:700;
+  color:var(--sand-deep);font-size:clamp(17px,1.64vw,18px);font-weight:700;
   letter-spacing:.2em;text-transform:uppercase;
   margin-bottom:10px;
 }
@@ -961,7 +961,7 @@ footer .partner a:hover{border-bottom-color:#ffe8c3;}
 .history-table th{
   background:var(--teal-soft);
   color:var(--teal-deep);
-  font-weight:700;font-size:13.5px;
+  font-weight:700;font-size:clamp(15px,1.45vw,16px);
   letter-spacing:.14em;text-transform:uppercase;
 }
 .history-table td.year{
@@ -1008,7 +1008,7 @@ footer .partner a:hover{border-bottom-color:#ffe8c3;}
 .explore-card p{font-size:18px;color:var(--ink);line-height:1.65;margin-top:14px;}
 .explore-card .zh-mini{
   font-family:'PingFang TC',sans-serif;
-  font-size:16px;color:var(--ink-soft);line-height:1.75;
+  font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.75;
   margin-top:10px;padding-top:10px;border-top:1px dashed var(--line);
 }
 .explore-card__go{
@@ -1043,7 +1043,7 @@ footer .partner a:hover{border-bottom-color:#ffe8c3;}
 @media (max-width:560px){
   .topbar-inner{flex-direction:column;align-items:flex-start;gap:10px;}
   .topbar-nav{gap:14px;justify-content:flex-start;}
-  .topbar-nav a{font-size:13.5px;}
+  .topbar-nav a{font-size:clamp(15px,1.45vw,16px);}
 }
 
 
@@ -1080,14 +1080,14 @@ footer .partner a:hover{border-bottom-color:#ffe8c3;}
   text-shadow:0 2px 8px rgba(0,0,0,.4);
 }
 .xchg__media-sub{
-  font-size:13px;font-weight:700;letter-spacing:.22em;text-transform:uppercase;
+  font-size:clamp(15px,1.45vw,16px);font-weight:700;letter-spacing:.22em;text-transform:uppercase;
   color:rgba(255,236,205,.95);
 }
 .xchg__body{padding:42px 32px;}
 @media (min-width:860px){ .xchg__body{padding:56px 50px;} }
 .xchg__eyebrow{
   display:inline-block;color:var(--sand-deep);
-  font-size:14px;font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin-bottom:12px;
+  font-size:clamp(17px,1.64vw,18px);font-weight:700;letter-spacing:.2em;text-transform:uppercase;margin-bottom:12px;
 }
 .xchg__title{
   font-family:'Cormorant Garamond','PingFang TC',serif;
@@ -1101,7 +1101,7 @@ footer .partner a:hover{border-bottom-color:#ffe8c3;}
 .xchg__desc-zh{font-size:18px;color:var(--ink-soft);line-height:1.85;margin-top:14px;}
 .xchg__lessons{display:flex;flex-wrap:wrap;gap:10px;margin-top:24px;}
 .xchg__chip{
-  font-size:15.5px;font-weight:700;padding:8px 16px;border-radius:99px;
+  font-size:clamp(17px,1.73vw,19px);font-weight:700;padding:8px 16px;border-radius:99px;
   background:var(--teal-soft);color:var(--teal-deep);
 }
 .xchg__chip--soon{background:var(--sand-soft);color:var(--sand-deep);}
