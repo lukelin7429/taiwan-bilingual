@@ -39,6 +39,18 @@
   .lmk-item p{margin-top:10px;font-size:clamp(18px,1.82vw,20px);color:var(--ink-soft);line-height:1.72;}
   .lmk-item strong{color:var(--ink);font-weight:700;}
 
+  /* landmark photos — kept in the page so a cached stylesheet can never leave them unstyled */
+  .lmk-item.has-ph{padding-top:0;overflow:hidden;}
+  .lmk-ph{display:block;margin:0 -26px 20px;aspect-ratio:16/9;overflow:hidden;background:var(--cc-soft,#eaeff5);}
+  .lmk-ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .lmk-item.has-ph:hover .lmk-ph img{transform:scale(1.05);}
+  @media(prefers-reduced-motion:reduce){.lmk-ph img{transition:none;}.lmk-item.has-ph:hover .lmk-ph img{transform:none;}}
+  .ph-credits{margin-top:32px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--cc-deep,#274b73);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
+
   .ppl{display:grid;grid-template-columns:1fr;gap:18px;}
   @media(min-width:760px){.ppl{grid-template-columns:1fr 1fr;}}
   .ppl-card{background:var(--cc-soft,#eaeff5);border-radius:16px;padding:24px 26px;}
@@ -122,47 +134,73 @@
   <div class="wrap">
     <div class="sec-head"><div class="lbl">Landmarks &amp; Sights · 名勝景點</div><h2>What to see in New Taipei</h2></div>
     <div class="lmk cc-north">
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/new-taipei/jiufen.webp" alt="Red lanterns glowing above a busy evening street in Jiufen" width="1120" height="630" loading="lazy"></span>
         <h3>Jiufen Old Street<span class="zh">九份老街</span><button class="say sm" data-say="Jiufen Old Street" aria-label="Hear">🔊</button></h3>
         <p>A former <strong>gold-mining town</strong> climbing a steep hillside above the northeast coast, famous for narrow stone alleys, red-lantern-lit teahouses and sweeping ocean views. Gold was found here in the 1890s; the town boomed, fell quiet, then was reborn as a nostalgic favorite.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/new-taipei/pingxi-sky-lanterns.webp" alt="Dozens of glowing sky lanterns rising into the evening sky in Pingxi" width="1120" height="630" loading="lazy"></span>
         <h3>Shifen &amp; the Pingxi Sky Lanterns<span class="zh">十分・平溪天燈</span><button class="say sm" data-say="Shifen and the Pingxi sky lanterns" aria-label="Hear">🔊</button></h3>
         <p>In the old coal-mining Pingxi valley, visitors write wishes on paper <strong>sky lanterns</strong> and release them glowing into the sky. Nearby, Shifen Waterfall is a roughly 40-metre-wide curtain of water often called Taiwan's most beautiful.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/new-taipei/yehliu-queens-head.webp" alt="The Queen&#x27;s Head rock at Yehliu Geopark" width="1120" height="630" loading="lazy"></span>
         <h3>Yehliu Geopark<span class="zh">野柳地質公園</span><button class="say sm" data-say="Yehliu Geopark" aria-label="Hear">🔊</button></h3>
         <p>A slender cape in Wanli where 4,000 years of erosion have sculpted bizarre mushroom and candle rocks. Its star is the <strong>Queen's Head (女王頭)</strong>, an 8-metre formation with a regal profile — though its slender neck erodes 1–2 cm a year and may one day collapse.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/new-taipei/fort-san-domingo.webp" alt="The red walls of Fort San Domingo among green trees" width="1120" height="630" loading="lazy"></span>
         <h3>Tamsui &amp; Fort San Domingo<span class="zh">淡水與紅毛城</span><button class="say sm" data-say="Tamsui and Fort San Domingo" aria-label="Hear">🔊</button></h3>
         <p>Tamsui's riverside is famous for golden <strong>sunsets</strong> over the water. Crowning the hill is Fort San Domingo, the "Red Fort" (紅毛城) — a Dutch-built fortress of 1644 later leased by the British as a consulate, its red walls and elegant residence still standing.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/new-taipei/lovers-bridge.webp" alt="Lover&#x27;s Bridge lit up at dusk above the boats at Fisherman&#x27;s Wharf" width="1120" height="630" loading="lazy"></span>
         <h3>Fisherman's Wharf &amp; Lover's Bridge<span class="zh">淡水漁人碼頭・情人橋</span><button class="say sm" data-say="Fisherman's Wharf and Lover's Bridge" aria-label="Hear">🔊</button></h3>
         <p>At the mouth of the Tamsui River, this harbor promenade is a favorite sunset spot. Its landmark is the white, sail-shaped <strong>Lover's Bridge</strong>, a curving pedestrian bridge that lights up beautifully at dusk.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/new-taipei/sanxia-old-street.webp" alt="Red-brick shophouses on both sides of Sanxia Old Street" width="1120" height="630" loading="lazy"></span>
         <h3>Sanxia Old Street &amp; Zushi Temple<span class="zh">三峽老街・清水祖師廟</span><button class="say sm" data-say="Sanxia Old Street and Qingshui Zushi Temple" aria-label="Hear">🔊</button></h3>
         <p>A 260-metre row of red-brick Japanese-era shophouses — northern Taiwan's best-preserved old street. At one end stands the <strong>Qingshui Zushi Temple</strong>, rebuilt after WWII under artist Li Mei-shu with carving so fine it's nicknamed the "Hall of Eastern Art."</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/new-taipei/yingge-old-street.webp" alt="A red-brick building with arches on Yingge Ceramics Old Street" width="1120" height="630" loading="lazy"></span>
         <h3>Yingge Ceramics Old Street<span class="zh">鶯歌陶瓷老街</span><button class="say sm" data-say="Yingge Ceramics Old Street" aria-label="Hear">🔊</button></h3>
         <p>Taiwan's <strong>pottery capital</strong>, with over 200 years of ceramics history thanks to fine local clay and the old river trade route. The old street is lined with kilns turned into studios and shops, alongside the Yingge Ceramics Museum.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/new-taipei/wulai.webp" alt="Buildings above a green river in the mountain town of Wulai" width="1120" height="630" loading="lazy"></span>
         <h3>Wulai Hot Springs &amp; Atayal Culture<span class="zh">烏來溫泉與泰雅族</span><button class="say sm" data-say="Wulai Hot Springs and Atayal culture" aria-label="Hear">🔊</button></h3>
         <p>A mountain township at New Taipei's southern edge and homeland of the <strong>Atayal (泰雅) people</strong>. Its name comes from the Atayal word for hot springs, and its clear, odorless thermal water is renowned; the roughly 80-metre Wulai Waterfall and cable car are highlights.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/new-taipei/jinguashi.webp" alt="A lit Japanese-style wooden house at dusk in the Gold Museum park, Jinguashi" width="1120" height="630" loading="lazy"></span>
         <h3>Jinguashi Gold Museum<span class="zh">金瓜石黃金博物館</span><button class="say sm" data-say="The Jinguashi Gold Museum" aria-label="Hear">🔊</button></h3>
         <p>Set among preserved Japanese colonial houses and a Shinto shrine, this museum tells the story of Jinguashi, once one of <strong>Asia's most productive gold mines</strong>. A highlight is a giant 220-kilogram gold bar visitors can touch, plus a real mining tunnel to walk through.</p>
       </div>
-      <div class="lmk-item">
+      <div class="lmk-item has-ph">
+        <span class="lmk-ph"><img src="/assets/img/counties/new-taipei/bitou-cape.webp" alt="A green headland and walking trail above the sea at Bitou Cape" width="1120" height="630" loading="lazy"></span>
         <h3>Bitou Cape &amp; Longdong<span class="zh">鼻頭角・龍洞</span><button class="say sm" data-say="Bitou Cape and Longdong" aria-label="Hear">🔊</button></h3>
         <p>On the rugged northeast coast, Bitou Cape offers dramatic <strong>sea-cliff hiking trails</strong> with wide ocean views, while neighboring Longdong ("Dragon Cave") has Taiwan's largest sea-cliff rock-climbing area and clear waters for snorkeling.</p>
       </div>
     </div>
+    <details class="ph-credits">
+      <summary>Photo credits · 照片出處</summary>
+      <p>Photos are cropped to fit. 照片經裁切。</p>
+      <ul>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Busy_Evening_(232804245).jpeg">Jiufen Old Street</a> · Ski · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%B9%B3%E6%BA%AA%E5%A4%A9%E7%87%88%E7%AF%801_%E9%84%AD%E6%83%A0%E9%9C%99.jpg">Shifen &amp; the Pingxi Sky Lanterns</a> · Vickie399 鄭惠霙 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E5%8F%B0%E6%B9%BE_%E9%87%8E%E6%9F%B3%E5%9C%B0%E8%B4%A8%E5%85%AC%E5%9B%AD_%E5%A5%B3%E7%8E%8B%E5%A4%B4_-_panoramio.jpg">Yehliu Geopark</a> · Nyx Ning · <a href="https://creativecommons.org/licenses/by-sa/3.0">CC BY-SA 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E7%B4%85%E6%AF%9B%E5%9F%8E%E4%B9%8B%E7%BE%8E.jpg">Tamsui &amp; Fort San Domingo</a> · Sdfery · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Lover_Bridge_of_Tamsui_at_Dusk_20211214.jpg">Fisherman's Wharf &amp; Lover's Bridge</a> · Ken Marshall · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Sanxia_Old_Street_%E4%B8%89%E5%B3%BD%E6%B0%91%E6%AC%8A%E8%80%81%E8%A1%97_-_panoramio.jpg">Sanxia Old Street &amp; Zushi Temple</a> · lienyuan lee · <a href="https://creativecommons.org/licenses/by/3.0">CC BY 3.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:IMG_14%E9%B6%AF%E6%AD%8C%E9%99%B6%E7%93%B7%E8%80%81%E8%A1%97.jpg">Yingge Ceramics Old Street</a> · 風尚旅行家 · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Tonghou_River_in_Wulai.jpg">Wulai Hot Springs &amp; Atayal Culture</a> · m-louis · <a href="https://creativecommons.org/licenses/by-sa/2.0">CC BY-SA 2.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:%E9%87%91%E7%93%9C%E7%9F%B3%E5%A4%AA%E5%AD%90%E8%B3%93%E9%A4%A8%E4%B8%80%E6%99%AF.jpg">Jinguashi Gold Museum</a> · JinBoTwn · <a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a></li>
+        <li><a href="https://commons.wikimedia.org/wiki/File:Military_radar_station_on_top_of_a_hill_seen_from_the_trail_in_Bitou_Cape_Park.jpg">Bitou Cape &amp; Longdong</a> · xiangyang17 · <a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a></li>
+      </ul>
+    </details>
   </div>
 </section>
 
