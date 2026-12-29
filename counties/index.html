@@ -67,6 +67,24 @@
   .imap-legend i{width:14px;height:14px;border-radius:4px;display:inline-block;}
   .lg-n{background:#a9c2dd;} .lg-c{background:#9ed0b6;} .lg-s{background:#e6cd96;} .lg-e{background:#9ccfd9;}
   .imap-hint{margin-top:14px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+
+  /* landmark photo on top of each county card. Kept in the page, not county.css, so a
+  cached stylesheet can never leave the photos unstyled (stretched). */
+  .ccard.photo{padding:0 0 22px;border-left:1px solid var(--line);box-shadow:var(--shadow-sm);}
+  .ccard.photo:hover{border-color:var(--cc);box-shadow:var(--shadow);}
+  .ccard.photo::before,.ccard.photo::after{display:none;}
+  .ccard .ph{position:relative;display:block;aspect-ratio:3/2;overflow:hidden;background:var(--cc-soft,var(--jade-soft));margin-bottom:20px;}
+  .ccard .ph img{display:block;width:100%;height:100%;object-fit:cover;transition:transform .6s cubic-bezier(.2,.7,.2,1);}
+  .ccard:hover .ph img{transform:scale(1.05);}
+  .ccard .ph .cap{position:absolute;left:12px;bottom:12px;max-width:calc(100% - 24px);display:flex;flex-wrap:wrap;gap:0 8px;
+  background:rgba(255,255,255,.94);color:var(--ink);font-size:clamp(17px,1.64vw,18px);font-weight:700;line-height:1.35;padding:6px 13px;border-radius:10px;}
+  .ccard .ph .cap span{font-weight:500;color:var(--ink-soft);}
+  .ccard.photo>:not(.ph){margin-left:24px;margin-right:24px;}
+  .ph-credits{margin-top:44px;font-size:clamp(17px,1.64vw,18px);color:var(--ink-soft);}
+  .ph-credits summary{cursor:pointer;font-weight:600;color:var(--jade-deep);}
+  .ph-credits p{margin:10px 0;}
+  .ph-credits ul{list-style:none;padding:0;display:grid;gap:6px 28px;grid-template-columns:repeat(auto-fit,minmax(min(100%,420px),1fr));}
+  .ph-credits a{text-decoration:underline;}
 </style>
 
 <header class="pg-band">
@@ -128,43 +146,43 @@
   <div class="wrap">
     <div class="cgroup-head"><span class="cgroup-en">Northern Taiwan</span><span class="cgroup-zh">北部</span></div>
     <div class="cgrid">
-      <a class="ccard cc-north" href="/counties/keelung/">
+      <a class="ccard photo cc-north" href="/counties/keelung/">
         <span class="ph"><img src="/assets/img/counties/keelung.webp" alt="Zhengbin Fishing Harbor 正濱漁港彩色屋" width="960" height="640" loading="lazy"><span class="cap">Zhengbin Fishing Harbor<span lang="zh-Hant">正濱漁港</span></span></span>
         <div class="nm"><h3>Keelung</h3><span class="zh">基隆市</span></div>
         <p>A rain-loving port city wrapped by mountains and sea, where Taiwan&#x27;s busiest harbour meets a world-famous night market.</p>
         <span class="go">Explore Keelung <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-north" href="/counties/taipei/">
+      <a class="ccard photo cc-north" href="/counties/taipei/">
         <span class="ph"><img src="/assets/img/counties/taipei.webp" alt="Taipei 101 台北 101" width="960" height="640" loading="lazy"><span class="cap">Taipei 101<span lang="zh-Hant">台北 101</span></span></span>
         <div class="nm"><h3>Taipei</h3><span class="zh">臺北市</span></div>
         <p>Taiwan&#x27;s bustling capital, where a record-setting skyscraper, grand museums and lively night markets blend modern energy with deep tradition.</p>
         <span class="go">Explore Taipei <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-north" href="/counties/new-taipei/">
+      <a class="ccard photo cc-north" href="/counties/new-taipei/">
         <span class="ph"><img src="/assets/img/counties/new-taipei.webp" alt="Jiufen 九份" width="960" height="640" loading="lazy"><span class="cap">Jiufen<span lang="zh-Hant">九份</span></span></span>
         <div class="nm"><h3>New Taipei</h3><span class="zh">新北市</span></div>
         <p>The great city ring around Taipei — mountain old streets, sky lanterns, sea cliffs and riverside towns.</p>
         <span class="go">Explore New Taipei <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-north" href="/counties/taoyuan/">
+      <a class="ccard photo cc-north" href="/counties/taoyuan/">
         <span class="ph"><img src="/assets/img/counties/taoyuan.webp" alt="Daxi Bridge 大溪橋" width="960" height="640" loading="lazy"><span class="cap">Daxi Bridge<span lang="zh-Hant">大溪橋</span></span></span>
         <div class="nm"><h3>Taoyuan</h3><span class="zh">桃園市</span></div>
         <p>Northern Taiwan&#x27;s gateway city, where the main international airport meets old-town wood-craft streets and mountain lakes.</p>
         <span class="go">Explore Taoyuan <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-north" href="/counties/hsinchu-county/">
+      <a class="ccard photo cc-north" href="/counties/hsinchu-county/">
         <span class="ph"><img src="/assets/img/counties/hsinchu-county.webp" alt="Smangus 司馬庫斯" width="960" height="640" loading="lazy"><span class="cap">Smangus<span lang="zh-Hant">司馬庫斯</span></span></span>
         <div class="nm"><h3>Hsinchu County</h3><span class="zh">新竹縣</span></div>
         <p>A green, hilly county that is one of Taiwan&#x27;s strongest heartlands of Hakka culture, with old streets, tea and mountain railways.</p>
         <span class="go">Explore Hsinchu County <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-north" href="/counties/hsinchu-city/">
+      <a class="ccard photo cc-north" href="/counties/hsinchu-city/">
         <span class="ph"><img src="/assets/img/counties/hsinchu-city.webp" alt="Hsinchu Station 新竹車站" width="960" height="640" loading="lazy"><span class="cap">Hsinchu Station<span lang="zh-Hant">新竹車站</span></span></span>
         <div class="nm"><h3>Hsinchu City</h3><span class="zh">新竹市</span></div>
         <p>Taiwan&#x27;s high-tech capital, where the famous Science Park sits beside a centuries-old temple market loved for its street food.</p>
         <span class="go">Explore Hsinchu City <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-north" href="/counties/miaoli/">
+      <a class="ccard photo cc-north" href="/counties/miaoli/">
         <span class="ph"><img src="/assets/img/counties/miaoli.webp" alt="Longteng Bridge 龍騰斷橋" width="960" height="640" loading="lazy"><span class="cap">Longteng Bridge<span lang="zh-Hant">龍騰斷橋</span></span></span>
         <div class="nm"><h3>Miaoli</h3><span class="zh">苗栗縣</span></div>
         <p>A mountain-and-strawberry county at the heart of Hakka Taiwan, famous for wood carving, hot springs and snowy tung blossoms.</p>
@@ -173,25 +191,25 @@
     </div>
     <div class="cgroup-head"><span class="cgroup-en">Central Taiwan</span><span class="cgroup-zh">中部</span></div>
     <div class="cgrid">
-      <a class="ccard cc-central" href="/counties/taichung/">
+      <a class="ccard photo cc-central" href="/counties/taichung/">
         <span class="ph"><img src="/assets/img/counties/taichung.webp" alt="Gaomei Wetlands 高美濕地" width="960" height="640" loading="lazy"><span class="cap">Gaomei Wetlands<span lang="zh-Hant">高美濕地</span></span></span>
         <div class="nm"><h3>Taichung</h3><span class="zh">臺中市</span></div>
         <p>Central Taiwan&#x27;s metropolis and the birthplace of bubble tea, with a sculptural opera house, a windmill-lined sunset coast and the island&#x27;s greatest Mazu pilgrimage.</p>
         <span class="go">Explore Taichung <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-central" href="/counties/changhua/">
+      <a class="ccard photo cc-central" href="/counties/changhua/">
         <span class="ph"><img src="/assets/img/counties/changhua.webp" alt="Lukang Old Street 鹿港老街" width="960" height="640" loading="lazy"><span class="cap">Lukang Old Street<span lang="zh-Hant">鹿港老街</span></span></span>
         <div class="nm"><h3>Changhua</h3><span class="zh">彰化縣</span></div>
         <p>Taiwan&#x27;s rice barn and a living museum of temple towns — frozen-in-time Lukang, a giant hilltop Great Buddha and the home of the bawan meatball.</p>
         <span class="go">Explore Changhua <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-central" href="/counties/nantou/">
+      <a class="ccard photo cc-central" href="/counties/nantou/">
         <span class="ph"><img src="/assets/img/counties/nantou.webp" alt="Sun Moon Lake 日月潭" width="960" height="640" loading="lazy"><span class="cap">Sun Moon Lake<span lang="zh-Hant">日月潭</span></span></span>
         <div class="nm"><h3>Nantou</h3><span class="zh">南投縣</span></div>
         <p>Taiwan&#x27;s only landlocked county — misty mountains, alpine meadows and a shimmering lake at the island&#x27;s very centre.</p>
         <span class="go">Explore Nantou <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-central" href="/counties/yunlin/">
+      <a class="ccard photo cc-central" href="/counties/yunlin/">
         <span class="ph"><img src="/assets/img/counties/yunlin.webp" alt="Beigang Chaotian Temple 北港朝天宮" width="960" height="640" loading="lazy"><span class="cap">Beigang Chaotian Temple<span lang="zh-Hant">北港朝天宮</span></span></span>
         <div class="nm"><h3>Yunlin</h3><span class="zh">雲林縣</span></div>
         <p>Taiwan&#x27;s farming county — a sunny patchwork of rice fields and coffee hills that feeds the island and keeps its folk arts alive.</p>
@@ -200,31 +218,31 @@
     </div>
     <div class="cgroup-head"><span class="cgroup-en">Southern Taiwan</span><span class="cgroup-zh">南部</span></div>
     <div class="cgrid">
-      <a class="ccard cc-south" href="/counties/chiayi/">
+      <a class="ccard photo cc-south" href="/counties/chiayi/">
         <span class="ph"><img src="/assets/img/counties/chiayi.webp" alt="Alishan Forest Railway 阿里山森林鐵路" width="960" height="640" loading="lazy"><span class="cap">Alishan Forest Railway<span lang="zh-Hant">阿里山森林鐵路</span></span></span>
         <div class="nm"><h3>Chiayi County</h3><span class="zh">嘉義縣</span></div>
         <p>From Alishan&#x27;s sunrise and sea of clouds to high-mountain tea, the oyster coast at Dongshi and the Palace Museum&#x27;s Southern Branch.</p>
         <span class="go">Explore Chiayi County <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-south" href="/counties/chiayi-city/">
+      <a class="ccard photo cc-south" href="/counties/chiayi-city/">
         <span class="ph"><img src="/assets/img/counties/chiayi-city.webp" alt="Hinoki Village 檜意森活村" width="960" height="640" loading="lazy"><span class="cap">Hinoki Village<span lang="zh-Hant">檜意森活村</span></span></span>
         <div class="nm"><h3>Chiayi City</h3><span class="zh">嘉義市</span></div>
         <p>A warm, walkable city where Japanese-era cypress houses, a baseball legend and the Tropic of Cancer all meet over a bowl of turkey rice.</p>
         <span class="go">Explore Chiayi City <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-south" href="/counties/tainan/">
+      <a class="ccard photo cc-south" href="/counties/tainan/">
         <span class="ph"><img src="/assets/img/counties/tainan.webp" alt="Chihkan Tower 赤崁樓" width="960" height="640" loading="lazy"><span class="cap">Chihkan Tower<span lang="zh-Hant">赤崁樓</span></span></span>
         <div class="nm"><h3>Tainan</h3><span class="zh">臺南市</span></div>
         <p>Taiwan&#x27;s oldest city and former capital, where 400 years of history live on in ancient forts, hundreds of temples and legendary street food.</p>
         <span class="go">Explore Tainan <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-south" href="/counties/kaohsiung/">
+      <a class="ccard photo cc-south" href="/counties/kaohsiung/">
         <span class="ph"><img src="/assets/img/counties/kaohsiung.webp" alt="Fo Guang Shan 佛光山" width="960" height="640" loading="lazy"><span class="cap">Fo Guang Shan<span lang="zh-Hant">佛光山</span></span></span>
         <div class="nm"><h3>Kaohsiung</h3><span class="zh">高雄市</span></div>
         <p>Southern Taiwan&#x27;s great harbour city, where ships, art warehouses, lakeside pagodas and a giant Buddha sit side by side along the water.</p>
         <span class="go">Explore Kaohsiung <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-south" href="/counties/pingtung/">
+      <a class="ccard photo cc-south" href="/counties/pingtung/">
         <span class="ph"><img src="/assets/img/counties/pingtung.webp" alt="Eluanbi Lighthouse 鵝鑾鼻燈塔" width="960" height="640" loading="lazy"><span class="cap">Eluanbi Lighthouse<span lang="zh-Hant">鵝鑾鼻燈塔</span></span></span>
         <div class="nm"><h3>Pingtung</h3><span class="zh">屏東縣</span></div>
         <p>The warm, sunny tip of Taiwan — tropical beaches, an old walled town and the island&#x27;s richest fruit basket.</p>
@@ -233,19 +251,19 @@
     </div>
     <div class="cgroup-head"><span class="cgroup-en">Eastern Taiwan</span><span class="cgroup-zh">東部</span></div>
     <div class="cgrid">
-      <a class="ccard cc-east" href="/counties/yilan/">
+      <a class="ccard photo cc-east" href="/counties/yilan/">
         <span class="ph"><img src="/assets/img/counties/yilan.webp" alt="Guishan Island 龜山島" width="960" height="640" loading="lazy"><span class="cap">Guishan Island<span lang="zh-Hant">龜山島</span></span></span>
         <div class="nm"><h3>Yilan</h3><span class="zh">宜蘭縣</span></div>
         <p>A green, rainy land of steaming hot springs, ocean-view islands and lively night markets just over the mountains from Taipei.</p>
         <span class="go">Explore Yilan <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-east" href="/counties/hualien/">
+      <a class="ccard photo cc-east" href="/counties/hualien/">
         <span class="ph"><img src="/assets/img/counties/hualien.webp" alt="Qingshui Cliff 清水斷崖" width="960" height="640" loading="lazy"><span class="cap">Qingshui Cliff<span lang="zh-Hant">清水斷崖</span></span></span>
         <div class="nm"><h3>Hualien</h3><span class="zh">花蓮縣</span></div>
         <p>Taiwan&#x27;s largest county, where towering marble gorges meet the deep blue Pacific and Indigenous Amis culture thrives.</p>
         <span class="go">Explore Hualien <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-east" href="/counties/taitung/">
+      <a class="ccard photo cc-east" href="/counties/taitung/">
         <span class="ph"><img src="/assets/img/counties/taitung.webp" alt="Sanxiantai 三仙台" width="960" height="640" loading="lazy"><span class="cap">Sanxiantai<span lang="zh-Hant">三仙台</span></span></span>
         <div class="nm"><h3>Taitung</h3><span class="zh">臺東縣</span></div>
         <p>A laid-back coastal county of Indigenous villages, drifting hot-air balloons and pristine offshore islands.</p>
@@ -254,19 +272,19 @@
     </div>
     <div class="cgroup-head"><span class="cgroup-en">Outlying Islands</span><span class="cgroup-zh">離島</span></div>
     <div class="cgrid">
-      <a class="ccard cc-island" href="/counties/penghu/">
+      <a class="ccard photo cc-island" href="/counties/penghu/">
         <span class="ph"><img src="/assets/img/counties/penghu.webp" alt="Twin Hearts Stone Weir 雙心石滬" width="960" height="640" loading="lazy"><span class="cap">Twin Hearts Stone Weir<span lang="zh-Hant">雙心石滬</span></span></span>
         <div class="nm"><h3>Penghu</h3><span class="zh">澎湖縣</span></div>
         <p>An island archipelago of black basalt cliffs, white coral beaches and the romantic twin-heart stone weir.</p>
         <span class="go">Explore Penghu <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-island" href="/counties/kinmen/">
+      <a class="ccard photo cc-island" href="/counties/kinmen/">
         <span class="ph"><img src="/assets/img/counties/kinmen.webp" alt="Juguang Tower 莒光樓" width="960" height="640" loading="lazy"><span class="cap">Juguang Tower<span lang="zh-Hant">莒光樓</span></span></span>
         <div class="nm"><h3>Kinmen</h3><span class="zh">金門縣</span></div>
         <p>A frontline island steeped in battlefield history, traditional Min-style villages and famous sorghum liquor.</p>
         <span class="go">Explore Kinmen <span class="arr">→</span></span>
       </a>
-      <a class="ccard cc-island" href="/counties/matsu/">
+      <a class="ccard photo cc-island" href="/counties/matsu/">
         <span class="ph"><img src="/assets/img/counties/matsu.webp" alt="Qinbi Village 芹壁聚落" width="960" height="640" loading="lazy"><span class="cap">Qinbi Village<span lang="zh-Hant">芹壁聚落</span></span></span>
         <div class="nm"><h3>Matsu (Lienchiang)</h3><span class="zh">連江縣・馬祖</span></div>
         <p>A misty cluster of islands famous for glowing &#x27;blue tears&#x27; seas and stone villages in eastern-Fujian style.</p>
