@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Lato:wght@400;500;700&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="/assets/css/main.css?v=20261230">
+<link rel="stylesheet" href="/assets/css/main.css?v=20261230b">
 <link rel="stylesheet" href="/assets/css/motion.css">
 <script>/*MTN-GUARD*/document.documentElement.classList.add('mtn');addEventListener('load',function(){setTimeout(function(){window.__mtn||document.documentElement.classList.remove('mtn')},1)})</script>
   <link rel="stylesheet" href="/assets/css/search.css">
@@ -58,37 +58,57 @@
 <header class="hero hero--photos">
   <div class="hero-art">
     <div class="hero-slideshow" role="group" aria-label="Schools in Taiwan with a bilingual website">
-      <div class="hs-slide hs-active" style="--pos:100% 88%;--pos-m:78% 70%">
-        <img src="/assets/img/hero/nanjung-lg.jpg" srcset="/assets/img/hero/nanjung-sm.jpg 960w, /assets/img/hero/nanjung-lg.jpg 1920w" sizes="100vw" alt="Nan Jung Junior High School and its language village beside green rice fields and mountains, Pingtung" width="1920" height="1275" loading="eager" fetchpriority="high">
-        <a class="hs-caption" href="/pingtung/nanjung/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">南榮國中</span> <span class="hs-en">Nan Jung Junior High, Pingtung <span class="arr" aria-hidden="true">→</span></span></a>
-      </div>
-      <div class="hs-slide" style="--pos:50% 70%;--pos-m:50% 60%">
-        <picture><source media="(max-width:899px)" srcset="/assets/img/hero/minghu-sm.jpg"><img src="/assets/img/hero/minghu-lg.jpg" alt="Pupils exploring a yellow wall of bilingual butterfly and bird signs, Minghu Elementary, Changhua" width="1400" height="852" loading="lazy"></picture>
-        <a class="hs-caption" href="https://changhua-bilingual.org/schools/minghu/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">明湖國小</span> <span class="hs-en">Minghu Elementary, Changhua <span class="arr" aria-hidden="true">→</span></span></a>
-      </div>
-      <div class="hs-slide" style="--pos:50% 45%;--pos-m:50% 55%">
-        <img src="/assets/img/hero/fengchou-lg.jpg" srcset="/assets/img/hero/fengchou-sm.jpg 960w, /assets/img/hero/fengchou-lg.jpg 1800w" sizes="100vw" alt="School library built around a giant indoor tree, FengChou Elementary, Taichung" width="1800" height="1350" loading="lazy">
-        <a class="hs-caption" href="/taichung/fces/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">豐洲國小</span> <span class="hs-en">FengChou Elementary, Taichung <span class="arr" aria-hidden="true">→</span></span></a>
-      </div>
-      <div class="hs-slide" style="--pos:50% 72%;--pos-m:80% 70%">
-        <img src="/assets/img/hero/hsinmin-lg.jpg" srcset="/assets/img/hero/hsinmin-sm.jpg 960w, /assets/img/hero/hsinmin-lg.jpg 1200w" sizes="100vw" alt="Painted wall of a puppy peeking through wooden boards, Hsinmin Elementary, Changhua" width="1200" height="900" loading="lazy">
+      <div class="hs-slide hs-active" style="--pos:100% 50%;--pos-m:85% 50%">
+        <img src="/assets/img/hero/hsinmin-globe-lg.jpg" srcset="/assets/img/hero/hsinmin-globe-sm.jpg 960w, /assets/img/hero/hsinmin-globe-lg.jpg 1200w" sizes="100vw" alt="Globe in front of the bilingual school sign at the gate of Hsinmin Elementary, Changhua" width="1200" height="801" fetchpriority="high">
         <a class="hs-caption" href="https://changhua-bilingual.org/schools/hsinmin/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">新民國小</span> <span class="hs-en">Hsinmin Elementary, Changhua <span class="arr" aria-hidden="true">→</span></span></a>
       </div>
-      <div class="hs-slide" style="--pos:50% 60%;--pos-m:60% 60%">
-        <img src="/assets/img/hero/nanya-lg.jpg" srcset="/assets/img/hero/nanya-sm.jpg 960w, /assets/img/hero/nanya-lg.jpg 1500w" sizes="100vw" alt="English village classroom with a lighthouse, sailboats and rainbow house, Nanya Elementary, Changhua" width="1500" height="1000" loading="lazy">
+      <div class="hs-slide" style="--pos:50% 45%;--pos-m:50% 55%">
+        <img data-src="/assets/img/hero/fengchou-lg.jpg" data-srcset="/assets/img/hero/fengchou-sm.jpg 960w, /assets/img/hero/fengchou-lg.jpg 1800w" sizes="100vw" alt="School library built around a giant indoor tree, FengChou Elementary, Taichung" width="1800" height="1350">
+        <a class="hs-caption" href="/taichung/fces/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">豐洲國小</span> <span class="hs-en">FengChou Elementary, Taichung <span class="arr" aria-hidden="true">→</span></span></a>
+      </div>
+      <div class="hs-slide" style="--pos:66% 50%;--pos-m:85% 60%">
+        <img data-src="/assets/img/hero/houliao-lg.jpg" data-srcset="/assets/img/hero/houliao-sm.jpg 960w, /assets/img/hero/houliao-lg.jpg 1200w" sizes="100vw" alt="Rainbow letters spelling Houliao under a banyan tree, Houliao Elementary, Changhua" width="1200" height="675">
+        <a class="hs-caption" href="https://changhua-bilingual.org/schools/houliao/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">後寮國小</span> <span class="hs-en">Houliao Elementary, Changhua <span class="arr" aria-hidden="true">→</span></span></a>
+      </div>
+      <div class="hs-slide" style="--pos:100% 60%;--pos-m:60% 60%">
+        <img data-src="/assets/img/hero/nanya-lg.jpg" data-srcset="/assets/img/hero/nanya-sm.jpg 960w, /assets/img/hero/nanya-lg.jpg 1500w" sizes="100vw" alt="English village classroom with a lighthouse, sailboats and rainbow house, Nanya Elementary, Changhua" width="1500" height="1000">
         <a class="hs-caption" href="https://changhua-bilingual.org/schools/nanya/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">湳雅國小</span> <span class="hs-en">Nanya Elementary, Changhua <span class="arr" aria-hidden="true">→</span></span></a>
       </div>
+      <div class="hs-slide" style="--pos:60% 72%;--pos-m:80% 70%">
+        <img data-src="/assets/img/hero/hsinmin-lg.jpg" data-srcset="/assets/img/hero/hsinmin-sm.jpg 960w, /assets/img/hero/hsinmin-lg.jpg 1200w" sizes="100vw" alt="Painted wall of a puppy peeking through wooden boards, Hsinmin Elementary, Changhua" width="1200" height="900">
+        <a class="hs-caption" href="https://changhua-bilingual.org/schools/hsinmin/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">新民國小</span> <span class="hs-en">Hsinmin Elementary, Changhua <span class="arr" aria-hidden="true">→</span></span></a>
+      </div>
+      <div class="hs-slide" style="--pos:62% 50%;--pos-m:75% 60%">
+        <img data-src="/assets/img/hero/tuku-lg.jpg" data-srcset="/assets/img/hero/tuku-sm.jpg 960w, /assets/img/hero/tuku-lg.jpg 1200w" sizes="100vw" alt="Pupils on bicycles riding past a tall wind turbine, Tuku Elementary, Changhua" width="1200" height="675">
+        <a class="hs-caption" href="https://changhua-bilingual.org/schools/tuku/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">土庫國小</span> <span class="hs-en">Tuku Elementary, Changhua <span class="arr" aria-hidden="true">→</span></span></a>
+      </div>
+      <div class="hs-slide" style="--pos:40% 60%;--pos-m:60% 60%">
+        <img data-src="/assets/img/hero/hemei-lg.jpg" data-srcset="/assets/img/hero/hemei-sm.jpg 960w, /assets/img/hero/hemei-lg.jpg 1300w" sizes="100vw" alt="Painted wall of giant Chinese and English books with a cat, Hemei Elementary, Changhua" width="1300" height="880">
+        <a class="hs-caption" href="https://changhua-bilingual.org/schools/hemei/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">和美國小</span> <span class="hs-en">Hemei Elementary, Changhua <span class="arr" aria-hidden="true">→</span></span></a>
+      </div>
+      <div class="hs-slide" style="--pos:60% 60%;--pos-m:55% 60%">
+        <img data-src="/assets/img/hero/hsinmin-daruma-lg.jpg" data-srcset="/assets/img/hero/hsinmin-daruma-sm.jpg 960w, /assets/img/hero/hsinmin-daruma-lg.jpg 1280w" sizes="100vw" alt="Colourful Daruma dolls beside the eco pond, Hsinmin Elementary, Changhua" width="1280" height="960">
+        <a class="hs-caption" href="https://changhua-bilingual.org/schools/hsinmin/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">新民國小</span> <span class="hs-en">Hsinmin Elementary, Changhua <span class="arr" aria-hidden="true">→</span></span></a>
+      </div>
       <div class="hs-slide" style="--pos:50% 75%;--pos-m:50% 70%">
-        <img src="/assets/img/hero/siling-lg.jpg" srcset="/assets/img/hero/siling-sm.jpg 960w, /assets/img/hero/siling-lg.jpg 1800w" sizes="100vw" alt="Bright sports court ringed by tall trees, Siling Elementary, Nantou" width="1800" height="1249" loading="lazy">
+        <img data-src="/assets/img/hero/siling-lg.jpg" data-srcset="/assets/img/hero/siling-sm.jpg 960w, /assets/img/hero/siling-lg.jpg 1800w" sizes="100vw" alt="Bright sports court ringed by tall trees, Siling Elementary, Nantou" width="1800" height="1249">
         <a class="hs-caption" href="/nantou/siling/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">西嶺國小</span> <span class="hs-en">Siling Elementary, Nantou <span class="arr" aria-hidden="true">→</span></span></a>
       </div>
+      <div class="hs-slide" style="--pos:60% 50%;--pos-m:75% 50%">
+        <img data-src="/assets/img/hero/wunde-lg.jpg" data-srcset="/assets/img/hero/wunde-sm.jpg 960w, /assets/img/hero/wunde-lg.jpg 1360w" sizes="100vw" alt="Garden boardwalk through a tunnel of coloured rings, Wunde Elementary, Changhua" width="1360" height="1020">
+        <a class="hs-caption" href="https://changhua-bilingual.org/schools/wunde/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">文德國小</span> <span class="hs-en">Wunde Elementary, Changhua <span class="arr" aria-hidden="true">→</span></span></a>
+      </div>
       <div class="hs-dots">
-        <button type="button" class="hs-dot hs-active" aria-label="Show photo 1: Nan Jung Junior High, Pingtung" aria-current="true"></button>
-        <button type="button" class="hs-dot" aria-label="Show photo 2: Minghu Elementary, Changhua"></button>
-        <button type="button" class="hs-dot" aria-label="Show photo 3: FengChou Elementary, Taichung"></button>
-        <button type="button" class="hs-dot" aria-label="Show photo 4: Hsinmin Elementary, Changhua"></button>
-        <button type="button" class="hs-dot" aria-label="Show photo 5: Nanya Elementary, Changhua"></button>
-        <button type="button" class="hs-dot" aria-label="Show photo 6: Siling Elementary, Nantou"></button>
+        <button type="button" class="hs-dot hs-active" aria-label="Show photo 1: Hsinmin Elementary, Changhua" aria-current="true"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 2: FengChou Elementary, Taichung"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 3: Houliao Elementary, Changhua"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 4: Nanya Elementary, Changhua"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 5: Hsinmin Elementary, Changhua"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 6: Tuku Elementary, Changhua"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 7: Hemei Elementary, Changhua"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 8: Hsinmin Elementary, Changhua"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 9: Siling Elementary, Nantou"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 10: Wunde Elementary, Changhua"></button>
       </div>
       <div class="hs-progress"></div>
     </div>
@@ -368,7 +388,15 @@
   var bar=ss.querySelector('.hs-progress');
   var cur=0, INTERVAL=5500, timer=null;
 
+  /* fetch a photo only when it is about to be shown */
+  function load(n){
+    var im=slides[(n+slides.length)%slides.length].querySelector('img');
+    if(!im.dataset.src) return;
+    im.srcset=im.dataset.srcset; im.src=im.dataset.src;
+    delete im.dataset.src; delete im.dataset.srcset;
+  }
   function show(n){
+    load(n); load(n+1);
     slides[cur].classList.remove('hs-active');
     dots[cur].classList.remove('hs-active');
     dots[cur].removeAttribute('aria-current');
@@ -398,6 +426,7 @@
   ss.addEventListener('focusin',function(e){ if(e.target.matches(':focus-visible')) stop(); });
   ss.addEventListener('focusout',function(){ if(!timer&&!ss.matches(':hover')) start(); });
 
+  if(document.readyState==='complete') load(1); else addEventListener('load',function(){ load(1); });
   start();
 })();
 </script>
