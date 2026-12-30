@@ -25,7 +25,7 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Lato:wght@400;500;700&display=swap" rel="stylesheet">
 
-<link rel="stylesheet" href="assets/css/main.css">
+<link rel="stylesheet" href="/assets/css/main.css?v=20261230">
 <link rel="stylesheet" href="/assets/css/motion.css">
 <script>/*MTN-GUARD*/document.documentElement.classList.add('mtn');addEventListener('load',function(){setTimeout(function(){window.__mtn||document.documentElement.classList.remove('mtn')},1)})</script>
   <link rel="stylesheet" href="/assets/css/search.css">
@@ -55,62 +55,47 @@
 </div>
 
 <!-- ============ HERO ============ -->
-<header class="hero">
-  <div class="hero-art" aria-hidden="true">
-    <div class="hero-slideshow">
-      <div class="hs-slide hs-active">
-        <img src="/assets/img/tw-lanterns.jpg" alt="Red lanterns at night, Jiufen, Taiwan" width="1350" height="900" loading="eager" fetchpriority="high">
-        <p class="hs-caption">九份 · Jiufen, New Taipei</p>
+<header class="hero hero--photos">
+  <div class="hero-art">
+    <div class="hero-slideshow" role="group" aria-label="Schools in Taiwan with a bilingual website">
+      <div class="hs-slide hs-active" style="--pos:100% 88%;--pos-m:78% 70%">
+        <img src="/assets/img/hero/nanjung-lg.jpg" srcset="/assets/img/hero/nanjung-sm.jpg 960w, /assets/img/hero/nanjung-lg.jpg 1920w" sizes="100vw" alt="Nan Jung Junior High School and its language village beside green rice fields and mountains, Pingtung" width="1920" height="1275" loading="eager" fetchpriority="high">
+        <a class="hs-caption" href="/pingtung/nanjung/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">南榮國中</span> <span class="hs-en">Nan Jung Junior High, Pingtung <span class="arr" aria-hidden="true">→</span></span></a>
       </div>
-      <div class="hs-slide">
-        <img src="/assets/img/tw-teakettle.jpg" alt="Teakettle Hill pavilion overlooking the ocean, Ruifang" width="1222" height="900" loading="lazy">
-        <p class="hs-caption">茶壺山 · Teakettle Hill, Ruifang</p>
+      <div class="hs-slide" style="--pos:50% 70%;--pos-m:50% 60%">
+        <picture><source media="(max-width:899px)" srcset="/assets/img/hero/minghu-sm.jpg"><img src="/assets/img/hero/minghu-lg.jpg" alt="Pupils exploring a yellow wall of bilingual butterfly and bird signs, Minghu Elementary, Changhua" width="1400" height="852" loading="lazy"></picture>
+        <a class="hs-caption" href="https://changhua-bilingual.org/schools/minghu/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">明湖國小</span> <span class="hs-en">Minghu Elementary, Changhua <span class="arr" aria-hidden="true">→</span></span></a>
       </div>
-      <div class="hs-slide">
-        <img src="/assets/img/tw-sunmoonlake.jpg" alt="Wen Wu Temple overlooking Sun Moon Lake, Nantou" width="1361" height="900" loading="lazy">
-        <p class="hs-caption">日月潭 · Sun Moon Lake, Nantou</p>
+      <div class="hs-slide" style="--pos:50% 45%;--pos-m:50% 55%">
+        <img src="/assets/img/hero/fengchou-lg.jpg" srcset="/assets/img/hero/fengchou-sm.jpg 960w, /assets/img/hero/fengchou-lg.jpg 1800w" sizes="100vw" alt="School library built around a giant indoor tree, FengChou Elementary, Taichung" width="1800" height="1350" loading="lazy">
+        <a class="hs-caption" href="/taichung/fces/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">豐洲國小</span> <span class="hs-en">FengChou Elementary, Taichung <span class="arr" aria-hidden="true">→</span></span></a>
       </div>
-      <div class="hs-slide">
-        <img src="/assets/img/tw-temple-coast.jpg" alt="Temple rooftop overlooking the northeast coast of Taiwan" width="1400" height="824" loading="lazy">
-        <p class="hs-caption">北海岸 · Northeast Coast, Taiwan</p>
+      <div class="hs-slide" style="--pos:50% 72%;--pos-m:80% 70%">
+        <img src="/assets/img/hero/hsinmin-lg.jpg" srcset="/assets/img/hero/hsinmin-sm.jpg 960w, /assets/img/hero/hsinmin-lg.jpg 1200w" sizes="100vw" alt="Painted wall of a puppy peeking through wooden boards, Hsinmin Elementary, Changhua" width="1200" height="900" loading="lazy">
+        <a class="hs-caption" href="https://changhua-bilingual.org/schools/hsinmin/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">新民國小</span> <span class="hs-en">Hsinmin Elementary, Changhua <span class="arr" aria-hidden="true">→</span></span></a>
       </div>
-      <div class="hs-slide">
-        <img src="/assets/img/tw-taroko.jpg" alt="Marble gorge and turquoise river in Taroko National Park, Hualien" width="599" height="900" loading="lazy">
-        <p class="hs-caption">太魯閣 · Taroko Gorge, Hualien</p>
+      <div class="hs-slide" style="--pos:50% 60%;--pos-m:60% 60%">
+        <img src="/assets/img/hero/nanya-lg.jpg" srcset="/assets/img/hero/nanya-sm.jpg 960w, /assets/img/hero/nanya-lg.jpg 1500w" sizes="100vw" alt="English village classroom with a lighthouse, sailboats and rainbow house, Nanya Elementary, Changhua" width="1500" height="1000" loading="lazy">
+        <a class="hs-caption" href="https://changhua-bilingual.org/schools/nanya/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">湳雅國小</span> <span class="hs-en">Nanya Elementary, Changhua <span class="arr" aria-hidden="true">→</span></span></a>
       </div>
-      <div class="hs-slide">
-        <img src="/assets/img/tw-taipei-night.jpg" alt="Taipei 101 and city skyline illuminated at night" width="1350" height="900" loading="lazy">
-        <p class="hs-caption">台北 · Taipei 101, Taipei City</p>
-      </div>
-      <div class="hs-slide">
-        <img src="/assets/img/tw-hehuanshan.jpg" alt="Hehuanshan alpine meadow with rolling green peaks and clouds, Nantou" width="1350" height="900" loading="lazy">
-        <p class="hs-caption">合歡山 · Hehuanshan, Nantou</p>
-      </div>
-      <div class="hs-slide">
-        <img src="/assets/img/tw-penghu.jpg" alt="Aerial view of Magong harbor, Penghu archipelago" width="1195" height="900" loading="lazy">
-        <p class="hs-caption">澎湖 · Magong Harbor, Penghu</p>
-      </div>
-      <div class="hs-slide">
-        <img src="/assets/img/tw-alishan.jpg" alt="Misty ancient forest path in Alishan, Chiayi" width="600" height="900" loading="lazy">
-        <p class="hs-caption">阿里山 · Alishan Forest, Chiayi</p>
+      <div class="hs-slide" style="--pos:50% 75%;--pos-m:50% 70%">
+        <img src="/assets/img/hero/siling-lg.jpg" srcset="/assets/img/hero/siling-sm.jpg 960w, /assets/img/hero/siling-lg.jpg 1800w" sizes="100vw" alt="Bright sports court ringed by tall trees, Siling Elementary, Nantou" width="1800" height="1249" loading="lazy">
+        <a class="hs-caption" href="/nantou/siling/" target="_blank" rel="noopener"><span class="hs-zh" lang="zh-Hant">西嶺國小</span> <span class="hs-en">Siling Elementary, Nantou <span class="arr" aria-hidden="true">→</span></span></a>
       </div>
       <div class="hs-dots">
-        <button class="hs-dot hs-active" aria-label="Slide 1"></button>
-        <button class="hs-dot" aria-label="Slide 2"></button>
-        <button class="hs-dot" aria-label="Slide 3"></button>
-        <button class="hs-dot" aria-label="Slide 4"></button>
-        <button class="hs-dot" aria-label="Slide 5"></button>
-        <button class="hs-dot" aria-label="Slide 6"></button>
-        <button class="hs-dot" aria-label="Slide 7"></button>
-        <button class="hs-dot" aria-label="Slide 8"></button>
-        <button class="hs-dot" aria-label="Slide 9"></button>
+        <button type="button" class="hs-dot hs-active" aria-label="Show photo 1: Nan Jung Junior High, Pingtung" aria-current="true"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 2: Minghu Elementary, Changhua"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 3: FengChou Elementary, Taichung"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 4: Hsinmin Elementary, Changhua"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 5: Nanya Elementary, Changhua"></button>
+        <button type="button" class="hs-dot" aria-label="Show photo 6: Siling Elementary, Nantou"></button>
       </div>
       <div class="hs-progress"></div>
     </div>
   </div>
   <div class="wrap hero-inner">
     <div class="hero-copy">
-      <p class="hero-kicker">Supporting Taiwan's Bilingual 2030 · 支援 2030 雙語政策</p>
+      <p class="hero-kicker">Supporting Taiwan's Bilingual 2030 <span class="hk-dot">·</span> <span class="hk-zh">支援 2030 雙語政策</span></p>
       <h1 class="hero-title">Bilingual teaching,<br>made workable for every school.</h1>
       <p class="hero-sub">
         A teacher-led resource hub for Taiwan's Bilingual 2030 policy — bilingual campus
@@ -376,41 +361,43 @@
 <script>
 /* ---- hero slideshow ---- */
 (function(){
-  var slides=document.querySelectorAll('.hs-slide');
-  var dots=document.querySelectorAll('.hs-dot');
-  var bar=document.querySelector('.hs-progress');
-  if(!slides.length) return;
-  var cur=0, INTERVAL=4800, timer=null;
+  var ss=document.querySelector('.hero-slideshow');
+  if(!ss) return;
+  var slides=ss.querySelectorAll('.hs-slide');
+  var dots=ss.querySelectorAll('.hs-dot');
+  var bar=ss.querySelector('.hs-progress');
+  var cur=0, INTERVAL=5500, timer=null;
 
-  function go(n){
+  function show(n){
     slides[cur].classList.remove('hs-active');
     dots[cur].classList.remove('hs-active');
+    dots[cur].removeAttribute('aria-current');
     cur=(n+slides.length)%slides.length;
     slides[cur].classList.add('hs-active');
     dots[cur].classList.add('hs-active');
-    /* reset progress bar */
-    if(bar){bar.style.transition='none';bar.style.width='0%';
-      requestAnimationFrame(function(){requestAnimationFrame(function(){
-        bar.style.transition='width '+INTERVAL+'ms linear';bar.style.width='100%';
-      });});
-    }
+    dots[cur].setAttribute('aria-current','true');
+  }
+  function resetBar(){ bar.style.transition='none'; bar.style.width='0%'; }
+  function runBar(){
+    resetBar();
+    void bar.offsetWidth;
+    bar.style.transition='width '+INTERVAL+'ms linear';
+    bar.style.width='100%';
+  }
+  function stop(){ clearInterval(timer); timer=null; resetBar(); }
+  function start(){
+    stop(); runBar();
+    timer=setInterval(function(){ show(cur+1); runBar(); },INTERVAL);
   }
 
-  function start(){ timer=setInterval(function(){go(cur+1);},INTERVAL); }
-  function stop(){ clearInterval(timer); }
+  dots.forEach(function(d,i){ d.addEventListener('click',function(){ show(i); }); });
 
-  dots.forEach(function(d,i){ d.addEventListener('click',function(){stop();go(i);start();}); });
+  /* hold still while someone is reading a caption or using the dots */
+  ss.addEventListener('mouseenter',stop);
+  ss.addEventListener('mouseleave',start);
+  ss.addEventListener('focusin',function(e){ if(e.target.matches(':focus-visible')) stop(); });
+  ss.addEventListener('focusout',function(){ if(!timer&&!ss.matches(':hover')) start(); });
 
-  var ss=document.querySelector('.hero-slideshow');
-  if(ss){
-    ss.addEventListener('mouseenter',stop);
-    ss.addEventListener('mouseleave',start);
-  }
-
-  /* kick off progress bar for slide 0 */
-  if(bar){requestAnimationFrame(function(){requestAnimationFrame(function(){
-    bar.style.transition='width '+INTERVAL+'ms linear';bar.style.width='100%';
-  });});}
   start();
 })();
 </script>
